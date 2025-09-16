@@ -1,0 +1,107 @@
+
+--- Page 23 (Table) ---
+|  |
+|---|
+| 14 |
+
+--- Page 24 (Table) ---
+| Natural enemy category | Natural enemy | Pest attacked and feeding potential |
+|---|---|---|
+| I. Parasitoids | None | None |
+| 1. Egg parasitoids | Trichogramma japonicum | (cid:121) Egg parasitoid of yellow stem borer (YSB) |
+| None | Trichogramma chilonis | (cid:121) Egg parasitoid of leaf folder,
+(cid:121) Case worm, YSB etc. |
+| None | Tetrastichus schoenobii | (cid:121) Egg parasitoid of yellow and white stem borer.
+(cid:121) At least 3 stem borer eggs are needed for development
+of each wasp. |
+| None | Telenomus rowani | (cid:121) Egg parasitoid of yellow and white stem borer.
+(cid:121) A female parasitizes 20-40 eggs and lives 2-4 days or
+longer if nectar or sugar solution is provided.
+(cid:121) Both Tetrastichus and Telenomus may parasitize the
+same egg mass but not the same egg. |
+| None | Gonatocerus spp. | (cid:121) Egg parasitoid of leaf and plant hoppers.
+(cid:121) Parasitize on an average 8 eggs per day. |
+| None | Anagrus spp. | (cid:121) Egg parasitoids of leaf and plant hoppers.
+(cid:121) Parasitizes 15 to 30 eggs/day. |
+| None | Oligosita spp. | (cid:121) Egg parasitoid of leaf and plant hoppers.
+(cid:121) Consume 2 to 8 eggs per day. |
+| None | Copidosomopsis nacoleiae | (cid:121) Egg parasitoid of leaf folder.
+(cid:121) 200-300 wasps are produced from a few eggs. |
+| 2. Larval parasitoids | Amauromorpha accepta | (cid:121) Larval parasitoid of yellow and white stem borer.
+(cid:121) Adults are medium sized red and black in colour with
+white band at the abdominal tip. |
+| None | Stenobracon nicevillei | (cid:121) Larval parasitoid of leaf folder.
+(cid:121) Adult wasp has orange brown body, black head, 3
+pairs of black spots on forewings.
+(cid:121) Ovipositor is black and double the length of its body. |
+| None | Cotesia flavipes | (cid:121) Larval parasitoid of stem borer and semi-looper.
+(cid:121) Adult wasps are similar to Cotesia antustibasis except
+the antenna is short and yellow brown to red marking
+at the base of hind legs. |
+| None | Elasmus sp. | (cid:121) Larval parasite of leaf folder.
+(cid:121) Wasp emerges from larva or pupa.
+(cid:121) Adults are small elongated wasps with pointed
+abdomen.
+(cid:121) Thoracic segment is enlarged and disc shaped.
+They are black with reddish markings/bands on the
+abdomen. |
+
+--- Page 24 (Table) ---
+|  |
+|---|
+| 15 |
+
+--- Page 25 (Table) ---
+| Natural enemy category | Natural enemy | Pest attacked and feeding potential |
+|---|---|---|
+|  | Haplogonatopus sp
+Pseudogonatopus spp. | (cid:121) Haplogonatopus attack leaf hoppers and
+Pseudogonatopus attack plant hoppers and act as
+parasites and predators.
+(cid:121) Adults of Pseudogonatopus are brown or black in
+colour.
+(cid:121) Females are wingless with pincher like front claws. |
+| None | Bracon sp. | (cid:121) Larval parsitoid of yellow stem borer and rice hispa. |
+| 3. Larval and pupal
+parasitoids | Xanthopimpla
+flavolineata | (cid:121) Larval, pupal parasitoid of stem borer
+(cid:121) Adult wasp is medium sized yellow orange in colour
+with black ovipositor and transparent wings. |
+| None | Brachymeria lasus, B.
+excarinata, | (cid:121) Larval and pupal parasitoid of Rice skipper, leaf
+folder and green horned caterpillar.
+(cid:121) Adults of Brachymeria iasus are black and have a
+triangular cheek and yellow markings on tip of femur
+and ventral half of tibia. Brachymeria excarinata are
+black with yellow markings on both ends of hind tibia
+and no cheek. |
+| None | Opius sp. | (cid:121) Larval pupal parasitoid of whorl maggot larvae. Wasp
+emerges from whorl maggot pupa.
+(cid:121) Adults are small orange brown in colour with long
+antennae, yellow legs and black ovipositor. |
+| II. Predators | None | None |
+| 4. Coccinellid beetles | Micraspis hirashimai,
+Ladybird beetles | (cid:121) Preying on small hoppers, small larvae and exposed
+eggs |
+| None | Harmonia octamaculata | (cid:121) Preying on small hoppers, small larvae and exposed
+eggs |
+| 5. Carabid beetle | Ophionea nigrofasciata,
+Ground beetle | (cid:121) Preying leaf folder larvae and planthoppers |
+| 6. Rove beetle | Paederus fuscipes
+Rove beetle | (cid:121) Preying leaf and planthoppers, eggs, and small moths |
+| 7. Spiders | Pardosa psuedoannulata,
+Wolf spider | (cid:121) Prey stem borer and leaf folder moths, leaf-and plant
+hoppers, and whorl maggot flies. |
+| None | Oxyopes javanus,
+Lynx spider | (cid:121) Prey moths of rice pests, adults of whorl maggots,
+leafhoppers and plant hoppers |
+| None | Tetragnatha maxillosa,
+Long-jawed spider | (cid:121) Prey stem borer and leaf folder moths, leaf-and plant
+hoppers |
+| None | Argiope catenulata,
+Orb spider | (cid:121) Prey moths/adults of rice pests viz. grasshoppers |
+
+--- Page 25 (Table) ---
+|  |
+|---|
+| 16 |

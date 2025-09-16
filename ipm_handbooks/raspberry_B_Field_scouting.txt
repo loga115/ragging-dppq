@@ -1,0 +1,81 @@
+
+--- Page 15 (Table) ---
+| None | None |  | None |
+|---|---|---|---|
+| None | None | None |  |
+| Active involvement of the farmers
+Participatory
+Farmers learn from other IPM
+farmers
+Not classroom training
+Practical
+Active involvement of the farmers
+Group meetings
+Regular meetings Throughout cropping season
+Guided by IPM facilitator
+AESA based IPM
+training for farmers Learning through Design studies to solve problems
+field experiments
+Learning by doing
+Problem oriented Farmers choose topics
+Learning about crop ecology
+Understanding role of beneficial insects | None |  |  |
+| None | Active involvement of the farmers |  | None |
+
+--- Page 15 (Table) ---
+| Not classroom training |
+|---|
+| Active involvement of the farmers |
+
+--- Page 15 (Table) ---
+| Group meetings |
+|---|
+| Throughout cropping season |
+| Guided by IPM facilitator |
+
+--- Page 16 ---
+Sampling in fruit crops:
+A person doing sampling is known as an inspector or scout. The fruit crops are perennial in
+nature and before starting the surveillance process an inspector or scout who is going to
+implement the activity should know about the nature of crop as well as different crop stages and
+its growth stages. Knowing crop and its nature helps in identifying the important pests and
+diseases because the pests and diseases infest and infect, respectively, certain stage or part of
+the plant.
+Sampling patterns:
+Different methods of sampling are reported and being utilized for sampling in crops as well as in
+fruit plants such as random, scattered etc. However, some of them are specific to the
+crop/disease/pests and growth stage (some of them are to be utilized at initial stage and/or for
+subsequent plant growth stage). Also the sampling methods may differ based on the nature and
+requirement of the study such as estimating disease incidence and/or disease severity. For a
+common orchard study, the assessment methods should not only be easy and quick in use for a
+wide range of conditions, but also adequately reliable, reproducible, and accurate/precise.
+However, this is not always possible. Generally, in fruit crops the following sampling patterns
+are used:
+ Zig-zag pattern. Sampling a fallow orchard or one with no obvious symptoms in the
+current crop to see the incidence as well as sampling of viral, wilt disease.
+ Circle pattern. Sampling within the drip line of trees and shrubs and for powdery
+mildew, downy mildew and leaf spot diseases etc.
+ Star pattern. Sampling from a damaged area.
+Sampling frequency:
+Sampling frequency or interval depends on pest generation interval or number of generations
+per year, potential for population increase between generations, stage of crop- pathogen
+infection etc. Generally, if initial survey is already implemented and some results are with the
+surveillance manager, then based upon the results of pest/disease incidence/intensity and
+weather parameters, the surveillance frequency/interval is decided to get comprehensive view
+of the pests and diseases development/population dynamics as well as biocontrol agent’s
+population (if present in the crop ecosystem). In subsequent survey, monitoring for the pest,
+pathogen, and biocontrol agent must be carried out to get the following detailed information:
+ Relative pest measuring estimates: Counting the representative samples in a given
+area.
+ Absolute pest measuring estimates: Counting all individuals in a population in a given
+area which determine total pest population size in a given area. It is very effective pest
+surveillance research tool but very time consuming, therefore, not practical and/or not
+economically feasible.
+ Get an idea of number of pests per unit: To estimate pests per plant and/or area to
+make the decision.
+ Get an idea of weather at the site: In addition to the pest estimation, the prevailing
+weather conditions, which may affect pest development and/or population buildup, are
+observed and recorded.
+ Get an idea of biocontrol agents: To strengthen the management strategies, biocontrol
+agent population size, if available, in a given area is to be determined.
+16

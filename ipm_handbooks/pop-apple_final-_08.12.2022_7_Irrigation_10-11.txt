@@ -1,0 +1,28 @@
+
+--- Page 16 (Table) ---
+| Nutrient | Salts | Quantity (g) per | Spray interval | Time of spray |
+|---|---|---|---|---|
+| element |  | 100 litres of water |  |  |
+| Zinc | Zinc sulphate | 500 | 1-2 sprays at 15 | May-June |
+|  |  |  | days interval |  |
+| Boron | Boric acid | 100 | -do- | 2 sprays, one at pink bud |
+|  |  |  |  | stage & another after petal |
+| None | None | None | None | fall in May-June |
+| Calcium | Calcium chloride | 500 | -do- | 1st spray 45 days before |
+|  |  |  |  | harvest & 2nd spray after |
+| None | None | None | None | 15 days of 1st spray |
+
+--- Page 16 (Table) ---
+| Months | Quantity of irrigation water (litre)* | None | None | None | None | None | None |
+|---|---|---|---|---|---|---|---|
+|  | 1styr | 2ndyr | 3rdyr | 4thyr | 5thyr | 6thyr | 7thyr& |
+| None |  |  |  |  |  |  | above |
+| March (Bi-weekly) | 5.0 | 5.0 | 7.5 | 7.5 | 7.5 | 10.0 | 10.0 |
+| April (Bi-weekly) | 7.5 | 7.5 | 7.5 | 10.0 | 10.0 | 12.5 | 12.5 |
+| May (Bi-weekly) | 12.5 | 12.5 | 12.5 | 15.0 | 15.0 | 15.0 | 15.0 |
+| June (Bi-weekly) | 15.0 | 15.0 | 15.0 | 17.5 | 17.5 | 20.0 | 20.0 |
+| July** | -- | -- | -- | -- | -- | -- | -- |
+| August** | -- | -- | -- | -- | -- | -- | -- |
+| September (Weekly) | 5.0 | 5.0 | 7.5 | 7.5 | 7.5 | 10.0 | 10.0 |
+| October (Weekly) | 5.0 | 5.0 | 7.5 | 7.5 | 7.5 | 10.0 | 10.0 |
+| November (Weekly) | 5.0 | 5.0 | 7.5 | 7.5 | 7.5 | 7.5 | 7.5 |

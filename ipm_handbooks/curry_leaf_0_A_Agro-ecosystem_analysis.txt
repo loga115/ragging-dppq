@@ -1,0 +1,187 @@
+
+--- Page 8 ---
+3.1.9 Fine leaf fumitory: Fumaria parviflora Lam.
+3.1.10 Corn spurry: Spergula arvensis L.
+Grassy weeds
+3.1.11 Rabbit/Crow foot grass: Dactyloctenium aegyptium (L.) Beauv.
+3.1.12 Crabgrass: Digiteria sanguinalis (L.) Willd.
+3.1.13 Barnyard grass: Echinochloa crusgalli (L.) Scop.
+3.1.14 Blue grass: Poa annua L.
+3.1.15 Canary grass: Phalaris minor Retz.
+Sedges
+3.1.16 Purple nutsedge: Cyperus rotundus L.
+3.1.17 Flat sedge: Cyperus iria L.
+II AESA based IPM
+A. Agro-ecosystem analysis
+The integrated pest management (IPM) has been evolving over the decades to address the
+deleterious impacts of synthetic chemical pesticides on environment ultimately affecting the
+interests of the farmers. The economic threshold level (ETL) was the basis for several decades
+but in modern IPM (FAO 2002) emphasis is given to AESA where farmers take decisions based
+on larger range of field observations. The health of a plant is determined by its environment
+which includes physical factors (i.e. soil, wind, rain, and sunshine hours) and biological factors
+(i.e. pests, diseases and weeds). All these factors can play a role in the balance which exists
+between herbivore insects and their natural enemies. Understanding the intricate interactions in
+an ecosystem can play a critical role in pest management.
+Decision making in pest management requires a thorough analysis of the agro-
+ecosystem. Farmer has to learn how to observe the crop, how to analyze the field situation and
+how to make proper decisions for their crop management. This process is called the AESA.
+Participants of AESA will have to make a drawing on a large piece of paper (60 x 80 cm), to
+include all their observations. The advantage of using a drawing is that it forces the
+participants/farmers to observe closely and intensively. It is a focal point for the analysis and for
+the discussions that follow, and the drawing can be kept as a record.
+AESA is an approach, which can be gainfully employed by extension functionaries and
+farmers to analyze the field situations with regards to pests, defenders, soil conditions, plant
+health and the influence of climatic factors and their relationship for growing a healthy crop.
+ The basic components of AESA are
+ Plant health at different stages
+8
+--- Page 9 ---
+ Built-in compensation abilities of plants
+ Pest and defender population dynamics
+ Soil conditions
+ Climatic factors
+ Farmers past experience
+Principles of AESA based Integrated Pest Management (IPM):
+Grow a healthy crop
+ Select a variety resistant/tolerant to major pests
+ Treat the seed with recommended pesticides especially biopesticides
+ Select healthy seeds and seedlings
+ Follow proper spacing
+ Soil health improvement (mulching and green manuring)
+ Nutrient management especially organic manures and biofertilizers based on the soil
+test results. If the dosage of nitrogenous fertilizers is too high the crop becomes too
+succulent and therefore susceptible to insects and diseases. If the dosage is too low, the
+crop growth is retarded. So, the farmers should apply an adequate for best results. The
+phosphatic fertilizers should not be applied each and every season as the residual
+phosphate of the previous season will be available for the current season also.
+ Proper irrigation
+ Crop rotation
+Observe the field regularly (climatic factors, soil and biotic factors)
+Farmers should
+ Monitor the field situation at least once a week (soil, water, plants, pests, natural
+enemies, weather factors etc.)
+ Make decisions based on the field situation and P: D ratio
+ Take direct action when needed (e.g. collect egg masses, remove infested plants etc.)
+9
+--- Page 10 ---
+Plant compensation ability
+Compensation is defined as the replacement of plant biomass lost to herbivores and has been
+associated with increased photosynthetic rates and mobilization of stored resources from
+source organs to sinks (e.g., from roots and remaining leaves to new leaves) during active
+vegetative growth period. Plant tolerance to herbivory can arise from the interaction of a variety
+of plant traits and external environmental factors. Several studies have documented such
+compensation through increased growth and photosynthetic rate.
+Understand and conserve defenders
+ Know defenders/natural enemies to understand their role through regular observations
+of the agro-ecosystem
+ Avoid the use of chemical pesticides especially with broad-spectrum activity
+Insect zoo
+In field various types of insects are present. Some are beneficial and some may be harmful.
+Generally farmers are not aware about it. Predators (friends of the farmers) which feed on
+pests are not easy to observe in crop field. Insect zoo concept can be helpful to enhance
+farmers’ skill to identify beneficial and harmful insects. In this method, unfamiliar/unknown
+predators are collected in plastic containers with brush from the field and brought to a place for
+study. Each predator is placed inside a plastic bottle together with parts of the plant and some
+known insect pests. Insects in the bottle are observed for certain time and determined whether
+the test insect is a pest (feeds on plant) or a predator (feeds on other insects).
+Pest: Defender ratio (P: D ratio):
+Identifying the number of pests and beneficial insects helps the farmers to make appropriate
+pest management decisions. Sweep net, visual counts etc. can be adopted to arrive at the
+numbers of pests and defenders. The P: D ratio can vary depending on the feeding potential of
+natural enemy as well as the type of pest. The natural enemies of curry leaf pests can be
+divided into 3 categories 1. parasitoids; 2. predators; and 3. pathogens. The important natural
+enemies in curry leaf are given in ecological engineering on page …..
+Model agro-ecosystem analysis chart
+Date:
+Village:
+Farmer:
+10
+--- Page 11 ---
+Pests Defenders
+Decision taken based on the
+analysis of field situation
+Soil condition :
+Weather condition :
+Diseases types and severity:
+Weeds types and intensity :
+Rodent damage (if any) :
+No. of insect pests :
+No. of natural enemies :
+P: D ratio :
+The general rule to be adopted for management decisions relying on the P: D ratio is 2:
+1. However, some of the parasitoids and predators will be able to control more than 2 pests.
+Wherever specific P: D ratios are not found, it is safer to adopt the 2: 1, as P: D ratio. Whenever
+the P: D ratio is found to be favourable, there is no need for adoption of other management
+strategies. In cases where the P: D ratio is found to be unfavourable, the farmers can be
+advised to resort to inundative release of parasitoids/predators depending upon the type of pest.
+In addition to inundative release of parasitoids and predators, the usage of microbial
+biopesticides and biochemical biopesticides such as insect growth regulators, botanicals etc.
+can be relied upon before resorting to synthetic chemical pesticides.
+11
+--- Page 12 (Table) ---
+| Predators/ Parasitoids | Feeding potential/ Egg laying capacity |
+|---|---|
+| Lady bird beetle | Predatory rate of adult coccinellid on aphids is 50 aphids per
+day |
+| Hover fly | 1st instar larva can consume 15-19 aphids/day
+2nd instar larva can consume 45-52 aphids/day
+3rd instar larva can consume 80-90 aphids/day
+In total life cycle they can consume approx. 400 aphids. |
+| Green Lace wing | Each larva can consume 100 aphids, 329 pupa of whitefly and
+288 nymphs of jassids |
+| Reduviid bug | 1st & 2nd nymphal instars can consume 1 small larva/day
+3rd & 4th nymphal instars can consume 2 to 3 medium
+larvae/day
+5th nymphal instar & adult can consume 3 to 4 big larvae/day
+In total life cycle they can consume approx. 250 to 300 larvae |
+| Spider | 5 big larvae/day |
+| Predatory mite
+http://www.eduwebs.org/bugs/predatory_mites.htm | Predatory rate of adult is 20-35 phytophagous
+mites/female/day |
+| Bracon hebetor | Egg laying capacity is 100-200 eggs/female. 1-8 eggs/larva |
+| Trichogramma sp | Egg laying capacity is 20-200 eggs/female. |
+
+--- Page 13 ---
+factors of the crop ecosystem. The past experience of the farmers should also be considered for
+decision making. However, as field conditions continue to change and new technologies
+become available, farmers need to continue improving their skills and knowledge.
+ Farmers are capable of improving farming practices by experimentation
+ Farmers can share their knowledge with other farmers
+AESA methodology
+ Go to the field in groups (about 5 farmers per group). Walk across the field and choose
+20 plants/acre randomly. Observe keenly each of these plants and record your
+observations:
+o Plant: Observe the plant height, number of branches, crop stage, deficiency
+symptoms etc.
+o Pests: Observe and count pests at different places on the plant.
+o Defenders (natural enemies): Observe and count parasitoids and predators.
+o Diseases: Observe leaves and stems and identify any visible disease symptoms
+and severity.
+o Rats: Count number of plants affected by rats.
+o Weeds: Observe weeds in the field and their intensity.
+o Water: Observe the water situation of the field.
+o Weather: Observe the weather condition.
+ While walking in the field, manually collect insects in plastic bags. Use a sweep net to
+collect additional insects. Collect plant parts with disease symptoms.
+ Find a shady place to sit as a group in a small circle for drawing and discussion.
+ If needed, kill the insects with some chloroform (if available) on a piece of cotton.
+ Each group will first identify the pests, defenders and diseases collected.
+ Each group will then analyze the field situation in detail and present their observations
+and analysis in a drawing (the AESA drawing).
+ Each drawing will show a plant representing the field situation. The weather condition,
+water level, disease symptoms, etc. will be shown in the drawing. Pest insects will be
+drawn on one side. Defenders (beneficial insects) will be drawn on another side. Write
+the number next to each insect. Indicate the plant part where the pests and defenders
+were found. Try to show the interaction between pests and defenders.
+ Each group will discuss the situation and make a crop management recommendation.
+ The small groups then join each other and a member of each group will now present
+their analysis in front of all participants.
+ The facilitator will facilitate the discussion by asking guiding questions and makes sure
+that all participants (also shy or illiterate persons) are actively involved in this process.
+ Formulate a common conclusion. The whole group should support the decision on what
+field management is required in the AESA plot.
+ Make sure that the required activities (based on the decision) will be carried out.
+ Keep the drawing for comparison purpose in the following weeks.
+Data recording
+Farmers should record data in a notebook and drawing on a chart
+13

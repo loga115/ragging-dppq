@@ -1,0 +1,40 @@
+
+--- Page 13 ---
+AESA based IPM – Okra
+AESA based IPM Package for Okra
+I. PESTS
+A. Pests of National Significance
+1. Insect and mite pests
+1.1 Shoot and fruit borer: Earias vitella (Fabricius)
+E. insulana (Boisduval) (Lepidoptera: Noctuidae)
+1.2 Gram pod borer: Helicoverpa armigera (Hübner)
+(Lepidoptera: Noctuidae)
+1.3 Jassids: Amrasca biguttula biguttula Ishida (Hemiptera:
+Cicadellidae)
+1.4 Aphids: Aphis gossypii Glover (Hemiptera: Aphididae)
+1.5 Whitefly: Bemisia tabaci (Gennadius) (Hemiptera:
+Aleyrodidae)
+1.6 Red spider mite: Tetranychus spp. (Acarina: Tetranychidae)
+2. Diseases
+2.1 Damping off: Pythium aphanidermatum (Edson) Fitzp
+2.2 Yellow vein mosaic disease: Yellow Vein Mosaic Virus
+2.3 Powdery mildew: Erysiphe cichoracearum DC.
+2.4 Leaf spot: Cercospora malayensis F. Stevens & Solheim
+3. Weeds
+3.1 Major Kharif weeds
+Broadleaf weeds
+3.1.1 Pigweed: Amaranthus viridis Hook. F. (Amaranthaceae)
+3.1.2 Swine cress: Coronopus didymus (L.) Sm. (Brassicaceae)
+3.1.3 Black nightshade: Solanum nigrum L. (Solanaceae)
+3.1.4 Common purselane: Portulaca oleracea L. (Portualacaceae)
+3.1.5 False amaranth: Digera arvensis Forssk. (Amaranthaceae)
+Grassy weeds
+3.1.6 Rabbit/Crow foot grass: Dactyloctenium aegyptium (L.)
+Beauv. (Poaceae)
+3.1.7 Crabgrass: Digiteria sanguinalis (L.) Willd. (Poaceae)
+3.1.8 Barnyard grass: Echinochloa crusgalli (L.) Scop. (Poaceae)
+Sedges
+3.1.9 Purple nutsedge: Cyperus rotundus L. (Cypraceae)
+3.1.10 Flat sedge: Cyperus iria L. (Cypraceae)
+3.2 Major Rabi weeds
+0 

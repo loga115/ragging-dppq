@@ -1,0 +1,19 @@
+
+--- Page 18 (Table) ---
+| Light | Medium | Heavy |
+|---|---|---|
+| 1-10 plants/m2 | 10-30 plants/m2 | More than 30 plants/m2 |
+
+--- Page 18 (Table) ---
+| Light | Medium | Heavy |
+|---|---|---|
+| 1-20 plants/m2 | 20-70 plants/m2 | 70 or over plants/m2 |
+
+--- Page 18 (Table) ---
+| Light | Medium | Heavy |
+|---|---|---|
+| 1-2 plants/m2 | 2-10 plants/m2 | 10 or over plants/m2 |
+
+--- Page 18 (Table) ---
+|  | 10 |  |
+|---|---|---|

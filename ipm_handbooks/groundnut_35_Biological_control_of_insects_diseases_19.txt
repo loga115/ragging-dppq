@@ -1,0 +1,41 @@
+
+--- Page 29 (Table) ---
+|  |
+|---|
+| 19 |
+
+--- Page 30 (Table) ---
+| Name of the Predator/
+Parasitoid/Pathogens | Pest | Stage attacked |
+|---|---|---|
+| Ants | Soft bodied insects | Eggs and larvae |
+| Braconids / Ichneumonid wasps | Lepidoptera | Larval and pupal stage |
+| Damsel flies / Dragon flies | All insects including Jassids,
+H. armigera and S. litura | Larval and adult stage |
+| Earwig (Carcinophorids) | Lepidoptera | Larval stage |
+| Flower bugs (Anthocorids) | Thrips
+Mites
+Lepidoptera
+Aphids | Eggs and young larvae of
+lepidopteron pests. Adults and
+nymph of aphids, mites & thrips. |
+| Green lace wing (Chrysopids) Pest | Soft bodied insects (including small
+larvae) | Eggs and larvae |
+| Green muscardine fungus
+(Metarrhizium anisopliae). | Lepidoptera, Jassids and Coleoptera | Larval stage |
+| Ground beetle (Carabids) | Aphids, Mealy Bugs, Jassids, Thrips | Nymph and adult stages |
+| Hover flies (Syrphids) | Aphids | All stages |
+| Lady bird beetles (Coccinellids) | Lepidoptera Bugs | Nymph and adult stages |
+| Nuclear Polyhydrosis Virus | Lepidoptera | Larval stage |
+| Preying mantids | All insects (including grasshopper) | All stages |
+| Rober fly | Helicoverpa, Spodoptera and
+Grasshopper | Larvae and adult stages |
+| Rove beetle (Staphilinids) | Soft bodied insects | Nymph and adult stages |
+| Shield bugs (Predatory Pentatomid) | Lepidoptera Aphids | Immature and adults stage |
+| Spiders | All insects | All stages preferably moving stages |
+| Trichogrammatids | Lepidoptera | Eggs stage |
+
+--- Page 30 (Table) ---
+|  |
+|---|
+| 20 |

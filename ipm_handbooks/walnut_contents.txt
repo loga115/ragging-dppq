@@ -1,0 +1,33 @@
+--- Page 6 ---
+Contents
+Walnut - Plant description:
+I. Pests
+A. Pests of National Significance
+1. Insect pests
+2. Diseases
+3. Weeds
+B. Pests of Regional Significance
+1. Insect pests
+II. Agro-ecosystem analysis (AESA) based integrated pests management (IPM)
+A. AESA
+B. Field scouting
+C. Surveillance through pheromone trap
+D. Yellow pan water /sticky traps
+E. Light traps
+III. Ecological engineering for pest management
+IV. Crop stage-wise IPM
+V. Insecticide resistance and its management
+VI. Nutritional deficiencies/disorders
+VII. Common weeds
+VIII. Description of insect pests
+IX. Description of diseases
+X. Safety measures
+A. At the time of harvest
+B. During post-harvest storage
+XI. Do’s and Don’ts in IPM
+XII. Safety parameters in pesticide usage
+XIII. Basic precautions in pesticide usage
+XIV. Pesticide application techniques
+XV. Operational, calibration and maintenance guidelines in brief
+XVI. References
+6

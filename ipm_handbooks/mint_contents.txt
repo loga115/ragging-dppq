@@ -1,0 +1,31 @@
+--- Page 3 ---
+Contents
+Mint- plant description
+I. Major Pests
+A. Pests of National Significance
+1. Insect and mite pests
+2. Diseases
+3. Weeds
+4. Nematodes
+II Agro-ecosystem analysis (AESA) based Integrated Pest Management (IPM)
+A. AESA
+B. Field scouting
+C. Surveillance through pheromone trap catches
+D. Yellow pan water trap/sticky traps
+E. Light traps
+F. Nematode extraction
+III. Ecological engineering for pest management
+IV. Resistant/ tolerant Varieties
+V. Crop stage-wise IPM
+VI. Insecticide resistance and its management
+VII. Common weeds
+VIII. Description of insect pests
+IX. Description of diseases
+X. Safety measures
+A. At the time of harvest
+B. Post-harvest storage
+XI. Do’s and Don’ts in IPM
+XII. Basic precautions in pesticides usage
+XIII. Pesticide application techniques
+XIV. Operational, calibration and maintenance guidelines in brief
+XV. References

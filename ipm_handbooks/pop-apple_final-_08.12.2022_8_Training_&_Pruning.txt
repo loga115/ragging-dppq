@@ -1,0 +1,203 @@
+
+--- Page 17 ---
+In Micro irrigation system, four emitters/plant each having a discharge rate of 4 litre/hour.
+Under conventional surface irrigation, a total of 8 irrigations, each of 4 cm (40 litre water for a
+)
+tree basin of 1.0 m2) at 20 days interval in March and April and at 10 days interval during May
+and June.
+Integrated Water Management
+Proper irrigation is essential to maintaining a healthy and productive apple orchard. Over
+irrigation slows root growth, increases the potential for iron chlorosis on alkaline soils, and
+leaches nitrogen, sulphur and boron out of the root zone leading to nutrient deficiencies.
+Excessive soil moisture also provides an environment ideal for crown and collar rots. Over
+irrigation can also induce excessive vegetative vigour. Applying insufficient irrigation water
+results in drought stress and reduced fruit quality.
+8. TRAINING & PRUNING
+ In medium and high-density orchards on clonal rootstock, the main principles of training
+and pruning are-
+ To encourage rapid canopy development.
+ To minimize the pruning of young trees in favour of early intervention (pinching out
+of unsuitable growth) and branch training (to maximize the use of available
+branches).
+ In high density orchards, the trees are to be trained either with Tall Spindle or Mini
+Centre systems. While doing the training and pruning of trees in these planting
+systems, the following points are to be kept in mind.
+ Keep only weak and horizontal branches. Remove upright and strong growing
+branches.
+ Make monthly thinning cuts, tipping cuts only in special situations such as forcing of
+laterals in an area devoid of branches.
+ Make 'Dutch' or bevel cuts on branches > 3-4 years of age to recycle back to axis.
+ Tie or put weight on branches as much as possible especially new succulent branches
+in the late summer.
+11
+--- Page 18 ---
+9. AGRO-ECOSYSTEM ANALYSIS (AESA) BASED DECISION MAKING
+FOR PEST MANAGEMENT
+9.1 AESA
+The health of a plant is determined by its environment. This environment includes abiotic
+factors (i.e. sun, rain, wind and soil nutrients) and biotic factors (i.e. pests, diseases and weeds).
+All these factors can play a role in the balance, which exists between insect-pests and their
+natural enemies. If we understand the whole system of interactions, we can use this knowledge to
+reduce the negative impact of pests and diseases.
+Decision making in Integrated Pest Management requires a thorough analysis of the agro-
+ecosystem. Farmers should learn to observe the crop, how to analyze the field situation and how
+to make the proper decisions for their crop management. This process is called the Agro-Eco-
+System Analysis (AESA).
+9.2 AESA involves three steps
+Observation → Analysis → Decision making
+Farmers should make a drawing on a large piece of paper, in which they should include
+all their observations. The advantage of using a drawing is that it forces them to observe closely
+and intensively. It is a focal point for the analysis and for the discussions that follow, and the
+drawing can be kept as a record.
+9.3 Principles of AESA based IPM
+9.3.1 Grow a Healthy Crop
+ Select a variety resistant/tolerant to major pests.
+ Treat the seeds/seedlings/planting material with recommended pesticides especially
+Biopesticides.
+ Select healthy seeds/seedlings/planting material.
+ Follow proper spacing.
+ Soil health improvement (mulching and green manuring wherever applicable).
+12
+--- Page 19 ---
+ Nutrient management especially organic manures and bio fertilizers based on the soil test
+results. If the dosage of nitrogenous fertilizers is too high the crop becomes too succulent
+and therefore susceptible to insects and diseases. If the dosage is too low, the crop growth
+is retarded. So, the farmers should apply an adequate amount for best results. The
+phosphatic fertilizers should not be applied each and every season as the residual
+phosphate of the previous season will be available for the current season also.
+ Proper irrigation
+9.3.2 Observe the Orchard Regularly (climatic factors, soil and biotic factors)
+Farmers should-
+ Monitor the field situation of the orchard at least once a week (soil, water, plants, pests,
+natural enemies, weather factors etc.)
+ Make decisions based on the field situation and Pest: Defender (P: D) ratio.
+ Take direct action when needed (e.g. remove infested plants)
+9.3.3 Plant Compensation Ability
+Compensation is defined as the replacement of plant biomass lost to herbivores and has
+been associated with increased photosynthetic rates and mobilization of stored resources from
+source organs to sinks (e.g., from roots and remaining leaves to new leaves) during active
+vegetative growth period. Plant tolerance to herbivory can arise from the interaction of a variety
+of plant traits and external environmental factors. Several studies have documented such
+compensation through increased growth and photosynthetic rate.
+9.3.4 Understand and Conserve Defenders
+ Know defenders/natural enemies to understand their role through regular observations of
+the agroecosystem
+ Avoid the use of chemical pesticides especially with broad-spectrum activity.
+13
+--- Page 20 ---
+Pest: Defender Ratio (P: D ratio)
+9.3.5 Decision Taken based on the Analysis of Field Situations:
+Soil conditions :
+Weather conditions :
+Diseases types and severity :
+Weeds types and intensity :
+Rodent damage (if any) :
+No. of insect pests :
+No. of natural enemies :
+P: D ratio :
+Identifying the number of pests and beneficial insects helps the farmers to make
+appropriate pest management decisions. Sweep net, visual counts etc. can be adopted to arrive at
+14
+--- Page 21 (Table) ---
+|  | Natural enemies |  |  | Attractant/repellent/trap plants |  |
+|---|---|---|---|---|---|
+|  | San Jose scale: | None | None | None |  |
+|  | Parasitoids:Encarsia perniciosiand Aphytis sp |  |  | Sunflower family, carrot family, buckwheat |  |
+| None | (nymphal and adult) etc. | None |  | None | None |
+| None | Predators:Coccinellid (Chilocorusinfernalis, | None | None | None | None |
+| None | Pharoscymnusflexibilis) etc. | None | None | None | None |
+|  | Woolly Apple aphid : | None | None | None |  |
+|  | Parasitoids:Aphelinusmali (nymphal and adult) |  |  | Attractant plants: Carrot family, sunflower family, |  |
+| None | Predators:Coccinellids (Coccinellaseptempunctata, | None | None | buckwheat, alfalfa, cosmos (minute pirate bug and | None |
+| None | Menochilussexmaculatus), lacewings | None | None | lacewing, syrphids, coccinellids) etc. | None |
+| None | (Chrysoperlazastrowisillemi), syrphid flies | None |  | None | None |
+| None | (Syrphusconfrator, Episyrphusbalteatus) etc. | None | None | None | None |
+|  | European Red Mite : | None | None | None |  |
+|  | Predators: Lacewings |  |  | Carrot family, bishop’s weed (spider mite |  |
+| None | (Chrysoperlazastrowisillemi), predatory mites | None | None | destroyer) | None |
+| None | (Amblyseius fallacies and Zitzelliamali), | None | None | Sunflower family, marigold, buckwheat, | None |
+| None | Coccinellids(Stethoruspunctum) etc. | None | None | spearmint (ladybird beetle) | None |
+|  | None | None | None | Carrot family, sunflower family, buckwheat, | None |
+| None | None | None | None | alfalfa, shrubs (minute pirate bug) | None |
+| None | None | None | None | French bean (predatory mites) | None |
+| None | None | None | None | Berseem clover, sub-terranean clovers (big eyed | None |
+| None | None | None | None | bugs) | None |
+|  | Tent caterpillar : | None | None | None |  |
+|  | Parasitoids:Tachinid fly etc. |  |  |  |  |
+|  | Indian gypsy moth : | None | None | None |  |
+|  | Parasitoids:Anastatuiskashmiriensis(egg), |  |  | Attractant plants: Carrot family, sunflower |  |
+| None | Telenomussp (egg), Cotesiamelanoscela(larval), | None | None | family, buckwheat, alfalfa, corn, shrubs | None |
+| None | Glyptapantelosindiensis(larval), G. | None | None | (minute pirate bug and lacewing) | None |
+| None | flevicoxis(larval), tachinid (Pales sp) (larval), | None | None | Nectar rich plants with small flowers i.e. anise, | None |
+| None | Brachymeriaintermedia(pupal), B. lasus(pupal) etc. | None | None | caraway, dill, parsley, mustard, sunflower, | None |
+
+--- Page 22 (Table) ---
+|  | None | None |  | buckwheat and cowpea (Braconid wasp) |  |
+|---|---|---|---|---|---|
+|  | Blossom thrips : | None | None | None |  |
+|  | Predators:Antlion, predatory thrips, coccinellids, |  |  | French bean (predatory thrips) |  |
+| None | anthocorids, lygaeids etc. | None | None | Carrot family, sunflower family, marigold, | None |
+|  | None | None | None | buckwheat, spearmint (syrphid fly, lacewing, | None |
+| None | None | None | None | minute pirate bug, damsel bug and ladybird | None |
+| None | None | None | None | beetle) | None |
+|  | Apple maggot : | None | None | None |  |
+|  | Parasitoids:Diachasmimorpha sp, |  |  |  |  |
+
+--- Page 23 ---
+should be random. In each of the selected trees, the observations are to be made from four
+directions viz., East, South, West and North (make it a habit to start at East direction of a tree
+and follow anticlockwise direction). Use either beat or tap method for taking observations on
+pests’ samples.
+Survey/ Observation for Insect Pests
+Woolly Apple aphids, San Jose scales, and mites: Count and record the number of both
+nymphs and adults on five randomly selected leaves per plant.
+Blossom thrips: Count and record the number of nymphs and adults of thrips present on five
+terminal leaves per plant (tapping method also can be used to count thrips).
+Apriona, Dorysthenes, Lymantria: Number of larvae of Apriona (stem borer), Dorysthenes
+(root borer) and Lymantria (foliage feeder) on individual plants should be counted using a
+suitable procedure.
+For diseases: Whenever scouting, be aware that symptoms of plant disease problems may be
+caused by any biotic factors such as fungal, bacterial, viral pathogens or abiotic factors such as
+weather, fertilizers, nutrient deficiencies, pesticides and abiotic soil problems. In many cases, the
+cause of the symptom is not obvious. Close examination, and laboratory culture and analysis are
+required for proper diagnosis of the causal agent of disease. Generally fungal diseases cause the
+obvious symptoms with irregular growth, pattern & colour (except viruses), however abiotic
+problems cause regular, uniform symptoms. Pathogen presence (signs) on the symptoms can also
+be observed like fungal growth, bacterial ooze etc. Specific and characteristic symptoms of the
+important plant diseases are given in description of diseases section.
+Root sampling: Always check plants that appear unhealthy. If there are no obvious symptoms
+on plants, examine plants randomly and look for lesions or rots on roots and stems. Observe the
+signs of the causal organism (fungal growth or ooze). It is often necessary to wash the roots with
+water to examine them properly. If the roots are well developed, cut them to examine the roots
+for internal infections (discoloration& signs). Count the total number of roots infested/infected
+due to rotshould be counted and incidence should be recorded.
+17
+--- Page 24 ---
+Leaf sampling: Examine all leaves and/or sheaths of each plant for lesions. Leaf diseases cause
+most damage during the seedling and flowering stages of plant growth. Observe for the
+symptoms and signs on the infected plant parts. Determine the percent area of leaf/sheath
+infection by counting the number of leaves (leaf area diameter)/plant infected due to disease and
+incidence should be recorded.
+Symptoms of Apple scab infestation on leaves
+Stem, flower and fruit sampling: Carefully examine the stem, flower and fruit of plants for
+symptoms and signs of fungal or bacterial diseases. The stem, flower and fruit should be split or
+taken apart and examined for discoloration caused by fungi and bacteria. Count the number of
+stems, flowers and fruits infected due to disease and percent disease incidence should be
+recorded.
+For weeds: The goal of weed scouting is to assess the infestation level of known weeds as pests
+and detect new weeds that may be at very low levels so that action can be taken to control or
+prevent them from becoming an economic concern. In some cases, early detection of a weed can
+make eradication possible.
+Begin scouting as soon as weeds appear in the field and continue until freeze-up. Record stages
+of growth of all the weeds and the number of each weed species/square meter. Frequently, all
+scouting patterns must be used since weed habitat can be very species specific. Each field usually
+requires a pattern for a uniform sample and samples in low areas and field margins or ditches to
+assess immediate or future risk from weeds left uncontrolled. Detailed counts of the number of
+weeds per square meter provide the ideal record of a weed problem.
+9.5 Monitoring through pheromone trap catches for Argyresthia, Archips, Apriona,
+Dorysthenes, and Lymantria:
+Pheromone traps @ 4-5/acre have to be installed, if available, for Argyresthia, Archips,
+Apriona, Dorysthenes and Lymantria. Fix the traps to the supporting pole at the height of mid
+canopy. Change the lures once in 2-3 weeks. Number of moths/trap/weeks should be counted and
+recorded.
+18

@@ -1,0 +1,756 @@
+
+--- Page 60 (Table) ---
+| 1) Yellow vein mosaic virus: |
+|---|
+| Very serious constraint in bhindi production throughout the country
+Gemini virus having spherical bipartite particles with ss DNA as genome
+Damage symptoms:
+•
+Yellowing of the entire network of veins in the leaf blade (vein
+clearing) is the characteristic symptom.
+•
+In severe infections the younger leaves turn yellow, become reduced
+in size and the plant is highly stunted
+•
+In a field, most of the plants may be diseased and the infection may
+start at any stage of plant growth
+•
+Infection restricts flowering and fruits are not formed, if formed, turn
+smaller, harder and rough.
+•
+Loss in fruit yield ranges from 50-00% based on disease incidence
+Yellow vein mosaic visus symptoms; Photo by: SK Sain
+Survival and spread:
+Primary: Virus particles in infected plants and collateral hosts like Hibiscus
+tetraphyllus, Croton sparsiflora and Ageratum spp
+Secondary: Virus particles transmitted by whitefly Bemisia tabaci
+*For management refer to page number 2 |
+| 2) Cercospora leaf spot: Cercospora malayensis F. Stevens & Solheim |
+| Damage symptoms:
+•
+C. malayensis causes brown, irregular spots and C. abelmoschi causes sooty
+black, angular spots on lower surface of leaves Both the leaf spots cause
+severe defoliation and are common during humid season |
+
+--- Page 61 (Table) ---
+| Disease symptom on leaf; Photo by : SKSain
+Survival and spread:
+Primary: The fungi survive through conidia and stromata on crop refuse in
+soil
+Secondary: Wind dispersed conidia
+*For management refer to page number 24 |
+|---|
+| 3) Powdery mildew: Erysiphe cichoracearum DC. |
+| Damage symptoms:
+•
+Grayish powdery growth occurs on the under as well as on the uppe
+surface of the leaf
+•
+Affected leaves turn yellow and drop off leading to severe yield loss
+Powdery mildew symptoms
+of okra foliage: Photo by:
+SK Sain
+Survival and spread:
+Primary: Dormant mycelium
+and cleistothecia in crop residue
+Secondary: Wind dispersed conidia
+*For management refer to page number 24 |
+
+--- Page 62 (Table) ---
+| 4 Damping off: Pythium aphanidermatum |
+|---|
+| Damage symptoms:
+•
+Damping off occurs in two stages, i.e. the pre-emergence and the post-
+emergence phase.
+•
+In the pre-emergence the phase the seedlings are killed just before they
+reach the soil surface.
+•
+The young radical and the plumule are killed and there is complete
+rotting of the seedlings.
+•
+The post-emergence phase is characterized by the infection of the
+young, juvenile tissues of the collar at the ground level.
+•
+The infected tissues become soft and water soaked. The seedlings
+topple over or collapse.
+http://www.infonet-biovision.org/res/res/files/528.400x300.jpeg
+Favourable conditions:
+•
+High humidity, high soil moisture, cloudiness and low temperatures
+below 24° C for few days are ideal for infection and development of
+disease.
+•
+Crowded seedlings, dampness due to high rainfall, poor drainage and
+excess of soil solutes hamper plant growth and increase the pathogenic
+damping-off.
+Survival and spread:
+Primary: Soil, Seed, Water
+Secondary: Conidia through rain splash or wind
+*For management refer to page number 8 |
+
+--- Page 63 ---
+AESA based IPM – Okra
+Diseases life cycle
+1. Damping off: Pythium debaryanum R. Hesse
+2. Powdery mildew: Erysiphe cichoracearum DC.
+3. Cercospora leaf spot: Cercospora malayensis F. Stevens & Solheim
+50 5
+--- Page 64 (Table) ---
+| S.
+No. | Do’s |  | Don’ts |
+|---|---|---|---|
+| . | Deep ploughing is to be done
+on bright sunny days during the
+months of May and June.
+The field should be kept exposed
+to sun light at least for 2-3
+weeks |  | Do not plant or irrigate
+the field after ploughing,
+at least for 2-3 weeks,
+to allow desiccation of
+weed’s bulbs and/or
+rhizomes of perennial
+weeds. |
+| 2. | Adopt crop rotation. |  | Avoid growing monocrop. |
+| 3. | Grow only recommended
+varieties. |  | Do not grow varieties not
+suitable for the season or
+the region. |
+| 4 | Sow early in the season |  | Avoid late sowing as this
+may lead to reduced yields
+and incidence of white
+grubs and diseases. |
+| 5 | Always treat the seeds with
+approved chemicals/bio products
+for the control of seed borne
+diseases/pests. |  | Do not use seeds without
+seed treatment with
+biocides/chemicals. |
+
+--- Page 65 (Table) ---
+| 6. | Sow in rows at optimum depths
+under proper moisture conditions
+for better establishment. |  | Do not sow seeds beyond
+5-7 cm depth. |
+|---|---|---|---|
+| 7. | Apply only recommended
+herbicides at recommended
+dose, proper time, as appropriate
+spray solution with standard
+equipment along with flat fan or
+flat jet nozzles. |  | Pre-emergent as well
+as soil incorporated
+herbicides should not be
+applied in dry soils. Do not
+apply herbicides along
+with irrigation water or
+by mixing with soil, sand
+or urea. |
+| 8. | Maintain optimum and healthy
+crop stand which would be
+capable of competing with
+weeds at a critical stage of crop
+weed competition |  | Crops should not be
+exposed to moisture
+deficit stress at their
+critical growth stages. |
+| 9 | Use NPK fertilizers as per the soil
+test recommendation. |  | Avoid imbalanced use of
+fertilizers. |
+| 0 | Use micronutrient mixture
+after sowing based test
+recommendations. |  | Do not apply any
+micronutrient mixture
+after sowing without test
+recommendations. |
+|  | Conduct AESA weekly in the
+morning preferably before 9 a.m.
+Take decision on management
+practice based on AESA and P: D
+ratio only. |  | Do not take any
+management decision
+without considering AESA
+and P: D ratio |
+| 2 | Install pheromone traps at
+appropriate period. |  | Do not store the
+pheromone lures at
+normal room temperature
+(keep them in refrigerator) |
+| 3 | Release parasitoids only after
+noticing adult moth catches
+in the pheromone trap or as
+pheromone trap or as per field
+observation |  | Do not apply chemical
+pesticides within seven
+days of release of
+parasitoids. |
+| 4 | Apply NPV at recommended dose
+when a large number of egg masses
+and early instar larvae are noticed.
+Apply NPV only in the evening
+hours after 5 pm. |  | Do not apply NPV on late
+instar larva and during
+day time. |
+
+--- Page 66 (Table) ---
+| 5 | In case of pests which are active
+during night like Noctuids spray
+recommended biopesticides/
+chemicals at the time of their
+appearance in the night. |  | Do not spray pesticides
+at midday since, most of
+the insects are not active
+during this period. |
+|---|---|---|---|
+| 6 | Spray pesticides thoroughly to
+treat the undersurface of the
+leaves, particularly for mites,
+whiteflies etc. |  | Do not spray pesticides
+only on the upper surface
+of leaves. |
+| 7 | Apply short persistent pesticides
+to avoid pesticide residue in the
+soil and produce. |  | Do not apply pesticides
+during preceding 7 days
+before harvest. |
+| 8 | Follow the recommended
+procedure of trap crop
+technology. |  | Do not apply long
+persistent on trap crop,
+otherwise it may not
+attract the pests and
+natural enemies. |
+
+--- Page 67 (Table) ---
+| noitacilppa
+tsevrah
+gnitiaW tsal
+doirep
+morf
+ot | setahpsohponagrO | -- | setamabraC | -- | sdiorhtaryp
+citehtnyS | 3 | 7 |
+|---|---|---|---|---|---|---|---|
+| gninosiop
+fo
+tnemtaerT | None | ,gninosiop .dednemmocer
+,stluda litnu
+slavretni
+rof
+PO gm .rucco
+fo smotpmys 4-2( si )nerdlihc etunim noitaziniporta
+eniporta
+0-5
+rof
+emertxe fo noitcejni gm 0.-5.0 ta detaepeR fo
+sngis
+roF | None | nim
+gm 6-5( ,ngis
+2 doog
+taeper
+rucer
+-noitavilas tsehc
+.gm ot
+4--noitcejni nigeb dedeen
+evissecxe
+smotpmys
+eniporta
+eniportA )lavretni
+nehw erom | None | si
+tnemtaerT
+.citamotpmys
+.etoditna
+cfiiceps yllaitnesse
+oN | desu
+elbategev
+E eb
+nimativ
+yam
+ylppa
+maerc
+ylppa
+,elbaliava
+gniyrd ro deveihca
+lio
+ehT
+retfa ,niks fi lio ro ton fI .elbaliava revo yllarebil .saera yldetaeper si feiler
+maerc lufniap
+no litnu
+fI lio |
+| gninosiop
+smotpmyS | None | ,sdileye
+,yteixna lausiv
+,ehcadaeh
+dna fo
+,ssenkaew eugnot tnemriapmi
+,aixerona-dliM
+,ssenizzid fo
+sromert ,sisoim ytiuca | None | ,gnitaews ,aesuan cirtsagipe
+,slipup ,noitanidrocni
+esuforp ,aehrraid,gnitimov t ni
+fo ssenthgit
+noitcirtsnoC
+,noitavilas
+elcsum
+,niap | None | ,aesuan noitatirri
+,niks
+.cte
+dna
+,noitatiplap ,ecaf noitatsefinam
+seye
+dehsufl
+,taorht,eson
+,ehcadaeH ,gnitimov
+cigrella
+fo | ,ehcadaeh ralucsum
+hcus
+,trofmocsid yraropmet
+sa
+esuac ,gnitimov hcus
+yam stceffe .noitanidroocni
+cfiicepsnon ;ssenkaew dna
+noitsegnI ,aesuan ,ssenkaew
+suovren metsys sromert
+sa ro |
+| serusaem
+diA
+tsriF | None |  | None |  | None |  | a evig htuom suoicsnocnu
+sselnu yb
+ecudni ton
+os yb
+gnitimov od od gnihtyna
+ton ot ,rotcod nosrep
+oD dlot na ot |
+| noitacfiissalc
+drazah
+OHW
+fo | None | suodrazah
+III ylthgils
+ssalC | None | suodrazah
+b
+I ssalC ylhgih | None | yletaredoM suodrazah
+II
+ssalC |  |
+| fo
+ruoloC yticixot elgnairt | None |  | None |  | None |  |  |
+| noitacfiissalC
+edicitcesni
+rep selur
+sa | None | yletaredoM
+cixot | None | ylemertxE
+cixot | None | cixot
+ylhgiH |  |
+| None | None | noihtalaM | None | narufobraC | None | None | None |
+| edicitseP | None | None | None | None | None | -emrepyC
+nirht | etarelavneF |
+| .S oN | None | . | None | .2 | None | 3 | 4 |
+
+--- Page 68 (Table) ---
+| 5 |  | sdionitocinoeN | 5 | 3 | snitcemrevA |
+|---|---|---|---|---|---|
+| si
+tnemtaerT
+.etoditna
+.citamotpmys
+cfiiceps
+on yllaitnesse
+si
+erehT |  | None | si
+tnemtaerT
+.citamotpmys
+.etoditna
+cfiiceps yllaitnesse
+oN | si
+tnemtaerT
+.citamotpmys
+.etoditna
+cfiiceps yllaitnesse
+oN | None |
+| .delahni ssenisword
+.niks
+ro dna
+dewollaws esuac
+seye
+ot yam
+gnitatirrI
+fi sropaV
+cixoT | fi
+lufmrah .yawria ,gnihcti ssenbmun
+eb sretne yraropmet dellac
+yaM ro
+.ssenizzid dna gninrub ,niks
+dewollaws esuac desopxe aisehtserap
+,gnilgnit
+dna yaM
+fo | None |  | debrosba diovA .tsim .noitatirri
+.delahni yarps
+,dewollaws eye
+ro
+ro ropav etaredom
+niks
+fi gnihtaerb
+lufmraH hguorht sesuaC | None |
+| evig
+a
+sselnu yb
+ecudni ton
+os
+gnitimov od od gnihtyna
+ton ot ,rotcod
+oD dlot | na
+ot suoicsnocnu
+htuom
+nosrep
+yb | None | pis fi retaw .wollaws ecudni sselnu yb lortnoc .rotcod htuom suoicsnocnu
+nosrep os evig yb
+fo gnitimov od nosiop ro gnihtyna
+ssalg ot ton ot retnec ton
+evaH a elba oD dlot a oD na ot | fi a evig htuom suoicsnocnu
+pis retaw .wollaws ecudni sselnu yb ton
+nosrep os yb
+fo gnitimov od od gnihtyna
+ssalg ot ton ot ,rotcod nosrep
+evaH a elba oD dlot na ot | None |
+|  |  | None |  |  | None |
+|  |  | None |  |  | None |
+|  |  | None |  | cixot
+ylhgiH | None |
+| None | None | None | -ohtemaihT
+max | dirpolcadimI | None |
+| nirhtolahyc
+-adbmaL |  | None | None | None | None |
+| 5 |  | None | 6 | 7 | None |
+
+--- Page 69 (Table) ---
+| 5 | srotaluger
+htworg
+tcesnI |  | sedimaid
+cilinarhtnA | 5 | sedicignuF | -- | -- |
+|---|---|---|---|---|---|---|---|
+| ni
+laocrahc
+cacepi
+lacidem
+ro
+yldetaeper retaw
+fo
+ytitnauq
+retsinimdA
+egral | None | si
+tnemtaerT
+citamotpmys
+.etoditna
+cfiiceps yllaitnesse
+oN | None |  | None | si
+tnemtaerT
+citamotpmys
+.etoditna
+cfiiceps yllaitnesse
+oN | si
+tnemtaerT
+.citamotpmys
+.etoditna
+cfiiceps yllaitnesse
+oN |
+| ralucsum
+ralucsum
+,noitandiroocni
+,noitalid
+sromert
+lipuP | None | ,seye .niks ehcadaeh
+eht dna
+detaeper
+fo tcart
+noitatirri esuac
+yrotaripser
+dna yam ssenizzid
+esuac degnolorP
+erusopxe
+yaM ,eson dna | None |  | None | ,aesuan noitatirri
+niks
+dna
+,noitatiplap ,ecaf
+seye
+dehsufl
+,taorht,eson
+,ehcadaeH ,gnitimov
+.cte
+fo | ,aesuan noitatirri
+niks
+dna
+,noitatiplap ,ecaf
+seye
+dehsufl
+,taorht
+,ehcadaeH ,gnitimov
+,eson
+.cte
+fo |
+| None | None | None | None | tcudorp ro
+a tneserp snamuh slamina
+sa
+siht
+desu
+detcerid ton ot citsemod
+nehW seod drazah | None | None | None |
+| fi a evig htuom suoicsnocnu
+pis retaw .wollaws ecudni sselnu yb ton
+nosrep os yb
+fo gnitimov od od gnihtyna
+ssalg ot ton ot ,rotcod nosrep
+evaH a elba oD dlot na ot | None | a evig htuom suoicsnocnu
+sselnu yb
+ecudni ton
+os yb
+gnitimov od od gnihtyna
+ton ot ,rotcod nosrep
+oD dlot na ot | None | None | None |  |  |
+|  | None |  | None |  | None |  | suodrazah
+III ylthgils
+ssalC |
+|  | None |  | None |  | None |  |  |
+|  | None |  | None |  | None | cixot
+ylthgilS | yletaredoM
+cixot |
+| nitcemamE
+etaozneb | None | -yxorpiryP
+nef | None | -arhtnarolhC
+elorpilin | None | elbatteW
+ruhplus | paconiD |
+| 8 | None | 9 | None | 0 | None |  | 2 |
+
+--- Page 70 ---
+AESA based IPM – Okra
+XIII. Basic precautions in pesticides usage
+A. Purchase
+. Purchase only just required quantity e.g. 00, 250, 500, 000 g/ml for single application in specified area.
+2. Do not purchase leaking containers, loose, unsealed or torn bags.
+3. Do not purchase pesticides without proper/approved labels.
+4. While purchasing insist for invoice/bill/cash memo
+B. Storage
+. Avoid storage of pesticides in house premises.
+2. Keep only in original container with intact seal.
+3. Do not transfer pesticides to other containers.
+4. Never keep them together with food or feed/fodder.
+5. Keep away from reach of children and livestock.
+6. Do not expose to sunlight or rain water.
+7. Do not store weedicides along with other pesticides.
+C. Handling
+. Never carry/ transport pesticides along with food materials.
+2. Avoid carrying bulk pesticides (dust/granules) on head shoulders or on the back.
+D. Precautions for preparing spray solution
+. Use clean water.
+2. Always protect your nose, eyes, mouth, ears and hands.
+3. Use hand gloves, face mask and cover your head with cap.
+4. Use polythene bags as hand gloves, handkerchiefs or piece of clean cloth as mask and a cap or towel to cover
+the head (Do not use polythene bag contaminated with pesticides).
+5. Read the label on the container before preparing spray solution.
+6. Prepare the spray solution as per requirement
+7. Do not mix granules with water
+8. Concentrated pesticides must not fall on hands etc. while opening sealed container. Do not smell pesticides.
+9. Avoid spilling of pesticides while filling the sprayer tank.
+0. Do not eat, drink, smoke or chew while preparing solution
+. The operator should protect his bare feet and hands with polythene bags
+E. Equipment
+. Select right kind of equipment.
+2. Do not use leaky and defective equipment
+3. Select right kind of nozzles
+4. Don’t blow/clean clogged nozzle with mouth. Use old tooth brush tied with the sprayer and clean with water.
+5. Do not use same sprayer for weedicide and insecticide.
+F. Precautions for applying pesticides
+. Apply only at recommended dose and dilution
+2. Do not apply on hot sunny day or strong windy condition
+3. Do not apply just before the rains and after the rains.
+4. Do not apply against the windy direction
+5. Emulsifiable concentrate formulations should not be used for spraying with battery operated ULV sprayer
+6. Wash the sprayer and buckets etc. with soap water after spraying
+7. Containers buckets etc. used for mixing pesticides should not be used for domestic purpose
+8. Avoid entry of animals and workers in the field immediately after spraying
+9. Avoid tank mixing of different pesticides
+G. Disposal
+. Left over spray solution should not be drained in ponds or water lines etc. throw it in barren isolated area if
+possible
+2. The used/empty containers should be crushed with a stone/stick and buried deep into soil away from water
+source.
+3. Never reuse empty pesticides container for any other purpose.
+58 59
+--- Page 71 (Table) ---
+| Equipment | None | None | None |
+|---|---|---|---|
+| Category A: Stationary, crawling pest/disease | None | None | None |
+| Vegetative
+stage
+i) for crawling
+and soil borne
+pests
+ii) for small
+sucking leaf
+borne pests | Insecticides
+and
+fungicides | •
+Lever operated
+knapsack sprayer
+(Droplets of big
+size)
+•
+Hollow cone
+nozzle @ 35 to 40
+psi
+•
+Lever operating
+speed = 5 to 20
+strokes/min
+or
+•
+Motorized
+knapsack sprayer
+or mist blower
+(Droplets of small
+size)
+•
+Airblast nozzle
+•
+Operating speed:
+2/3rd throttle |  |
+| None | None | None |  |
+| Reproductive
+stage | Insecticides
+and
+fungicides | •
+Lever operated
+knapsack sprayer
+(Droplets of big
+size)
+•
+Hollow cone
+nozzle @ 35 to 40
+psi
+•
+Lever operating
+speed = 5 to 20
+strokes/min |  |
+| Category B: Field flying pest/airborne pest | None | None | None |
+| Vegetative
+stage | Insecticides
+and
+fungicides | •
+Motorized
+knapsack sprayer
+or mist blower
+(Droplets of small
+size)
+•
+Airblast nozzle |  |
+| Reproductive
+stage
+(Field Pests) | None | None | None |
+
+--- Page 72 (Table) ---
+|  |  | •
+Operating speed:
+2/3rd throttle
+Or
+•
+Battery operated
+low volume
+sprayer (Droplets
+of small size)
+Spinning disc
+nozzle |  |
+|---|---|---|---|
+| Mosquito/
+locust and
+spatial
+application
+(migratory
+Pests) | Insecticides
+and
+fungicides | •
+Fogging machine
+and ENV (Exhaust
+nozzle vehicle)
+(Droplets of very
+small size)
+•
+Hot tube nozzle |  |
+| Category C: Weeds | None | None | None |
+| Post-
+emergence
+application | Weedicide | •
+Lever operated
+knapsack sprayer
+(Droplets of big
+size)
+•
+Flat fan or floodjet
+nozzle @ 5 to 20
+psi
+•
+Lever operating
+speed = 7 to 0
+strokes/min |  |
+| Pre-
+emergence
+application | Weedicide | •
+Trolley mounted
+low volume
+sprayer (Droplets
+of small size)
+•
+Battery operated
+low volume
+sprayer (Droplets
+of small size) |  |
+
+--- Page 73 (Table) ---
+| . | For application rate and dosage see
+the label and leaflet of the particular
+pesticide. |  |
+|---|---|---|
+| 2. | It is advisable to check the output
+of the sprayer (calibration) before
+commencement of spraying under
+guidance of trained person. |  |
+| 3. | Clean and wash the machines and
+nozzles and store in dry place after
+use. |  |
+| 4. | It is advisable to use protective
+clothing, face mask and gloves while
+preparing and applying pesticides.
+Do not apply pesticides without
+protective clothing and wash clothes
+immediately after spray application. |  |
+| 5. | Do not apply in hot or windy
+conditions. |  |
+| 6. | Operator should maintain normal
+walking speed while undertaking
+application. |  |
+| 7. | Do not smoke, chew or eat while
+undertaking the spraying operation |  |
+
+--- Page 74 (Table) ---
+| 8. | Operator should take proper bath
+with soap after completing spraying |  |
+|---|---|---|
+| 9. | Do not blow the nozzle with mouth
+for any blockages. Clean with water
+and a soft brush. |  |
+
+--- Page 75 ---
+Important Natural Enemies of Okra Insect Pests
+Parasitoids
+Good insectary plants belonging to Compositae,
+Leguminaceae, Umbelliferae, Brassicaceae etc. families
+French bean Marigold Carrot
+Sunflower Buckwheat Maize
+Predators
+Mustard Castor Rye Grass
+Alfalfa Chrysanthemum Cowpea
+--- Page 76 (Table) ---
+| None |  | None |  | AESA BASED IPM Package No. 23
+AESA based IPM – Okra | None |
+|---|---|---|---|---|---|
+| None |  | None | None | None | None |
+|  |  |  |  |  |  |
+| None | None |  | None | None | None |

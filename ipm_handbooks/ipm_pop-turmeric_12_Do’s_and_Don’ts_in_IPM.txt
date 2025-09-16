@@ -1,0 +1,40 @@
+
+--- Page 38 (Table) ---
+|  | S No |  |  | Do’s |  |  | Don’ts |  |
+|---|---|---|---|---|---|---|---|---|
+|  | 1. |  |  | Deep ploughing is to be done on bright |  |  | Do not plant or irrigate the field after |  |
+|  | None | None | None | sunny days. The field should be kept | None | None | ploughing, at least for 2-3 weeks, to | None |
+| None | None | None | None | exposed to sun light at least for 2-3 | None | None | allow desiccation of weed’s bulbs and/or | None |
+| None | None | None | None | weeks | None | None | rhizomes of perennial weeds. | None |
+|  | 2. |  |  | Adopt crop rotation. |  |  | Avoid monocropping |  |
+|  | 3. |  |  | Grow only recommended varieties. |  |  | Do not grow varieties not suitable for the |  |
+|  | None | None | None |  | None | None | season or the region. | None |
+|  | 4. |  |  | Always treat the rhizome/planting |  |  | Do not use rhizome/planting material |  |
+|  | None | None | None | material with approved | None | None | without seed treatment with biopesticide/ | None |
+| None | None | None | None | chemicals/biopesticides for the control | None | None | chemicals. | None |
+| None | None | None | None | of seed borne diseases/pests. | None |  | None | None |
+|  | 5. |  |  | Sow in rows at optimum depths under |  |  | Do not sow rhizome/planting material |  |
+|  | None | None | None | proper moisture conditions for better | None | None | beyond 5-7 cm depth | None |
+| None | None | None | None | establishment. | None |  | None | None |
+|  | 6. |  |  | Use NPK fertilizers as per the soil test |  |  | Avoid imbalanced use of fertilizers |  |
+|  | None | None | None | recommendation | None |  | None | None |
+|  | 7. |  |  | Use micronutrient mixture after sowing |  |  | Do not apply any micronutrient mixture |  |
+|  | None | None | None | based on soil test recommendations. | None | None | after sowing without soil test | None |
+| None | None | None |  | None | None | None | recommendations. | None |
+|  | 8. |  |  | Conduct AESA weekly in the morning |  |  | Do not take any management decision |  |
+|  | None | None | None | preferably before 9 a.m. Take decision | None | None | without considering AESA and P: Dratio | None |
+| None | None | None | None | on management practice based on | None |  | None | None |
+| None | None | None | None | AESA and P: D ratio only. | None | None | None | None |
+|  | 9. |  |  | Release parasitoids only after noticing |  |  | Do not apply chemical pesticides within |  |
+|  | None | None | None | adult moth as per field observation | None | None | seven days of release of parasitoids. | None |
+|  | 10. |  |  | In case of pests which are active during |  |  | Do not spray pesticides at midday since, |  |
+|  | None | None | None | night spray recommended | None | None | most of the insects are not active during | None |
+| None | None | None | None | biopesticides/ chemicals at the time of | None | None | this period | None |
+| None | None | None | None | their appearance in the evening. | None |  | None | None |
+|  | 11. |  |  | Apply short persistent pesticides to |  |  | Do not apply pesticides during preceding |  |
+|  | None | None | None | avoid pesticide residue in the soil and | None | None | 7 days before harvest. | None |
+| None | None | None | None | produce. | None |  | None | None |
+| None | None | None | None |  | None | None | None | None |
+|  | 12. |  |  | Follow the recommended procedure of |  |  | Do not apply long persistent pesticides |  |
+|  | None | None | None | trap crop technology. | None | None | on trap crop, otherwise it may not attract | None |
+| None | None | None |  | None | None | None | the pests and natural enemies | None |

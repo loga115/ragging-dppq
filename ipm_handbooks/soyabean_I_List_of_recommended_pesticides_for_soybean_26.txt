@@ -1,0 +1,27 @@
+
+--- Page 36 (Table) ---
+| Herbicides | Insecticides | Fungicides |
+|---|---|---|
+| Alachlor 50% EC | Carbofuran 3% CG | Hexaconazole 5% EC |
+| Alachlor 10% GR | Chlorantraniliprole 18.5% SC | Triadimefon 25% WP |
+| Anilofos 30% EC | Dichlorvos 76% EC | Carboxin 37.5% +
+Thiram 37.5% DS |
+| Chlorimuron Ethyl 25% WP | Ethion 50% EC |  |
+| Clomazone 50%EC | Imidacloprid 48% FS |  |
+| Fenoxaprop-p-ethyl 9.3% /w EC (9% w/v) | Indoxacarb 15.8% EC |  |
+| Fluazifop-p-butyl 13.4% EC | Malathion 50% EC |  |
+| Fluchloralin 45% EC | Methyl Parathion 2% DP |  |
+| Imazethapyr 10% SL | Phorate 10% CG |  |
+| Metolachlor 50% EC | Profenofos 50% |  |
+| Metribuzin 70% WP | Quinalphos 25% EC |  |
+| Pendimethalin 30% EC | Quinalphos 1.5 DP |  |
+| Pendimethalin 38.7% CS | Thiacloprid 21.7% SC |  |
+| Propaquizafop 10% EC | Thiamethoxam 30% FS |  |
+| Quizalofop-ethyl 5% EC | Triazophos 40% EC |  |
+| Quizalofop –p-tefuryl 4.41% EC |  |  |
+| Imazamox 35% + Imazethapyr 35% WG |  |  |
+
+--- Page 36 (Table) ---
+|  |
+|---|
+| 26 |

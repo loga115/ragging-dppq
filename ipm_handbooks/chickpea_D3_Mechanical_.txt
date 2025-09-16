@@ -1,0 +1,38 @@
+
+--- Page 24 (Table) ---
+|  |
+|---|
+| 14 |
+
+--- Page 25 (Table) ---
+| S. No | Pest insects | Stage of the crops | Economic threshold Levels (ETLS) |
+|---|---|---|---|
+| Insects | None | None | None |
+| 1. | Cut worm (Agrotis ipsilon
+HufInagel and Spodoptera
+exigua Hubner) | Seedling stage | One larvae/ square meter under the soil near
+cut plant. |
+| 2. | Termite (Odontotermes
+obesus or
+Microtermes obesi) | Seedling stage | 5 damaged plants/sq.
+meter. |
+| 3. | White grub (Phyllophaga
+implicita) | Seedling stage | 5 grubs/sq. meter |
+| 4. | Gram pod borer
+(Helicoverpa armigera) | Vegetative/ reproductive | 5 to 8 eggs or 2 early instar /10 plants
+or one mature larvae (more than 1cm in
+length)/10 plants or I meter row. |
+| 5. | Semilooper (Autographa
+nigrisigna) | Vegetative phase | 2 larvae/10 plants |
+| Diseases | None | None | None |
+| 6. | Wilt & root rot (Fusarium
+oxysporum) | Seedling/vegetative | 5-10% plants infested |
+| Rodents | None | None | None |
+| 7. | Working index(ETL) | Before podding | 25 live burrows/ha |
+| Nematodes | None | None | None |
+| 8. | Nematodes | Vegetative phase | 1-2 larvae/g of soil |
+
+--- Page 25 (Table) ---
+|  |
+|---|
+| 15 |

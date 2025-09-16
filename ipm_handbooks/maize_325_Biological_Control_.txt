@@ -1,0 +1,181 @@
+
+--- Page 19 (Table) ---
+| Insect | Resistant/tolerant varieties |
+|---|---|
+| Maize Stem Borer (Chilo partellus
+Swinhoe/ Sesamia inferens Walker) | HQPM 1, DHM 117, HM4, HM5, Vivek hybrid 5, HMM 1, PEHM 1,
+Pusa Composite 3, Pusa Composite 4, Amar, Azad Kamal |
+
+--- Page 19 (Table) ---
+|  |
+|---|
+| 9 |
+
+--- Page 20 (Table) ---
+| S.No | Natural enemy | Pest | Stage attacked |
+|---|---|---|---|
+| A. Parasitoids | None | None | None |
+| 1 | Trichogramma chilonis | Chilo partellus, Plutella xylostella, | egg |
+| 2 | T. dendrolimi | tissue borer | egg |
+| 3 | T. evanescens | tissue borer | egg |
+| 4 | T. mwanzai | Helicoverpa armigera | egg |
+| 5 | Trichogrammatoidea armigera | Helicoverpa armigera | egg |
+| 6 | Cotesia flavipes | Stem borer | larva |
+| 7 | Bracon chinensis | Stem borer | larva |
+| 8 | Xanthopimpla punctata | Stem borer | Pupa |
+| 9 | Tetrastichus ayyari | Stem borer | Pupa |
+| B. Predators | None | None | None |
+| 10 | Cryptolaemus montrouzieri | Mealy bugs | Adult |
+| 11 | Brumoides suturalis | Aphids and whiteflies | Adult |
+| 12 | Coccinella septempunctata | Aphids | Adult |
+| 13 | Adonia variegate | Aphids | Adult |
+| 14 | Cheilomenes sexmaculata | Aphids | Adult |
+| 15 | Oenopia luteopustulata | Aphids | Adult |
+| 16 | Leis dimidiate | Aphids | Adult |
+| 17 | Coelophora sexareata | Aphids | Adult |
+| 18 | Chllocorus bijugus | Aphids | Adult |
+| 19 | Leis decimaculata | Aphids | Adult |
+| 20 | Blaptostethus pallescens | Aphids | Adult |
+| 21 | Reduviolus sp. | Calocoris angustatus | Nymph, adult |
+| 22 | Lygaeid bug | Calocoris angustatus | Nymph, adult |
+| 23 | Geocoris tricolor | Calocoris angustatus | Nymph, adult |
+| 24 | Eocanthecona furcellata | leaf worm, spotted bollworm American
+bollworm | Larva |
+| 25 | Harpactor costalis | Red cotton bug | Nymph, adult |
+
+--- Page 20 (Table) ---
+|  |
+|---|
+| 10 |
+
+--- Page 21 (Table) ---
+| Predators/ Parasitoids | Feeding potential/ Egg laying capacity |
+|---|---|
+| Lady bird beetle | Predatory rate of adult coccinellid on aphids is 50 aphids per day |
+| Green lacewing | Each larva can consume 100 aphids, 329 pupa of whitefly and 288 nymphs of jassids. |
+| Hover fly | 1st instar larva can consume 15-19 aphids/day
+2nd instar larva can consume 45-52 aphids/day
+3rd instar larva can consume 80-90 aphids/day
+In total life cycle they can consume approx. 400 aphids. |
+| Spider | 5 big larvae/day |
+| Predatory mite | Predatory rate of adult is 20-35 phytophagous mites/female/day |
+| Bracon hebetor | Egg laying capacity is 100-200 eggs/female. 1-8 eggs/larva. |
+| Trichogramma sp | Egg laying capacity is 20-200 eggs/female |
+
+--- Page 21 (Table) ---
+|  |
+|---|
+| 11 |
+
+--- Page 22 (Table) ---
+|  |
+|---|
+| 12 |
+
+--- Page 23 (Table) ---
+| Insect | Natural enemies | Flowering plants that attract natural
+enemies/ repel pests |
+|---|---|---|
+| Maize stem
+borer | Parasitoids: Trichogramma
+chilonis (egg), Cotesia flavipes (larval)
+Predators: Chrysoperla carnea, coccinellids,
+king crow, common mynah, wasp, dragonfly,
+spider, robber fly, reduviid bug, preying
+mantids, fire ants, big eyed bugs (Geocoris sp),
+pentatomid bug (Eocanthecona furcellata),
+earwigs, ground beetles, rove beetles etc.
+Ovomermis albicans, a nematode | • Attractant plants: Carrot family, sunflower
+family, buck wheat, alfalfa, corn,
+shrubs, okra, Hibiscus (Malvaceae family)
+(minute pirate bug and lacewing)
+• Nectar rich plants with small flowers
+i.e. anise, caraway, dill, parsely, mustard
+sunflower, buck wheat and cowpea (wasp) |
+
+--- Page 23 (Table) ---
+|  |
+|---|
+| 13 |
+
+--- Page 24 (Table) ---
+| Insect | Natural enemies | Flowering plants that attract natural
+enemies/ repel pests |
+|---|---|---|
+| Shootfly | Parasitoids: Trichogramma
+chilonis (egg), Trichogrammatoidea simmondsi
+(egg), Neotrichoporoides nyemitawus (larva)
+Predators: Chrysoperla carnea, coccinellids,
+king crow, common mynah, wasp, dragonfly,
+spider, robber fly, reduviid bug, preying
+mantids, fire ants, big eyed bugs (Geocoris sp),
+pentatomid bug (Eocanthecona furcellata),
+earwigs, ground beetles, rove beetles etc. | • Attractant plants: Carrot family, sunflower
+family, buck wheat, alfalfa, corn, shrubs
+(minute pirate bug and lacewing)
+• Nectar rich plants with small flowers i.e
+anise, caraway, dill, parsely, mustard,
+sunflower, buck wheat and cowpea (wasp) |
+| White grub | Parasitoids: Tiphia rufo- femorata (grub) etc.
+Predators: Spider, robber fly, preying mantids,
+fire ants, big eyed bugs (Geocoris sp), crock
+beetle (Autocrates aenens), Indian mynah,
+jungle crow etc. | • Attractant plants: Carrot family, sunflower
+family, buck wheat, alfalfa, corn, shrubs
+(minute pirate bug and lacewing)
+• Nectar rich plants with small flowers i.e.
+anise, caraway, dill, parsely, mustard,
+sunflower, buck wheat and cowpea (wasp) |
+| Pyrilla | Parasitoids: Epiricania melanoleuca
+Predators: Anthocorid bugs/pirate bugs (Orius
+spp.), mirid bugs, syrphid/hover flies, green
+lacewings (Mallada basalis and Chrysoperla
+carnea), predatory coccinellids (Stethorus
+punctillum),
+staphylinid beetle (Oligota spp.), predatory
+cecidomyiid fly
+(Aphidoletes aphidimyza) and
+predatory gall midge, (Feltiella minuta),
+earwigs, ground beetles, rove beetles, spiders,
+wasps etc. | • Attractant plants: Carrot family, sunflower
+family, buck wheat, alfalfa, corn, shrubs
+(minute pirate bug and lacewing)
+• Nectar rich plants with small flowers
+i.e. anise, caraway, dill, parsely, mustar,
+sunflower, buck wheat and cowpea (wasp) |
+| Aphid | Parasitoids: Aphidius colemani
+(adults and nymphs), Diaeretiella spp. (adults
+and nymphs), Aphelinus spp. (adults and
+nymphs) etc.
+Predators: Anthocorid bugs/pirate bugs (Orius
+spp.), mirid bugs, syrphid/hover flies, green
+lacewings (Mallada basalis and Chrysoperla
+carnea), predatory coccinellids (Stethorus
+punctillum),
+staphylinid beetle (Oligota spp.), predatory
+cecidomyiid fly (Aphidoletes aphidimyza)
+and predatory gall midge, (Feltiella minuta),
+earwigs, ground
+beetles, rove beetles, spiders, wasps etc. | • Attractant plants Carrot family, sunflower
+family, marigold, buckwheat, spearmint
+(syrphid fly, lacewing, minute pirate bug,
+damsel bug and lady bird beetle)
+• Cosmos (praying mantis).
+• Strips of rye, grains, cover crops and mulch
+beds (rove beetle)
+• Mustard, sweet clove, dill (aphid midge,
+Aphidoletes aphidimyza)
+• Nectar rich plants with small flowers i.e.
+anise, caraway, dill, parsely, mustard (aphid
+parasitoid and braconid wasp).
+• Sunflower, buckwheat and cowpea (braconid
+wasp) |
+| Thrips | Predatory mite (Amblyseius swirskii),
+predatory thrips (Aeolothirps spp.), insidious
+flower bugs (Orius insidiosus) etc. | • Attractant plant: French bean (predatory
+thrips) |
+
+--- Page 24 (Table) ---
+|  |
+|---|
+| 14 |

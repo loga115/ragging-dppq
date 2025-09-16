@@ -1,0 +1,46 @@
+
+--- Page 16 (Table) ---
+|  | Sr. No |  |  | State |  |  | Concentration of GA3 |  |  | Purpose |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | 1 |  |  | 10 % Flowing |  |  | GA3@10 ppm |  |  | Berry elongation |  |
+|  | 2 |  |  | 50% Flowing |  |  | GA3@15 ppm |  |  | Berry elongation |  |
+|  | 3 |  |  | 90% Flowing |  |  | GA3@20 ppm |  |  | Berry elongation |  |
+
+--- Page 17 (Table) ---
+|  | Sr No |  | Stage |  | Concentration of
+GA3 |  |  | Purpose |  |
+|---|---|---|---|---|---|---|---|---|---|
+|  | None |  | None | None | None | None |  | None | None |
+|  | 1 |  | Parrot green color stage of a bunch |  | GA3@10 ppm |  |  | Rachis elongation |  |
+|  | 2 |  | 5 days after the first spray |  | GA3@15 ppm |  |  | Rachis elongation |  |
+|  | 3 |  | 5 days after second spray |  | GA3@20 ppm |  |  | Rachis elongation |  |
+|  | None |  | None | None |  | None | None | (If the elongation is not achieved) | None |
+
+--- Page 17 (Table) ---
+|  | Sr No |
+|---|---|
+
+--- Page 17 (Table) ---
+| None | None | None | Days after |  |  | Growth stage |  | PGR used and concentration |  |  | Purpose |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| None | None | None | fruit pruning | None |  | None |  | None | None |  | None | None |
+|  | 1 |  | 18-20 days |  |  | Parrot green color stage of
+a bunch |  | GA3@10 ppm |  |  | Rachis elongation |  |
+|  | None | None |  | None | None | None |  | None | None |  | None | None |
+|  | 2 |  | 21-24 days |  |  | 5 days after the first spray |  | GA3@15 ppm |  |  | Rachis elongation |  |
+|  | 3 |  | 25-27 days |  |  | 3-4 days after second
+spray |  | GA3@20 ppm |  |  | Rachis elongation |  |
+|  | None | None |  | None | None | None |  | None | None | None | (If the elongation is not | None |
+| None | None | None | None | None |  | None | None | None | None | None | achieved) | None |
+|  | 4 |  | 45-50 days |  |  | 3-4 mm berry size |  | GA3@ 40 ppm |  |  | Increase in berry size |  |
+|  | None | None |  | None |  | None | None | (bunch dip) | None |  | None | None |
+|  | 5 |  | 50-55 days |  |  | 7-8 mm berry size |  | GA3@ 30 ppm + CPPU @1.0 ml/L |  |  | Increase in berry size |  |
+|  | None | None |  | None |  | None | None | water or 6BA @ 10 ppm (bunch dip) | None |  | None | None |
+
+--- Page 17 (Table) ---
+|  | Type of Vineyard |  |  | Temperature in the Vineyard | None | None | None |  |
+|---|---|---|---|---|---|---|---|---|
+|  | None | None |  | 30-400C |  |  | More than 400 C |  |
+|  | New vineyard (1-3 years) |  |  | 30 mL/L |  |  | 25 mL/L |  |
+|  | Old vineyard (4-8 years) |  |  | 30 mL/L |  |  | 25 mL/L |  |
+|  | Old vineyard (more than 8 years) |  |  | 25 mL/L |  |  | 20 mL/L |  |

@@ -1,0 +1,16 @@
+
+--- Page 14 (Table) ---
+| Pests | Economic Threshold Levels (ETL) |
+|---|---|
+| Armyworm | One larva per plant |
+| White grub | One grub/m2 area |
+| Nematodes | One to two nematodes/g soil |
+| Downy mildew | 10% incidence |
+| Leaf blight | 10% incidence |
+| Stalk rot | 10% incidence |
+| Rodent | 15 live burrows/ha |
+
+--- Page 14 (Table) ---
+|  |
+|---|
+| 4 |

@@ -1,0 +1,40 @@
+
+--- Page 13 (Table) ---
+|  |
+|---|
+| 6.1 Growth Stage of Vine and Water Requirement |
+
+--- Page 14 (Table) ---
+|  |  | Water |  |  |  |
+|---|---|---|---|---|---|
+| None | Expected | requirement | None | Expected Pan | None |
+| None | None | None | Month of | None | Approximate water |
+| Growth Stage | duration (days | (litres/day/hectare | None | evaporation | None |
+| None | None | None | operation | None | (L/ha/day) |
+|  | after pruning) | per mm of | None | (mm) | None |
+| None | None | None |  | None |  |
+| None |  | evaporation) | None |  | None |
+| Foundation Pruning | None | None | None | None | None |
+| Shoot growth | 1-30 | 4200 | April-May | 8-12 | 33,600-50,400 |
+| Shoot growth | 31-40 | 4200 | April-May | 8-12 | 33,600-50,400 |
+| Fruit bud | 41-60 | 1400 | May-June | 8-10 | 11,200-14,000 |
+| differentiation |  |  |  |  |  |
+| Cane maturity | 61-120 | 1400 | June-August | 0-6 | 0-8,400 |
+| and Fruit bud |  |  |  |  |  |
+| development | None | None | None | None | None |
+| 121days - fruit | 121 - | 1400 | August- Fruit | 0-6 | 0-8,400 |
+| pruning |  |  | pruning |  |  |
+| Fruit Pruning | None | None | None | None | None |
+| Shoot growth | 1-40 | 4200 | October- | 6-8 | 25,200-33,600 |
+|  |  |  | November |  |  |
+| Bloom to Shatter | 41-55 | 1400 | November- | 4-6 | 5,600-8,400 |
+|  |  |  | December |  |  |
+| Berry growth and | 56-70 | 4200 | December - | 3-6 | 12,600-25,200 |
+| development |  |  | January |  |  |
+| Berry growth and | 71-105 | 4200 | December - | 3-6 | 12,600-25,200 |
+| development |  |  | January |  |  |
+| Ripening to | 106- harvest | 4200 | January - | 8-10 | 33,600-42,000 |
+| Harvest |  |  | March |  |  |
+| Rest period | Harvest to | - | March-April | 8-10 | -* |
+|  | Foundation |  |  |  |  |
+| None | pruning | None | None | None | None |

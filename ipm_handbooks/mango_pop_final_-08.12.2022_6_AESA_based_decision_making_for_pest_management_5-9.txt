@@ -1,0 +1,112 @@
+
+--- Page 11 ---
+6. AGRO-ECOSYSTEM ANALYSIS (AESA) BASED DECISION
+MAKING FOR PEST MANAGEMENT
+Decision making in pest management requires a thorough analysis of the agro-
+ecosystem. Farmer has to learn how to observe the crop, how to analyze the field situation
+and how to make proper decisions for their crop management. This process is called the
+AESA.
+AESA is an approach, which can be gainfully employed by extension functionaries and
+farmers to analyze the field situations with regards to pests, defenders, soil conditions, plant
+health and the influence of climatic factors and their relationship for growing a healthy crop.
+The basic components of AESA are
+ Plant health at different stages
+ Built-in compensation abilities of plants
+ Pest and defender population dynamics
+ Soil conditions
+ Climatic factors
+ Farmers past experience
+6.1 Principles of AESA based IPM:
+6.1.1 Grow a Healthy Crop
+ Select healthy seeds/seedlings/ planting material.
+ Treat the seed/seedlings/planting material with recommended pesticides especially
+bio-pesticides.
+ Follow proper spacing.
+ Improve the soil health by mulching and green manuring, whenever applicable.
+ Nutrient management especially with organic manures and bio-fertilizers based on the
+soil test results. If the dosage of nitrogenous fertilizers is too high the crop becomes
+too succulent and therefore susceptible to insects and diseases. If the dosage is too
+low, the crop growth is retarded. Apply an adequate amount for nutrients for best
+results. The phosphatic fertilizers should not be applied each and every season as the
+residual phosphate of the previous season will be available for the current season also.
+ Proper irrigation
+ Crop rotation
+5
+--- Page 12 ---
+6.1.2 Observe the Field Regularly (Climatic Factors, Soil and Biotic Factors)
+Monitor the field situation at least once a week (soil, water, plants, pests, natural
+enemies, weather factors, etc.). Make decisions based on the field situation and Pest:
+Defender (P:D) Ratio. Take immediate action when needed (e.g. collection and destruction of
+egg masses, infested/infected parts/plants, etc.
+6.1.3 Plant Compensation Ability
+Compensation is defined as the replacement of plant biomass lost to herbivores and
+has been associated with increased photosynthetic rates and mobilization of stored resources
+from source organs to sinks (e.g., from roots and remaining leaves to new leaves) during
+active vegetative growth period. Plant tolerance to herbivore can arise from the interaction of
+a variety of plant traits and external environmental factors. Several studies have documented
+such compensation through increased growth and photosynthetic rate.
+6.1.4 Understand and Conserve Defenders
+ Know defenders/natural enemies to understand their role through regular observations
+of the agro-ecosystem.
+ Avoid the use of chemical pesticides especially with broad-spectrum activity.
+6.1.5 Pest: Defender (P: D) Ratio:
+Identifying the number of pests and beneficial insects helps the farmers to make
+appropriate pest management decisions. Sweep net, visual counts, etc. can be adopted to
+arrive at the number of pests and defenders. The P: D ratio can vary depending on the feeding
+potential of natural enemy as well as the type of pest. The natural enemies can be divided into
+three categories like 1. Parasitoids; 2. Predators; and 3. Pathogens. The important natural
+enemies in mango are given in ecological engineering table.
+6
+--- Page 13 ---
+6.1.6 Decision Taken based on the Analysis of Field Situations:
+Soil conditions :
+Weather conditions :
+Diseases types and severity :
+Weeds types and intensity :
+Rodent damage (if any) :
+No. of insect pests :
+No. of natural enemies :
+P: D ratio :
+The general rule to be adopted for management decisions relying on the P: D ratio is
+2:1.However, some of the parasitoids and predators will be able to control more than one
+pest. Wherever specific P:D ratios are not found, it is safer to adopt the 2:1, as P: D ratio.
+Whenever the P: D ratio is found to be favourable, there is no need for adoption of other
+management strategies. In cases where the P: D ratio is found to be unfavourable, the farmers
+can be advised to resort to inundative release of parasitoids/predators depending upon the
+type of pest. In addition to inundative release of parasitoids and predators, the usage of bio
+pesticides and botanicals, etc. can be relied upon before resorting to synthetic chemical
+pesticides.
+7
+--- Page 14 ---
+6.2 Field Scouting:
+Surveillance on pest occurrence at the main field should commence soon after crop
+establishment after transplanting and at weekly intervals thereafter. In each of the fields,
+select five spots randomly. Select five random plants at each spot for recording counts of
+insects as per procedure finalized for individual insects.
+6.2.1. For Insect Pests:
+i. Mealy bug: Count the number of mealy bug infested shoots per five tender shoots from
+each of the four directions on randomly selected five plants. Observe for mealy bug eggs in
+soil around the tree.
+ii. Leaf Webber: Count the number of webs formed in each direction, on randomly selected
+five plants.
+iii. Scale insects: Count the number of scale infested shoots per five tender shoots from each
+of the four directions on randomly selected five plants.
+iv. Defoliator/ borers: Count the number of young and grown up larvae on each plant and
+record.
+v. Mango Hopper: Count the number of mango hopper infested shoots per five tender shoots
+from each of the four directions on randomly selected five plants.
+vi. Fruit fly: Observe fallen fruits for fruit fly infestation, install methyl eugenol trap &
+observe regularly.
+6.2.2 For Diseases:
+i. Leaf sampling: Examine 20 leaves from each plant of five randomly selected.
+ii. Stem, flower and fruit sampling: Carefully examine the stems, inflorescence and fruits of
+five randomly selected plants for signs of fungal or bacterial diseases or lesions.
+6.3 Monitoring Through Pheromone Trap:
+Install Methyl Eugenol pheromone traps for fruit fly @ 4-5/acre. Fix the traps to the
+supporting pole at mid canopy height. Change lures at 2-3 week interval. Observe & record
+fruit fly catches at weekly intervals.
+6.4 Yellow/Blue Sticky Traps:
+Set up yellow sticky traps 1 foot above the canopy for monitoring mango hopper and
+blue stick trap for monitoring thrips @ 4-5traps/acre. Locally available empty tins/ pots can
+be painted yellow/ blue and coated with grease/ Vaseline/castor oil on outer surface may also
+8

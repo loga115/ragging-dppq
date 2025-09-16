@@ -1,0 +1,11 @@
+
+--- Page 42 (Table) ---
+| Variety | Countries | None | None | None | None |
+|---|---|---|---|---|---|
+| None | Middle East | Netherlands /
+Germany | U.K. | Japan | USA |
+| Alphonso | Wt. 200-250 gm | Wt. 250-300 gm | Wt. 250-300 gm | Wt. 250-300 gm | Wt. 250-300 gm |
+| Kesar | Wt. 200-250 gm | Wt. 225-250 gm | Wt. 225-250 gm | Wt. 250-300 gm | Wt. 250-300 gm |
+| Packing | 1 Doz/2.5 kg | 1 Doz/2.5 kg | 1 Doz/2.5 kg | 1 Doz/3.5 kg | 1 Doz/3.5 kg |
+| Storage Temp | 13 °C | 13 °C | 13 °C | 13 °C | 13 °C |
+| Export | By Sea | By Air | By Air | By Air | By Air |

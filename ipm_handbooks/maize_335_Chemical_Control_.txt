@@ -1,0 +1,28 @@
+
+--- Page 26 (Table) ---
+| Disease | Resistant/tolerant varieties |
+|---|---|
+| Brown Spot (Physoderma
+maydis Miyake) | JH 10655, FH 3113 |
+| Banded Leaf and Sheath Blight
+(Rhizoctonia solani f. sp. sasakii
+Exner) | PRATAP KANCHAN 2, PRATAP MAKKA 3, PRATAP MAKKA 5,
+SHAKTIMAN 1 and SHAKTIMAN 3 |
+| Pre-flowering Stalk Rots or Pythium
+Stalk Rot (Pythium aphanidermatum
+(Eds) Fitz) | PEMH 1, X 1280 and HQPM 4 |
+| Bacterial Stalk Rot (Erwinia
+chrysanthemi p.v. zeae (Sabet)
+Victoria, Arboleda & Munoz.) | PAU 352, PEMH 5, DKI 9202, DKI 9304 |
+| Post – flowering Stalk Rot
+( Fusarium moniliforme Sheld.) | PEMH 1, PEMH 2, PRATAP KANCHAN 2,PRATAP MAKKA 3,
+PRATAP MAKKA 5, SHEETAL, JH 6805, X 1280 |
+| Charcoal Rot (Macrophomina
+phaseolina (Goid) Tassi) | JHMH 1701, JH 6805 and BIO 9639 |
+| Cyst nematode (Heterodera zeae
+Koshy et al.,) | AGET-71 |
+
+--- Page 26 (Table) ---
+|  |
+|---|
+| 16 |

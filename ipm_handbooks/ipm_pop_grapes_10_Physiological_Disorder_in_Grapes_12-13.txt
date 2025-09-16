@@ -1,0 +1,144 @@
+
+--- Page 18 (Table) ---
+| Temperature |  | Concentration |  |
+|---|---|---|---|
+| 35-400C |  | 30 mL/L |  |
+| 30-350C |  | 35 mL/L |  |
+| 25-300C |  | 40 mL/L |  |
+| Upto 250C |  | 50 mL/L |  |
+
+--- Page 18 (Table) ---
+| Cane diameter |  | Concentration |  |
+|---|---|---|---|
+| 6-8 mm |  | 30 mL/L |  |
+| 8-10 mm |  | 35 mL/L |  |
+| 10-12 mm |  | 40 mL/L |  |
+| More than 12 mm |  | 50 mL/Lor 40 mL/Ltwice |  |
+
+--- Page 19 ---
+4)Swelling of knot on a bunch
+For berry development, the grape requires external application of plant growth regulators at
+different berry development stage. However, if the plant growth regulators used are in excess
+quantity, the peduncle as well as pedicel develops knot. This knot is visible after veraision
+stage. It is hollow in shape that may not support for sugar development in a bunch.
+11. AGRO-ECOSYSTEM ANALYSIS (AESA) BASED DECISION
+MAKING FOR PEST MANAGEMENT, ECOLOGICAL ENGINEERING
+The IPM has been evolving over the decades to address the deleterious impacts of
+synthetic chemical pesticides on environment ultimately affecting the interests of the farmers.
+The economic threshold level (ETL) was the basis for several decades but in modern IPM
+(FAO 2002) emphasis is given to AESA where farmers take decisions based on larger range
+of field observations. The health of a plant is determined by its environment which includes
+physical factors (i.e. soil, rain, sunshine hours, wind etc.) and biological factors (i.e. pests,
+diseases and weeds). All these factors can play a role in the balance which exists between
+herbivore insects and their natural enemies. Understanding the intricate interactions in an
+ecosystem can play a critical role in pest management.
+Decision making in pest management requires a thorough analysis of the
+agroecosystem. Farmer has to learn how to observe the crop, how to analyse the field
+situation and how to make proper decisions for their crop management. This process is called
+the AESA. Participants of AESA will have to make a drawing on a large piece of paper (60 x
+80 cm), to include all their observations. The advantage of using a drawing is that it requires
+the participants/farmers to observe closely and intensively. It is a focal point for the analysis
+and for the discussions that follow, and the drawing can be kept as a record.
+AESA is an approach, which can be gainfully employed by extension functionaries
+and farmers to analyse the field situations with regards to pests, defenders, soil conditions,
+plant health and the influence of climatic factors and their relationship for growing a healthy
+crop.
+The basic components of AESA are:
+ Plant health at different stages
+ Built-in compensation abilities of plants
+ Pest and defender population dynamics
+ Soil conditions
+13
+--- Page 20 ---
+ Climatic factors
+ Farmers past experience
+Principles of AESA based IPM:
+Grow a Healthy Crop
+ Select a variety resistant/tolerant to major pests.
+ Select healthy seeds/seedlings/ planting material.
+ Treat the seed/seedlings/planting material with recommended pesticides especially
+bio-pesticides.
+ Follow proper spacing.
+ Improve the soil health by mulching and green manuring, whenever applicable.
+ Nutrient management especially with organic manures and bio-fertilizers based on the
+soil test results. If the dosage of nitrogenous fertilizers is too high the crop becomes
+too succulent and therefore susceptible to insects and diseases. If the dosage is too
+low, the crop growth is retarded. Apply an adequate amount for nutrients for best
+results. The phosphatic fertilizers should not be applied each and every season as the
+residual phosphate of the previous season will be available for the current season also.
+ Proper irrigation
+ Crop rotation
+Observe the Vineyard Regularly (climatic factors, soil and biotic factors)
+ Monitor the field situation at least once a week (soil, water, plants, pests, natural
+enemies, weather factors, etc.). Make decisions based on the field situation and Pest:
+Defender (P:D) Ratio. Take immediate action when needed (e.g. collection and
+destruction of egg masses, infested/infected parts/plants, etc.
+Plant Compensation Ability
+Compensation is defined as the replacement of plant biomass lost to herbivores and
+has been associated with increased photosynthetic rates and mobilization of stored resources
+from source organs to sinks (e.g., from roots and remaining leaves to new leaves) during
+active vegetative growth period. Plant tolerance to herbivore can arise from the interaction of
+14
+--- Page 21 ---
+a variety of plant traits and external environmental factors. Several studies have documented
+such compensation through increased growth and photosynthetic rate.
+Understand and Conserve Defenders
+ Know defenders/natural enemies to understand their role through regular observations
+of the agro-ecosystem.
+ Avoid the use of chemical pesticides especially with broad-spectrum activity.
+Pest: Defender (P: D) Ratio:
+Identifying the number of pests and beneficial insects helps the farmers to make
+appropriate pest management decisions. Sweep net, visual counts, etc. can be adopted to
+arrive at the number of pests and defenders. The P: D ratio can vary depending on the feeding
+potential of natural enemy as well as the type of pest. The natural enemies can be divided into
+three categories like 1. Parasitoids; 2.Predators; and 3.Pathogens. The important natural
+enemies in grape are given in ecological engineering table.
+Model Agro-ecosystem Analysis Chart
+Decision Taken based ontThe Analysis of Field Situations:
+Soil conditions :
+Weather conditions :
+Diseases types and severity :
+Weeds types and intensity :
+Rodent damage (if any) :
+No. of insect pests :
+No. of natural enemies :
+P: D ratio :
+15
+--- Page 22 (Table) ---
+|  |  |
+|---|---|
+
+--- Page 23 ---
+weather, fertilizers, nutrient deficiencies, pesticides and abiotic soil problems. In many cases,
+the cause of the symptom is not obvious. Close examination, and laboratory culture and
+analysis are required for proper diagnosis of the causal agent of disease. Generally fungal
+diseases cause the obvious symptoms with irregular growth, pattern & colour (except
+viruses), however abiotic problems cause regular, uniform symptoms. Pathogen presence
+(signs) on the symptoms can also be observed like fungal growth, bacterial ooze etc. Specific
+and characteristic symptoms of the important plant diseases are given in description of
+diseases section.
+A. Root sampling Always check plants that appear unhealthy. If there are no obvious
+symptoms on plants, examine plants randomly and look for lesions or rots on roots and
+stems. Observe the signs of the causal organism (fungal growth). It is often necessary to
+wash the roots with water to examine them properly. If the roots are well developed, cut
+them to examine the roots for internal infections (discolouration & signs). Count the total
+number of pseudo stem infested/infected due to rot should be counted and incidence
+should be recorded.
+B. Leaf sampling Examine all leaves and or sheaths on each plant for lesions and determine
+the area of leaf infection. Count the number of leaves (leaf area diameter)/plant infected
+due to disease and record.
+C. Stem and flowers/fruits samplingCarefully examine the stem and flowers/fruits of
+plants for symptoms and signs of fungal or bacterial diseases. The stem, flower, and fruits
+should be split or taken apart and examined for discoloration caused by fungi and
+bacteria. Count the number of stems and flowers/fruits infected due to disease and percent
+disease incidence should be recorded.
+Monitoring through pheromone trap catches:
+Pest specific pheromone traps should be used for lepidopteran pests for monitoring.
+Change the lures once in 2-3 weeks regularly. Number of moths/trap should be counted and
+recorded.
+A. Blue sticky traps
+Set up blue sticky traps for monitoring thrips @ 4-20 traps (15 X 7.5 cm)/acre.
+Locally available empty tins can be painted blue/ coated with grease/ Vaseline/castor oil on
+outer surface may also be used as blue sticky trap. Count the number of pests on the traps
+daily and take up the intervention when the population exceeds 100 per trap
+17

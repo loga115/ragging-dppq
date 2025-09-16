@@ -1,0 +1,104 @@
+
+--- Page 21 (Table) ---
+| S. No. | Insect Pest | Cultural Practices |
+|---|---|---|
+|  |  | (cid:121) Planting or seeding times may be delayed to avoid the peak emergence of
+moths from the diapausing populations.
+(cid:121) Rice seedbeds may be used as a trap crop for moths emerging from diapause. |
+| 7. | Green leafhoppers
+(Nephotettix
+cincticeps) | (cid:121) Reducing the number of rice crops to two per year and synchronized
+establishment across farms reduces leafhoppers and other insect vectors of rice
+virus or phytoplasma diseases.
+(cid:121) Transplanting older seedlings (>3 weeks) also reduces viral disease
+susceptibility transmitted by leafhoppers.
+(cid:121) Avoid planting at peak activity (shown by historical records) period to avoid
+infestation.
+(cid:121) Early planting within a given planting period, particularly in the dry season,
+reduces the risk of insect-vector disease.
+(cid:121) Nitrogen should be applied at an optimal level to discourage population build-
+up and influence plant recovery.
+(cid:121) Good weed control in the field and on the bunds removes the preferred grassy
+hosts and promotes crop vigor.
+(cid:121) Crop rotation with a non-rice crop during the dry season decreases disease
+reservoirs.
+(cid:121) Upland rice intercropped with soybean reduces the incidence of leafhoppers
+on rice compared to rice alone. |
+| 8. | Brown
+planthopper
+(Nilaparvata
+lugens) | (cid:121) High dosages of nitrogenous fertilizers, close spacing, and high relative
+humidity increases planthopper populations.
+(cid:121) Sensible use of fertilizer by splitting nitrogen applications can also reduce
+chances of plant hopper outbreaks.
+(cid:121) Draining rice fields can be effective in reducing initial infestation levels. The
+field should be drained for 3 - 4 days when heavy infestations occur.
+(cid:121) Growing no more than two crops per year and using early-maturing varieties
+reduces planthopper abundance and damage.
+(cid:121) Synchronous planting (planting neighboring fields within 3 weeks) and
+maintaining a rice-free period may be effective. |
+| 9. | Green stinkbug
+(Nezara viridula) | (cid:121) Early-maturing varieties can be used as trap crops to protect the late maturing
+main crop. However, insecticides need to be applied to the trap crop for the
+stinkbug’s control.
+(cid:121) The green-manuring crop, Sesbania rostrata, can also be used as a trap crop.
+(cid:121) Intercropping of soybean with rice can also be effective.
+(cid:121) Adjusting the planting date allows a degree of manipulation of N. viridula
+numbers |
+
+--- Page 21 (Table) ---
+| Insect pests | Resistant/tolerant varieties |
+|---|---|
+| Stem borer | Ratna, Sasyasree, Vikas, HKR 46, NDGR 21, Pantdhan 6, VLK 39, Prahlad, Birsadhan 201,
+Bhudeb Ainesh, Matangini, Radha, Sudha, Amulya, Bhagirathi, Jogan, Mandira, Nalini, Sabita,
+VL16 and VL 206. |
+
+--- Page 21 (Table) ---
+|  |
+|---|
+| 12 |
+
+--- Page 22 (Table) ---
+| Insect pests | Resistant/tolerant varieties |
+|---|---|
+| Gall midge | Bhadrakali, Pavitra, Panchami, Triguna, lndursamba, Shiva, Vasundhara, Mahamaya, Ratnagiri
+3, Erra Mallelu, Kavya, Oragallu, Sneha, Bhuban, Shaktiman, Abhaya, Divya, Ruchi, Vibhava,
+Kshira, Lalat, MDU 3, Pothana, Suraksha, Tara, Rashmi, Karna Mahavir, Neela, Rajendradhan
+202, Sarsa, Udaya, Pratap, Daya, Dhanya Lakshmi, Kunti, IR 36, Asha, Samalei, Samariddhi,
+Pusa, Surekha, Phalguna, Vikram, Shakti, Jyoti, Kakatiya, Kanchan and Birsa Dhan 202. |
+| Brown plant
+hopper | Vijetha, Chaitanay, Krishnaveni, Pratibha, Vajram, Makom, Pavizham, Mansarovar, CO 42,
+Jyoti, Chandana, Nagarjuna, Sonasali, Rasmi, Neela, Annanga, Daya, Bhadra, Karthika, Aruna,
+Remya, Kanakam, Bharathidasan, Remya, Triguna, IET 8116, Rajendra Mahsuri-l, Pant dhan
+11, Rajshree, Bhudeb and Hanseshwari . |
+| White backed
+plant hopper | HKR 120, HKR 126, HKR 228, PR 108, Menher, Pant dhan 10, Pant dhan 11, Mahananda and
+Hanseshwari. |
+| Green leaf hopper | Vikramarya, Nidhi, IR 24, Radha, Mahananda and Kunti. |
+| Blast | Rasi, Vikas, Krishna Hamsa, Tulasi, IR 64, Aditya, Swarnadhan, Himalaya 1, Himalaya 2,
+Himalaya 2216, Pant dhan 10, HKR 228 and PNR 519. |
+| BLB | Ajaya, IR 36, IR 64, Swarna, Bhumbleshwari, PR 111, PR 113, PR 114, PR 115, PR 116, PR 118,
+Rajendra Basmati, Pant dhan 11, Govind, Radha, Kamini, Pant dhan 10, Jayshree, Kanchan and
+improved sambha masouri. |
+| RTD | Vikramarya, Nidhi, Amulya, Dinesh, Lakshmi and Nalini. |
+| Sheath blight | PR 108, Bhudeb Dinesh, Jogan, Mandira, Nalini, Neeraj and Sabita. |
+
+--- Page 22 (Table) ---
+| S. No. | Variety | Released in | Resistant to* |
+|---|---|---|---|
+| 1. | Udaya | Odisha | BPH, GM, GLH, RTD and RKN |
+| 2. | Suraksha | Andhra Pradesh, Odisha, and West Bengal | GM, BPK, WBPH and BL |
+| 3. | Vikramarya | Andhra Pradesh | GM, GLH and RTD |
+| 4. | Shaktiman | Odisha, and West Bengal | GM, BPH, WBPH and BL |
+| 5. | Rasmi | Kerala | GM, BPH and BL |
+| 6. | Daya | Odisha | GM, BPH, GLH and BLB |
+| 7. | Samalei | Odisha, and Madhya Pradesh | GM, BPH, GLH and BL |
+| 8. | Bhuban | Odisha | GM and BLB |
+| 9. | Kunti | West Bengal | GM and BL |
+| 10. | Lalat | Odisha | GM, BPH, GLH and BL |
+| 11. | Sneha | Odisha | GB and RTD |
+
+--- Page 22 (Table) ---
+|  |
+|---|
+| 13 |

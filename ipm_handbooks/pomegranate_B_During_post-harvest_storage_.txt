@@ -1,0 +1,14 @@
+
+--- Page 43 (Table) ---
+| Grades | Fruit characteristics |
+|---|---|
+| Super size | Fruits are attractive, very large, dark red in colour, without blemish weighing >750 g. |
+| King size | Fruits are attractive, large without blemish and weighing between 500-750 g. |
+| Queen size | Fruit are large, attractive without blemish and weighing between 400-500 g. |
+| Prince | Fruits are attractive, blemish free and weighing between 300-400 g. |
+| 12-A | Fruits having 1-2 spots and weighing between 250-300 g. |
+| 12-B | Fruits weighing <250 g. |
+
+--- Page 43 (Table) ---
+|  | 31 |  |
+|---|---|---|

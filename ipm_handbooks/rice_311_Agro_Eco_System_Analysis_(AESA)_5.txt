@@ -1,0 +1,52 @@
+
+--- Page 14 (Table) ---
+|  |
+|---|
+| 5 |
+
+--- Page 15 (Table) ---
+| None |  |
+|---|---|
+|  |  |
+| None |  |
+
+--- Page 15 (Table) ---
+|  |
+|---|
+|  |
+
+--- Page 15 (Table) ---
+|  |
+|---|
+|  |
+
+--- Page 15 (Table) ---
+|  |
+|---|
+| 6 |
+
+--- Page 16 (Table) ---
+| Sr. No. | Predator | Predator :YSB Ratio |
+|---|---|---|
+| 1. | Carabid beetle | 5 : 1 |
+| 2. | Mirid bug | 3 : 1 |
+| 3. | Reduviid bug | 6 : 1 |
+| 4. | Wolf spider | 15 : 1 |
+| 5. | Lynx spider | 2 : 1 |
+| 6. | Jumping spider | 8 : 1 |
+| 7. | Dwarf spider | 4 : 1 |
+| 8. | Long jawed spider | 2 : 1 |
+| 9. | Long horned grass hopper | 3 : 1 |
+| 10. | Ear wig | 20 : 1 |
+| 11. | Wasp | 30 : 1 |
+| 12. | Preying mantid | 4 : 1 |
+
+--- Page 16 (Table) ---
+|  |
+|---|
+| 7 |
+
+--- Page 17 (Table) ---
+|  |
+|---|
+| 8 |

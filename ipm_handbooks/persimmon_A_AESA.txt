@@ -1,0 +1,186 @@
+
+--- Page 9 ---
+II. AGRO-ECOSYSTEM ANALYSIS (AESA) BASED INTEGRATED PEST MANAGEMENT
+(IPM)
+A. AESA
+The IPM has been evolving over the decades to address the deleterious impacts of synthetic
+chemical pesticides on environment ultimately affecting the interests of the farmers. The
+economic threshold level (ETL) was the basis for several decades but in modern IPM (FAO
+2002) emphasis is given to AESA where farmers take decisions based on larger range of
+orchard observations. The health of a plant is determined by its environment which includes
+physical factors (i.e. soil, rain, sunshine hours, wind etc.) and biological factors (i.e. pests,
+diseases and weeds). All these factors can play a role in the balance which exists between
+herbivore insects and their natural enemies. Understanding the intricate interactions in an
+ecosystem can play a critical role in pest management.
+Decision making in pest management requires a thorough analysis of the agro-
+ecosystem. Farmer has to learn how to observe the crop, how to analyze the orchard situation
+and how to make proper decisions for their crop management. This process is called the AESA.
+Participants of AESA will have to make a drawing on a large piece of paper (60 x 80 cm), to
+include all their observations. The advantage of using a drawing is that it requires the
+participants/farmers to observe closely and intensively. It is a focal point for the analysis and for
+the discussions that follow, and the drawing can be kept as a record.
+AESA is an approach, which can be gainfully employed by extension functionaries and
+farmers to analyze the orchard situations with regards to pests, defenders, soil conditions, plant
+health and the influence of climatic factors and their relationship for growing a healthy crop.
+The basic components of AESA are
+ Plant health at different stages
+ Built-in compensation abilities of plants
+ Pest and defender population dynamics
+ Soil conditions
+ Climatic factors
+ Farmers past experience
+Principles of AESA based IPM:
+Grow a healthy crop
+ Select a variety resistant/tolerant to major pests
+ Select healthy certified seed/seedling/plating material
+ Treat the seeds with recommended pesticides especially bio-pesticides
+ Follow proper spacing
+ Soil health improvement (mulching and green manuring wherever possible)
+ Nutrient management especially organic manures and biofertilizers based on the soil
+test results. If the dosage of nitrogenous fertilizers is too high the crop becomes too
+succulent and therefore susceptible to insects and diseases. If the dosage is too low, the
+crop growth is retarded. So, the farmers should apply an adequate for best results. The
+phosphatic fertilizers should not be applied each and every season as the residual
+phosphate of the previous season will be available for the current season also.
+9
+--- Page 10 ---
+ Proper irrigation
+ Crop rotation
+Observe the orchard regularly (climatic factors, soil and biotic factors)
+Farmers should
+ Monitor the orchard situation at least once a week (soil, water, plants, pests, natural
+enemies, weather factors etc.)
+ Make decisions based on the orchard situation and Pest (P): Defender (D) ratio
+ Take direct action when needed (e.g. collect egg masses, remove infested plants etc.)
+Plant compensation ability
+Compensation is defined as the replacement of plant biomass lost to herbivores and has been
+associated with increased photosynthetic rates and mobilization of stored resources from
+source organs to sinks (e.g., from roots and remaining leaves to new leaves) during active
+vegetative growth period. Plant tolerance to herbivory can arise from the interaction of a variety
+of plant traits and external environmental factors. Several studies have documented such
+compensation through increased growth and photosynthetic rate.
+Understand and conserve defenders
+ Know defenders/natural enemies to understand their role through regular observations
+of the agro-ecosystem
+ Avoid the use of chemical pesticides especially with broad-spectrum activity
+Insect zoo
+In orchard various types of insects are present. Some are beneficial and some may be harmful.
+Generally farmers are not aware about it. Predators (friends of the farmers) which feed on
+pests are not easy to observe in crop field. Insect zoo concept can be helpful to enhance
+farmers’ skill to identify beneficial and harmful insects. In this method, unfamiliar/unknown
+predators are collected in plastic containers with brush from the orchard and brought to a place
+for study. Each predator is placed inside a plastic bottle together with parts of the plant and
+10
+--- Page 11 ---
+some known insect pests. Insects in the bottle are observed for certain time and determined
+whether the test insect is a pest (feeds on plant) or a predator (feeds on other insects).
+Pest: Defender ratio (P: D ratio):
+Identifying the number of pests and beneficial insects helps the farmers to make appropriate
+pest management decisions. Sweep net, visual counts etc. can be adopted to arrive at the
+numbers of pests and defenders. The P: D ratio can vary depending on the feeding potential of
+natural enemy as well as the type of pest. The natural enemies of persimmon insect pests can
+be divided into 3 categories 1. parasitoids; 2. predators; and 3. pathogens.
+Model agro-ecosystem analysis chart
+Date:
+Village:
+Farmer:
+Decision taken based on the analysis of orchard situation of
+the orchard
+Soil conditions :
+Weather conditions :
+Diseases types and severity :
+Weeds types and intensity :
+Rodent damage (if any) :
+No. of insect pests :
+No. of natural enemies :
+P: D ratio :
+11
+--- Page 12 ---
+The general rule to be adopted for management decisions relying on the P: D ratio is 2:
+1. However, some of the parasitoids and predators will be able to control more than 2 pests.
+Wherever specific P: D ratios are not found, it is safer to adopt the 2: 1, as P: D ratio. Whenever
+the P: D ratio is found to be favourable, there is no need for adoption of other management
+strategies. In cases where the P: D ratio is found to be unfavourable, the farmers can be
+advised to resort to inundative release of parasitoids/predators depending upon the type of pest.
+In addition to inundative release of parasitoids and predators, the usage of microbial
+biopesticides and biochemical biopesticides such as insect growth regulators, botanicals etc.
+can be relied upon before resorting to synthetic chemical pesticides.
+Decision making
+Farmers become experts in crop management
+Farmers have to make timely decisions about the management of their crops. AESA farmers
+have learned to make these decisions based on observations and analysis viz. abiotic and biotic
+factors of the crop ecosystem. The past experience of the farmers should also be considered for
+decision making. However, as orchard conditions continue to change and new technologies
+become available, farmers need to continue improving their skills and knowledge.
+ Farmers are capable of improving farming practices by experimentation
+ Farmers can share their knowledge with other farmers
+AESA methodology
+ Go to the orchard in groups (about 5 farmers per group). Walk across the orchard and
+choose 20 plants/ acre randomly. Observe keenly each of these plants and record your
+observations:
+ Tree: 5-6 samples per tree (fruits/ leaves/ inflorescence /stem bark/roots/ soil/
+insects, host plants) should be collected where, one sample from top, four
+samples from all the four sides (north, south, east, west) and one from
+bottom/soil, depending upon the requirement of study/observations and if
+necessary
+ Insect pests: The tremendous differences in tree size and structure among
+orchards of different ages, cultivars or training systems also present substantial
+barriers to develop sampling schemes that are universally applicable. Many
+sampling techniques have been discarded because of the laboriousness of the
+technique or the lack of accompanying decision making rule. Traps of all sorts
+have gained widespread popularity, since the onus is on the insect to come to
+the trap, rather than the sampler to seek out and count the insect. The
+development of selective traps, often to the species level has been a tremendous
+boost to their use in orchard IPM.
+ Defenders (natural enemies): Observe and count parasitoids and predators.
+ Diseases: Observe leaves and stems and identify any visible disease symptoms
+and severity.
+ Rats: Count number of plants affected by rats.
+ Weeds: Observe weeds in the orchard and their intensity.
+ Water: Observe the moisture level/situations of the soil.
+ Weather: Observe the weather condition.
+12
+--- Page 13 ---
+ While walking in the field, manually collect insects in plastic bags. Use a sweep net to
+collect additional insects. Collect plant parts with disease symptoms.
+ Find a shady place to sit as a group in a small circle for drawing and discussion.
+ If needed, kill the insects with some chloroform (if available) on a piece of cotton.
+ Each group will first identify the pests, defenders and diseases collected.
+ Each group will then analyze the orchard situation in detail and present their
+observations
+and analysis in a drawing (the AESA drawing).
+ Each drawing will show a plant representing the orchard situation. The weather
+condition, water level, disease symptoms, etc. will be shown in the drawing. Pest insects
+will be drawn on one side. Defenders (beneficial insects) will be drawn on another side.
+Write the number next to each insect. Indicate the plant part where the pests and
+defenders were found. Try to show the interaction between pests and defenders.
+ Each group will discuss the situation and make a crop management recommendation.
+ The small groups then join each other and a member of each group will now present
+their analysis in front of all participants.
+ The facilitator will facilitate the discussion by asking guiding questions and makes sure
+that all participants (also shy or illiterate persons) are actively involved in this process.
+ Formulate a common conclusion. The whole group should support the decision on what
+orchard management is required in the AESA plot.
+ Make sure that the required activities (based on the decision) will be carried out.
+ Keep the drawing for comparison purpose in the following weeks.
+Data recording
+Farmers should record data in a notebook and drawing on a chart
+ Keeping records of what has happened help us making an analysis and draw
+conclusions
+Data to be recorded
+ Plant growth (weekly): Height of plant; number of branches/ leaves
+ Crop situation (e.g. for AESA): Plant health; pests, diseases, weeds; natural
+enemies; soil condition; irrigation; weather conditions
+ Input costs: Seeds/seedlings; fertilizer; pesticides; labour
+ Harvest: Yield (Kg/acre); price of produce (Rs./Kg)
+Some questions that can be used during the discussion
+ Summarize the present situation of the field?
+ What crop management aspect is most important at this moment?
+ Is there a big change in crop situation compared to last visit? What kind of change?
+ Is there any serious pest or disease outbreak?
+ What is the situation of the beneficial insects?
+ Is there a balance in the orchard between pests and defenders?
+ Were you able to identify all pests and diseases?
+ Do you think the crop is healthy?
+ What management practices are needed at this moment?
+13

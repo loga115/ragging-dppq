@@ -1,0 +1,14 @@
+
+--- Page 7 (Table) ---
+| In India, about 1,500 varieties of mango are grown. However, only a few varieties are |
+|---|
+| commercially cultivated. |
+
+--- Page 7 (Table) ---
+|  | State |  |  | Varieties grown |  |
+|---|---|---|---|---|---|
+|  | Andhra Pradesh |  |  | AllumpurBaneshan, Banganapalli, Bangalora, Cherukurasam, Himayuddin, |  |
+|  | None | None | None | Suvernarekha, Neelum, Totapuri | None |
+|  | Bihar |  |  | Bathua, Bombai, Himsagar, KishenBhog, Sukul, GulabKhas, Zardalu, |  |
+|  | None | None | None | Langra, Chausa, Dashehari, Fazli | None |
+|  | Goa |  |  | Fernandin, Mankurad |  |

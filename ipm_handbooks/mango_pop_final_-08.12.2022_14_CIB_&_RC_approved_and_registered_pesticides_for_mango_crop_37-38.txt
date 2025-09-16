@@ -1,0 +1,119 @@
+
+--- Page 43 (Table) ---
+| Crop | Crop Common
+Name of the pest | Dosage/ha | None | None | None | Waiting
+Period
+(days) |
+|---|---|---|---|---|---|---|
+| None | None | a.i (gm) | a.i (gm)
+Formulation
+(gm/ml) Dilution in
+Water (Liter | Dilution in Water
+(Liter) | None | None |
+| Mango Pest | None | None | None | None | None | None |
+| Buprofezin 25.00% SC | None | None | None | None | None | None |
+|  | Hoppers | 0.025%-
+0.05% | 1-2 ml/lit | 5-15 liter per tree | None | 20 |
+| Deltamethrin 02.80% EC | None | None | None | None | None | None |
+|  | Hoppers | 0.03-0.05% | 0.33-0.5 ml/lit | As per spray field
+requirement | None | 01 |
+| Dimethoate 30.00% EC | None | None | None | None | None | None |
+|  | Mealy bug | 0.05% | 2475-3300 | None | 1500-2000 | - |
+|  | Hopper | 0.05% | 2475-3300 | None | 1500-2000 | - |
+| Imidacloprid 17.80% SL | None | None | None | None | None | None |
+|  | Hopper | 0.40-0.80
+g/tree | 2.0-4.0 ml/tree | None | 10 litre | 45 |
+| Lambda-Cyhalothrin 05.00% EC | None | None | None | None | None | None |
+|  | Hoppers | 0.0025 -
+0.005 % | 0.5 - 1.0 ml/l of
+water | None | - | 07 |
+| Malathion 50.00% EC | None | None | None | None | None | None |
+|  | Mealy scale,
+Mango hoppers | 0.075 % | 2250 - 3000 | None | 1500- 2000
+lt/tree | -- |
+| Monochrotophos- 36.00 % SL | None | None | None | None | None | None |
+|  | Gall maker,
+Hopper, Mealy
+bug, Shoot borer | 0.04 % | 1500 - 2000 | None | 500-2000
+lt/tree | 20 days |
+|  | Bug mite | 0.040% | 1500-2000 | None | 500-2000 | - |
+| Oxydemeton-methyl 25.00% EC | None | None | None | None | None | None |
+|  | Hoppers | 0.025 % | 1500 - 2000 | None | 1500- 2000 | - |
+| Thiamethoxam 25.00% WG | None | None | None | None | None | None |
+|  | Hoppers | 25.0 % | 100 | None | 1000 | 30 |
+| Tolfenpyrad 15 % EC | None | None | None | None | None | None |
+|  | Hoppers, Thrips | 150.0 | 1000 | None | 500 | 7 |
+| Spirotetramat 11.01 % + Imidacloprid 11.01 % w/w SC | None | None | None | None | None | None |
+|  | Mealy bug | 0.018% | 0.075% | None | Spray fluid as
+required dependin
+g upon size of
+tree. | 15 |
+| Mango Disease | None | None | None | None | None | None |
+| Azoxystrobin 23% SC | None | None | None | None | None | None |
+|  | Anthracnose, | 0.025 % | 0.1 % | None | 100ml/ 100 Ltr. | 5 |
+
+--- Page 44 (Table) ---
+|  | Powdery mildew |  |  |  |  |
+|---|---|---|---|---|---|
+| Carbendazim 46.27% SC | None | None | None | None | None |
+|  | Powdery mildew | 0.046 % or
+46 g/100 lit.
+water | 0.1 % or100
+ml/100 lit.
+Water | As required | 15 |
+| Copper Oxychloride 50% WG | None | None | None | None | None |
+|  | Anthracnose | 0.12 % or 120
+g/100 Ltr.
+water | 0.24 % or 240 g/100
+Ltr. water | depending up on
+PP equipment | 10 |
+| Dinocap 48% EC | None | None | None | None | None |
+|  | Powdery mildew | 2.4gm | 5gm | 10 | -- |
+| Hexaconazole 5% EC | None | None | None | None | None |
+|  | Powdery mildew | 0.005 %
+(5g/100 lit) | 0.1 %
+(100ml/100 lt) | As required | 30 |
+| Hexaconazole 5% SC | None | None | None | None | None |
+|  | Powder ymildew | 0.01 % (10
+g/100 lt.
+water) | 0.2 % or (200
+ml/100 lt.water) | depending on
+size of tree and
+equipment | 27 |
+| MeptyDinocap 35.7% EC | None | None | None | None | None |
+|  | Powdery mildew | 108-120 | 308.6-342.8 | 1000 | 7 |
+| Metrafenone 500 g/l SC | None | None | None | None | None |
+|  | Powdery mildew | 200 | 0.2ml/l | 1000 | 35 |
+| Penconazole 10% EC | None | None | None | None | None |
+|  | Powdery mildew | 0.005 % or
+5 gm/100
+Ltr. water | 50 ml/100 Ltr.
+water | 10 Ltr. Water
+per tree | 30 |
+| Sulphur40%SC | None | None | None | None | None |
+|  | Powdery mildew | 1.5 -2Kg | 3.75-5.00 Kg | 1000 | -- |
+| Sulphur 55.16% SC | None | None | None | None | None |
+|  | Powdery mildew | 0.165 % or
+165g/10Lt
+r. water | 0.30 % or 300
+ml/100Ltr.
+water | As required | 10 |
+| Sulphur 80% WP | None | None | None | None | None |
+|  | Powdery mildew | 2.5kg | 3.13 Kg | 750-1000 |  |
+| Sulphur80%WDG | None | None | None | None | None |
+|  | Powdery mildew | 1.5 - 2 kg | 1.875 - 2.50 Kg | 750-1000 |  |
+| Tetraconazole 3.8% w/w EW | None | None | None | None | None |
+|  | Powdery mildew | 50 | 1250 | 1000 | 24 |
+| Carbendazim12%+ Mancozeb 63%WP | None | None | None | None | None |
+|  | Powdery mildew
+& Anthracnose | 0.11% | 0.15 % | depending on
+crop canopy | 7 |
+| Fluxapyroxad 250g/l + Pyraclostrobin 250g/l SC | None | None | None | None | None |
+|  | Powdery mildew | 75-100 | 150-200 | 1000 | 38 |
+| Tebuconazole 50% + Trifloxystrobin 25% WG | None | None | None | None | None |
+|  | Powdery mildew
+& Anthracnose | 0.056 % -
+0.075 % | 0.075 % - 0.1 %
+(75- 100g/100
+lit water) | depending on
+size of tree | 15 |

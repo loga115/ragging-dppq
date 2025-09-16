@@ -1,0 +1,38 @@
+
+--- Page 57 (Table) ---
+|  | Sl. |  |  | None | None |  | None | None |
+|---|---|---|---|---|---|---|---|---|
+| None | None | None |  | DO’S |  |  | DON’TS |  |
+| None | No. | None | None | None | None | None | None | None |
+| None | None | None |  | None | None |  | None | None |
+|  | 1 |  |  | Grow only recommended varieties. |  |  | Do not grow varieties not suitable for the |  |
+|  | None | None |  | None | None | None | season or the region. | None |
+|  | 2 |  |  | Apply only recommended herbicides at |  |  | Pre-emergent as well as soil incorporated |  |
+|  | None | None | None | recommended dose, proper time, as | None | None | herbicides should not be applied in dry | None |
+| None | None | None | None | appropriate spray solution with standard | None | None | soils. Do not apply herbicides along with | None |
+| None | None | None | None | equipment along with flat fan or flat jet | None | None | irrigation water or by mixing with soil, | None |
+| None | None | None | None | nozzles. | None | None | sand or urea. | None |
+|  | 3 |  |  | Maintain optimum and healthy orchid stand |  |  | Crops should not be exposed to moisture |  |
+|  | None | None | None | which would be capable of competing with | None | None | deficit stress at their critical growth | None |
+| None | None | None | None | weeds at a critical stage of crop weed | None | None | stages. | None |
+| None | None | None | None | competition | None |  | None | None |
+|  | 4 |  |  | Use micronutrient mixture based on soil test |  |  | Do not apply any micronutrient mixture |  |
+|  | None | None | None | recommendations. | None | None | after sowing without soil test | None |
+| None | None | None |  | None | None | None | recommendations. | None |
+|  | 5 |  |  | Conduct weekly AESA in the morning |  |  | Do not apply any micronutrient mixture |  |
+|  | None | None | None | preferably before 9 a.m. Take decision on | None | None | after sowing without test | None |
+| None | None | None | None | management practice based on AESA and | None | None | recommendations. | None |
+| None | None | None | None | P: D ratio only | None |  | None | None |
+|  | 6 |  |  | Release parasitoids only after noticing adult |  |  | Do not store the pheromone lures at |  |
+|  | None | None | None | moth catches in the pheromone trap or as | None | None | normal room temperature (keep them in | None |
+| None | None | None | None | pheromone trap or as per vineyard observation | None | None | refrigerator). | None |
+|  | 7 |  |  | Follow the recommended procedure of trap |  |  | Do not apply long persistent pesticides |  |
+|  | None | None | None | crop technology | None | None | on trap crop, otherwise it may not attract | None |
+| None | None | None |  | None | None | None | the pests and natural enemies | None |
+|  | 8 |  |  | Diseases like downy mildew and powdery |  |  | Hence time gap between two adjacent |  |
+|  | None | None | None | mildew are caused by obligate parasites and | None | None | blocks should not be more than 9 days. If | None |
+| None | None | None | None | active inoculum of disease comes from living | None | None | unavoidable, fungicide should be sprayed | None |
+| None | None | None | None | tissues of host. Pruning of adjacent blocks if | None | None | on un-pruned block. | None |
+| None | None | None | None | done keeping more than 9 days gap, pruned | None |  | None | None |
+| None | None | None | None | block provides inoculum on new growth | None | None | None | None |
+| None | None | None | None | emerged from pruned block. | None | None | None | None |

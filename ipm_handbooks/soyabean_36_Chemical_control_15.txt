@@ -1,0 +1,38 @@
+
+--- Page 25 (Table) ---
+| Pest | Crop stage | Population/ meter |
+|---|---|---|
+| Blue beetle | Seedling | 4 beetles |
+| Green semilooper | Flowering | 2 larvae |
+| Tobacco caterpillar | Flowering | 4 larvae |
+| Girdle beetle | Flowering | 10 % infestation |
+| Helicoverpa armigera | Podding | 3 larvae |
+
+--- Page 25 (Table) ---
+| Insect | Insecticides and dose |
+|---|---|
+| Defoliators
+(Spodoptera litura)
+(Helicoverpa armigera) | Chlorantraniliprole 18.5% SC @ 150 ml/ha.
+Indoxacarb 15.8% EC @ 333 ml/ha
+Bacillus thuringiensis var. kurstaki, Serotype H-39, 3b, Strain Z-52 (Bt) @ 0.75
+to 1.0 Kg/ha
+Quinalphos 25 EC @ 1000 ml/ha |
+| White fly (Bemisia tabaci) | Thiamethoxam 30% FS @ 10 Kg/hg |
+| Stem fly
+(Melanogromyza sojae) | Thiamethoxam 30% FS @ 10 Kg/hg
+Chlorantraniliprole 18.5% SC @ 150 ml/ha. |
+| Pod borer (Helicoverpa
+armigera and Cydia ptychora) | Indoxacarb 15.8% EC @ 333 ml/ha
+Bacillus thuringiensis var. kurstaki, Serotype H-39, 3b, Strain Z-52 (Bt) @ 0.75
+to 1.0 Kg/ha |
+| Girdle beetle
+(Obereopsis brevis) | Triazophos 40 EC @ 625 ml/ha
+Chlorantraniliprole 18.5% SC @ 150 ml/ha. |
+| Blue beetle
+(Cneorane spp.) | Indoxacarb 15.8% EC @ 333 ml/ha |
+
+--- Page 25 (Table) ---
+|  |
+|---|
+| 15 |

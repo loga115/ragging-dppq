@@ -1,0 +1,147 @@
+
+--- Page 17 ---
+8.7 Propping:
+Propping is an important operation to be
+carried out in areas with high wind speeds.
+Pseudostems are supported up with bamboo
+or casuarine or eucalyptus poles especially,
+at the time of bunch emergence.
+8.8 Earthing Up:
+In case of furrow planting earthing up
+should be done during rainy season to avoid
+water logging while during winter and
+summer the plant should be in the furrow.
+9. Intercropping
+Intercropping can easily be raised in banana plantation at the early stages of
+growth. Vegetable and flower crops like radishes, cauliflower, cabbage, spinach,
+chilli, brinjal, lady's finger, gourds, marigold, and tuberose can be successfully grown
+as intercrop. Mixed cropping with arecanut coconut and cassava is a common and
+widely adopted practice in South India. Avoid growing cucurbitaceous vegetables.
+10. AGRO-ECOSYSTEM ANALYSIS BASED INTEGRATED PEST
+MANAGEMENT
+The IPM has been evolving over the decades to address the deleterious
+impacts of synthetic chemical pesticides on environment ultimately affecting the
+interests of the farmers. The Economic Threshold Level (ETL) was the basis for
+several decades but in modern IPM (FAO 2002) emphasis is given to AESA where
+farmers take decisions based on larger range of field observations. The health of a
+plant is determined by its environment which includes physical factors (i.e. soil, rain,
+sunshine hours, wind etc.) and biological factors (i.e. pests, diseases and weeds). All
+these factors can play a role in the balance which exists between herbivore insects and
+11
+--- Page 18 ---
+their natural enemies. Understanding the intricate interactions in an ecosystem can
+play a critical role in pest management.
+Decision making in pest management requires a thorough analysis of the agro-
+ecosystem. Farmer has to learn how to observe the crop, how to analyze the field
+situation and how to make proper decisions for their crop management. This process
+is called the AESA. Participants of AESA will have to make a drawing on a large
+piece of paper (60 x 80 cm), to include all their observations. The advantage of using
+a drawing is that it forces the participants/farmers to observe closely and intensively.
+It is a focal point for the analysis and for the discussions that follow, and the drawing
+can be kept as a record.
+AESA is an approach, which can be gainfully employed by extension
+functionaries and farmers to analyze the field situations with regards to pests,
+defenders, soil conditions, plant health and the influence of climatic factors and their
+relationship for growing a healthy crop.
+The basic components of AESA are
+ Plant health at different stages
+ Built-in compensation abilities of plants
+ Pest and defender population dynamics
+ Soil conditions
+ Climatic factors
+ Farmers past experience
+10.1 Principles of AESA based IPM:
+10.1.1 Grow a healthy crop
+ Select a variety resistant/tolerant to major pests.
+ Select healthy seeds/seedlings/ planting material.
+ Treat the seed/seedlings/planting material with recommended pesticides
+especially bio-pesticides.
+ Follow proper spacing.
+ Improve the soil health by mulching and green manuring, whenever
+applicable.
+ Nutrient management especially with organic manures and bio-fertilizers
+based on the soil test results. If the dosage of nitrogenous fertilizers is too high
+12
+--- Page 19 ---
+the crop becomes too succulent and therefore susceptible to insects and
+diseases. If the dosage is too low, the crop growth is retarded. Apply an
+adequate amount for nutrients for best results. The phosphatic fertilizers
+should not be applied each and every season as the residual phosphate of the
+previous season will be available for the current season also.
+ Proper irrigation
+ Crop rotation
+10.1.2 Observe the field regularly (climatic factors, soil and biotic factors)
+ Monitor the field situation at least once a week (soil, water, plants, pests, natural
+enemies, weather factors, etc.). Make decisions based on the field situation and
+Pest: Defender (P:D) Ratio. Take immediate action when needed (e.g. collection
+and destruction of egg masses, infested/infected parts/plants, etc.
+10.1.3 Plant compensation ability
+Compensation is defined as the replacement of plant biomass lost to herbivores and
+has been associated with increased photosynthetic rates and mobilization of stored
+resources from source organs to sinks (e.g., from roots and remaining leaves to new
+leaves) during active vegetative growth period. Plant tolerance to herbivore can arise
+from the interaction of a variety of plant traits and external environmental factors.
+Several studies have documented such compensation through increased growth and
+photosynthetic rate.
+10.1.4 Understand and conserve defenders
+ Know defenders/natural enemies to understand their role through regular
+observations of the agro-ecosystem.
+ Avoid the use of chemical pesticides especially with broad-spectrum activity.
+10.1.5 Pest: Defender (P: D) ratio:
+Identifying the number of pests and beneficial insects helps the farmers to
+make appropriate pest management decisions. Sweep net, visual counts, etc. can be
+adopted to arrive at the number of pests and defenders. The P: D ratio can vary
+depending on the feeding potential of natural enemy as well as the type of pest. The
+natural enemies can be divided into three categories like 1. Parasitoids; 2. Predators;
+13
+--- Page 20 ---
+and 3. Pathogens. The important natural enemies in mango are given in ecological
+engineering table.
+10.1.6 Decision taken based on the analysis of field situations:
+Soil conditions :
+Weather conditions :
+No. of insect pests
+Diseases types and severity :
+Weeds types and intensity :
+Rodent damage (if any) :
+No. of natural enemies :
+P: D ratio :
+The general rule to be adopted for management decisions relying on the P: D
+ratio is 2:1. However, some of the parasitoids and predators will be able to control
+more than one pest. Wherever specific P:D ratios are not found, it is safer to adopt the
+2:1, as P: D ratio. Whenever the P: D ratio is found to be favourable, there is no need
+for adoption of other management strategies. In cases where the P: D ratio is found to
+be unfavourable, the farmers can be advised to resort to inundative release of
+14
+--- Page 21 ---
+parasitoids/predators depending upon the type of pest. In addition to inundative
+release of parasitoids and predators, the usage of biopesticides and botanicals, etc. can
+be relied upon before resorting to synthetic chemical pesticides.
+10.2. Field scouting:
+Surveillance on pest occurrence at the main field should commence soon after
+crop establishment after transplanting and at weekly intervals thereafter. In each of
+the fields, select five spots randomly. Select five random plants at each spot for
+recording counts of insects as per procedure finalized for individual insects.
+For sucking pests:
+Aphids, whitefly: Count and record the number of both nymphs and adults on five
+randomly selected leaves per plant
+Thrips: Count and record the number of nymphs and adults of thrips present on five
+terminal leaves per plant (tapping method also can be used to count thrips).
+10.3 Root sampling:
+Always check plants that appear unhealthy. If there are no obvious symptoms
+on plants, examine plants randomly and look for lesions or rots on roots and stems.
+Observe the signs of the causal organism (fungal growth). It is often necessary to
+wash the roots with water to examine them properly. If the roots are well developed,
+cut them to examine the roots for internal infections (discolouration & signs). Count
+the total number of pseudo stem infested/infected due to rot should be counted and
+incidence should be recorded.
+10.4 Leaf Sampling:
+Examine all leaves and or sheaths on each plant for lesions and determine the
+area of leaf infection. Count the number of leaves (leaf area diameter)/plant infected
+due to disease and record.
+10.5 Stem, Flower And Fruit Sampling:
+Carefully examine the stems, flower and fruits of plants for signs of fungal or
+bacterial diseases. The stems and fruits should be split or taken apart and examined
+for discoloration caused by fungi and bacteria. Count the number of plant, fruit,
+infected due to disease and record.
+15

@@ -1,0 +1,24 @@
+
+--- Page 21 (Table) ---
+| Rust | Cultural control:
+ Balanced use of manures and fertilizers.
+ Uproot the alternate host. | None | None | None |
+|---|---|---|---|---|
+| Downy mildew | Cultural control:
+ Use adequate spacing when planting to avoid overcrowding | Cultural control: | None |  |
+| None | None | None |  Use adequate spacing when planting to avoid overcrowding | None |
+| Fusarium wilt | Cultural control:.
+ Avoid excessive watering
+ Follow crop rotation
+Biological control:
+ Apply neem cake @ 80 Kg/acre at the time of sowing for reducing
+the disease
+ Soil application: Apply Trichoderma viride 2kg/100kg of FYM/acre. | None | None | None |
+| Reproductive/fruiting stage | None | None | None | None |
+| Weeds |  Remove weeds to prevent weed seed spread in field. | None | None | None |
+| Pests and disease |  Same as vegetative stage. | None | None | None |
+| Spotted pod borer | Cultural control:
+ The avoidance of broad-spectrum pesticides prior to flowering may
+help conserve natural enemies; however, beneficial insects are
+unlikely to control populations above about 10 per square metre.
+ Follow common mechanical and biological practices | None | None | None |

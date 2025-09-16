@@ -1,0 +1,532 @@
+
+--- Page 56 (Table) ---
+| PPFs | Pre harvest
+interval (Days)* |
+|---|---|
+| Propargite 57 EC | 7-12 |
+| Fenazaquin 10 EC | 7 |
+| Spiromesifen 240 SC | 7 |
+| Bifenthrin 8 SC | 11 |
+| Hexythiazox 5.45 EC | 5 |
+| Deltamethrin 2.8 EC | 3 |
+| Thiamethoxam | 6-10 |
+| Dicofol 18.5 EC | 15-20 |
+| Ethion 50 EC | 3 |
+| Quinalphos 20 AF | 7 |
+| Fenpropathrin 30 EC | 7 |
+| Paraquat | 7 |
+| Dichloride | Not necessary |
+
+--- Page 56 (Table) ---
+|  | 44 |  |
+|---|---|---|
+
+--- Page 57 (Table) ---
+| lavretni
+ytefaS )syad( | sedicitcesnI | — | 7 |
+|---|---|---|---|
+| gninosiop
+fo
+tnemtaert
+dna
+serusaem
+dia
+tsriF | None | taeper )lavretni
+dedeen
+.gm
+nim
+4-1-noitcejni
+61-51( eniporta
+rucer
+erom
+eniportA
+ot
+,ngis
+nigeb
+:gninosiop doog
+smotpmys
+-noitavilas
+fo
+tnemtaerT nehw
+evissecxe
+gm
+2 | etunim
+0.1-5.0
+PO
+01-5
+fo ,stluda
+smotpmys
+ta
+detaepeR
+rof .rucco
+gm
+emertxe 4-2( noitaziniporta
+.dednemmocer
+eniporta
+roF
+:gninosiop
+fo fo
+noitcejni sngis
+si
+)nerdlihc
+fo litnu
+tnemtaerT ,gninosiop
+slavretni
+rof
+gm |
+| gninosiop
+fo
+smotpmyS | None | ssenthgit
+,noitavilas ,gnitimov
+elcsum ,niap
+,slipup ,aesuan
+cirtsagipe
+,gnitaews
+fo
+,noitanidrocni
+noitcirtsnoC
+,aehrraid
+esuforp tsehc
+ni | ssenthgit htiw .ssensuoicsnoc
+-ni
+,gnitaews elcsuM ,romert ,spmarc evitcudorp semitemos
+,aesuan
+,noisserped yrotaripser
+.gniraet ,seruzies
+.noisiv
+,ssenkaew lanimodba .sgnul
+,noitavilas ,ssenizzid ,gnizeehw ,slipup fo
+ssol
+dna .noitanidrooc yrotaripseR ni diufl krad :sesac ,ecnenitnocni ,noisserped
+evissecxE aehrronihr ,gnihctiwt ,ehcadeH ,gnitimov .aehrraid ,tsehc ,hguoc tniop-niP ro derrulb ereveS
+ni
+- - - |
+| noitacfiissalc
+drazah
+OHW
+fo | None | ylhgiH
+suodrazah
+b
+I
+ssalC | yletaredoM
+suodrazah
+II
+ssalC |
+| noitacfiissalC selur yticixot
+edicitcesni
+fo elgnairt
+ruoloC
+edicitseP
+rep
+1791
+sa | None | cixot
+narufobraC
+ylemertxE | sohplaniuQ cixot
+ylhgiH |
+| .oN
+.S | None | 1 | 2 |
+
+--- Page 57 (Table) ---
+|  | 45 |  |
+|---|---|---|
+
+--- Page 58 (Table) ---
+| 7 | 7 |  | — | 7 |
+|---|---|---|---|---|
+| ot
+dlot na tnemtaerT
+ot egamad neeb metsys
+sselnu htuom
+sah
+.egaval suovren
+gnitimov lasocum
+yb mapezaiD
+gnihtyna
+cirtsag lartnec
+ecudni elbissoP
+.citamotpmys
+evig fo
+eht
+esu
+ton :gninosiop
+ton ecuder
+oD eht
+od .nosrep
+:erusaem etacidniartnoc
+,rotcod dna ot
+dednemmocer
+fo
+suoicsnocnu evitroppus
+tnemtaerT
+a
+dia yb
+stceffe
+tsriF os yam
+od
+si | ot na si
+tnemtaerT
+dlot ot
+htuom
+sselnu
+.etoditna
+gnitimov yb
+gnihtyna
+cfiiceps
+ecudni
+evig
+oN
+ton ton
+:gninosiop
+.citamotpmys
+oD od
+:erusaem ,rotcod nosrep
+fo
+suoicsnocnu
+a tnemtaerT yllaitnesse
+dia yb
+os
+tsriF
+od | si
+tnemtaerT
+.etoditna
+cfiiceps
+oN
+:gninosiop
+citamotpmys
+fo
+tnemtaerT yllaitnesse | elba yb suoicsnocnu si
+tnemtaerT
+os
+fi
+od
+retaw
+ot
+dlot
+fo na .etoditna
+ssalg sselnu ot
+htuom
+a cfiiceps
+pis gnitimov
+yb
+nosrep
+gnihtyna
+oN
+ecudni :gninosiop
+evaH citamotpmys
+evig
+:erusaem ton
+ton
+oD
+fo
+oD
+.wollaws tnemtaerT yllaitnesse
+dia .rotcod
+nosrep
+tsriF
+ot
+a | elba yb yb si
+tnemtaerT
+os gnihtyna
+fi
+od
+retaw
+ot
+dlot
+fo evig .etoditna
+ssalg sselnu
+ton
+a oD cfiiceps
+pis gnitimov
+.rotcod
+nosrep
+oN
+ecudni ro .suoicsnocnu :gninosiop
+evaH .citamotpmys
+retnec
+:erusaem ton
+lortnoc
+oD
+fo
+na
+.wollaws tnemtaerT yllaitnesse
+dia nosiop ot
+htuom
+tsriF
+ot
+a |
+| ,aesuan
+,aixata
+,noitatirri
+.aehrraid
+,ssenkaew ,snoisluvnoc
+lanitsetniortsag
+dna
+,noitavilaS
+,sromert gnitimov | eye fi fi
+lufmraH lufmraH
+elbisreverri
+.snrub
+.niks
+.dewollaws
+niks
+sesuaC hguorht
+sesuaC
+fi
+.evisorroC debrosba
+.egamad lufmraH .delahni | ,aesuan fo cigrella
+noitatirri
+,niks
+,noitatiplap
+,ecaf dna
+dehsufl seye .cte
+snoitatsefinam
+,taorht
+,ehcadaeH
+,gnitimov
+,eson | ssenthgit -non ,noitavilas ,gnitimov
+,noisiv
+.spmarc
+,slipup
+,ssenkaew
+derrulb ,aesuan
+lanimodba
+tniopnip
+,tsehc
+,ehcadaeH
+,gnitaews ,aehrraid
+evitcaer
+eht
+ni |  |
+|  |  | ylthgilS
+III
+ssalC cixot |  |  |
+| nirhtaporpneF | etigraporP | cixot
+yletaredoM
+lofociD | enolasohP | maxohtemaihT |
+| 3 | 4 | 5 | 6 | 7 |
+
+--- Page 58 (Table) ---
+|  | 46 |  |
+|---|---|---|
+
+--- Page 59 (Table) ---
+| 7 |
+|---|
+| eht -tcatnoc hsaw hsaW- noitalahnI sgnihtolc si eht .secnatsbus gnihtaerb s'mitciV denrut gnihtaerb .gnihtaerb htlaeH teflael PO -5.0 01-5 si nehw ,)slavretni peeK .ebut .dedeen ,etanobracib retaw elihw MAP-2 stnafni dna eno ,nillyhpoeht evig tsrfi
+mitciv deepS
+morf yletaidemmi noitanimatnoc fo kcab eb yramirP/ ,reniatnoc fo smotpmys .stluda ta gm2 :dedeen laehcartodne dna sevolg evig rof setunim naht ton noitaripser
+nosrep nikS )a( fo dna )c( ;retaw eht nesool eht fI- noitsegnI gnilkcit yttaf dna eht erus ekam .noitcurtsbo dluohs ecaf fo esac nI eson ot htuom rotcod lanigiro emertxe rof gm detaeper ,dednemmocer .rucco noitaziniporta taepeR .gm etunim 61-51( eniporta tresni sa noitaripser muidos paos htiw rebbur eniporta g52.0 dna 5 fo doirep eroM .detacidni ,enihprom oD .scnizaihtonehp laicfiitra
+eht evomeR esac nI .tnemnorivne sgnihtolc detanimatnoc eyE )b( :paos naelc dna looc ,ria hserf nepo )d( 'dna yb gnitimov lohocla klim retsinimda suoicsnocnu yna tuohtiw dna derewol .noitisop nwod ro htuom eht ot tneitap eht htiw gnola roF :gninosiop 4-2( eniporta fo sngis 4 ot 1 noitcejni rucer ot erom ,ngis doog negyxo esu laicfiitra evig %5 htiw hcamots hsaw ,tcatnoc raeW .)enilas cinotosi ot noitidda nI g1 .)edidoihtem a revo etar sa yllacidoirep diovA .deriuqer ro setarutibraB eviG .tneitap .eniporta
+:erusaem dna retaw fo ytnelp eht ot nosrep ,tsehc dna ecudnI .suoicsnoc si nosrep raelc tpek elttil eb gniyl eht ot htuom eht ekaT yletaidemmi fo noitcejni si )nerdlihc litnu slavretni eniportA nigeb smotpmys - noitavilas ,etaripsA dna ymotoehcart egaval niks roF .gnitimov htiw .saera tcatnoc emixodla wols a ta niaga eb citonayC retsinimdA
+dia tsriF detanimatnoc lla evomeR fo tol htiw htiw seye eht eht yrraC kcen dnuora ylluf ton oD .taorht eht esac si egassap dluohs daeh ni edis eno evig .ytlucffiid :dia lacideM ertneC .lebal dna fo tnemtaerT ,gninosiop rof gm 0.1 etunim evitarepmi cixot evissecxE ,nepo syawria oD noitsegni roF ton hsaw -seye( gnihsaw cnidiryp-2( ylsuonevartni retsinimda yam noitcejni .nillyhponima a ot eniporta neht
+- nI ot fi |
+| wolS ,sromert
+,noitamircal
+,gnitaews
+.aesuan-etaredoM ,pmarc
+ralucsuM
+,noitavilas lanimodba ,gnitimov
+.sisoiem
+,eslup |
+| yletaredoM-b
+suodrazah
+II
+ssalC |
+| sohponeforP
+cixot
+ylhgiH |
+| 8 |
+
+--- Page 59 (Table) ---
+|  | 47 |  |
+|---|---|---|
+
+--- Page 60 (Table) ---
+| 3 | 11 | 7 | 5 |
+|---|---|---|---|
+| si
+tnemtaert
+etoditna
+cfiiceps
+oN
+:gninosiop .citamotpmys
+fo
+tnemtaerT yllaitnesse | ecudni .regnfi na na elbisreveR niks
+ot
+gnisu yranidro .trofmocsid
+dna a htuom
+htiw
+.gnitimov
+retaw
+.rotcod egaval
+taorht yb dna
+fo gnihtyna gnicuder
+rucco
+sessalg eht lacidem cirtsaG ot
+derreferp
+fo yam
+2 kcab evig ni
+ro a lufesu
+tcatnoC :gninosiop )aisehtserap(
+1 knirD eht ro eb
+gnitimov yam dnuof
+gnihcuot
+:serusaem .nosrep
+ebut
+neeb
+fo snoitasnes
+yb ecudni suoicsnocnu laehcartodne
+tnemtaerT evah
+dia gnitimov
+reveN sevlas
+tsriF niks | seye fI tfel nepo dna
+.gnitimov
+eht
+detanimatnoc na teiuq
+no
+niatniam
+ecalp tneitap
+ecudni
+ro ot
+hsufl ton drawrof )elbissop peeK
+.erutarepmet
+yletaidemmI oD .noitaripsa
+tneitap
+.retaw fi
+,noitisop
+nael ydob
+gniwofl tneverp
+:serusaem
+,srucco nwod-daeh( lamron
+yltneg dna
+dia gnitimov niatniam
+yawria
+tsriF htiw edis | — |
+| .ecaf
+dehsufl
+.cte
+,noitatiplaP snoitatsefinam
+,niks
+gnitimov
+,eson
+dna
+.ehcadaeH fo seye
+noitatirrI
+,aesuan cigrella
+taorht | edulcni dna
+sromert
+erusopxerevo
+,eson
+eht
+fo morf
+snoisluvnoc
+smotpmyS
+gnideelb |  | — |
+| yletaredoM-
+suodrazah
+II
+ssalC | yletaredoM
+suodrazah
+II
+ssalC | yletaredoM
+suodrazah
+II
+ssalC | suodrazah
+III ylthgilS
+ssalC |
+| nirhtematleD
+cixot
+ylhgiH | cixoT
+nirhtnefiB
+ylhgiH | niuqazaneF | cixot
+xozaihtyxeH
+yletaredoM |
+| 9 | 01 | 11 | 21 |
+
+--- Page 60 (Table) ---
+|  | 48 |  |
+|---|---|---|
+
+--- Page 61 (Table) ---
+| sedicignuF | — | — | 7 |
+|---|---|---|---|
+| None | si
+tnemtaerT
+.etoditna
+cfiiceps
+oN
+:gninosiop
+citamotpmys
+fo
+tnemtaerT yllaitnesse | si
+tnemtaerT
+.naicisyhp
+.etoditna
+tseraen
+cfiiceps
+eht
+oN
+ot
+hsuR :gninosiop .citamotpmys
+:serusaem
+fo
+tnemtaerT yllaitnesse
+dia
+tsriF | si
+tnemtaerT
+.etoditna
+cfiiceps
+oN
+:gninosiop .citamotpmys
+fo
+tnemtaerT yllaitnesse |
+| None | ,aesuan fo
+noitatirri
+.cte
+,noitatiplap niks
+,ecaf
+dna
+dehsufl seye
+,taorht
+,ehcadaeH
+,gnitimov
+,eson | ,aesuan fo
+noitatirri
+.cte
+niks
+,noitatiplap
+,ecaf
+dna
+dehsufl seye
+,taorht
+,ehcadaeH
+,gnitimov
+,eson | fo
+noitatirri
+,aesuan .cte
+niks
+,noitatiplap ,ecaf dna
+dehsufl seye
+,taorht
+,ehcadaeH
+,gnitimov
+,eson |
+| None | — | ylthgilS
+suodrazah
+III
+ssalC | ylthgilS
+suodrazaH
+III
+ssalC |
+| None | cixot
+ruhpluS ylthgilS | edirolhcyxo
+cixot
+yletaredoM
+reppoC | cixot
+elozanociporP
+yletaredoM |
+| None | 1 | 2 | 3 |
+
+--- Page 61 (Table) ---
+|  | 49 |  |
+|---|---|---|

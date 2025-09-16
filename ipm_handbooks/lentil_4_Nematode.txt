@@ -1,0 +1,47 @@
+
+--- Page 5 ---
+I. PESTS
+A. Pests of National Significance:
+1. Insect pests
+1.1. Cow pea aphid: Aphis craccivora Koch (Hemiptera: Aphididae)
+1.2. Pea aphid: Acyrthosiphon pisum Haris (Hemiptera: Aphididae)
+1.3. Leaf weevil: Sitona spp. (Coleoptera: Curculionidae)
+1.4. Lygus bugs: Lygus spp. (Hemiptera: Miridae)
+1.5. Cut worm: Agrotis ipsilon (Hufnagel) (Lepidoptera: Noctuidae)
+1.6. Thrips: Thrips tabaci Lindeman (Thysanoptea: Thripidae)
+1.7. Pod borers: Helicoverpa armigera (Hubner) (Lepidoptera: Noctuidae)
+1.8. Spiny pod borer: Etiella zinckenella (Treit.) (Lepidoptera: Pyralidae)
+1.9 Pulse beetles: Bruchus spp., Callosobruchus spp. (Coleoptera: Bruchidae)
+2. Diseases
+2.1. Root rot and seedling disease: Pythium ultimum Trow, Rhizoctonia solani Kühn
+2.2. Fusarium wilt : Fusarium oxysporum (Schlecht)Snyder & Hansen (Hypocreales:
+Nectriaceae)
+2.3. Lentis rust: Uromyces fabae (Pers.) Schröt.
+2.4. Ascochyta blight: Ascochyta lentis Jellis & Punith
+2.5. Anthracnose: Colletotrichum truncatum (Schwein.) Andrus & Moore
+2.6. Powdery mildew: Erysiphe pisi DC.,
+2.7. Sclerotinia rot/collar rot: Sclerotinia rolfsii Sacc.
+2.8. Pea enation mosaic virus
+2.9. Bean yellow mosaic virus
+2.10. Pea seed borne mosaic virus (PSBMV).
+3. Weeds
+Broadleaf weeds
+3.1. Field bind weed: Convolvulus arvensis L. (Convolvulaceae)
+3.2. Lambs quarter: Chenopodium album L. (Chenopodiaceae)
+3.3. Sweet clover: Melilotus indica (L.) All. (Fabaceae)
+3.4. Scarlet pimpernel: Anagalis arvensis (Primulaceae)
+3.5. Onion weed: Asphodelus tenuifolius Cav. (Liliaceae)
+3.6. Carrot grass: Parthenium hysterophorus L. (Asteraceae)
+3.7. Benghal dayflower: Commelina benghalensis L. (Commelinaceae)
+Grasses
+3.8. Wild oat: Avena ludoviciana (L.) Nees. (Poaceae)
+3.9. Canary grass: Phalaris minor Retz. (Poaceae)
+Sedges
+3.10. Purple nutsedge: Cyperus rotundus L. (Cyperaceae)
+3.11. Yellow nutsedge: Cyperus esculentus L. (Cyperaceae)
+Parasitic weed
+3.12. Dodder: Cuscuta spp.(Convolvulaceae)
+3.13. Broomrape: Orobanche spp. (Orobanchaceae)
+4. Nematode
+4.1 Cyst nematode: Heterodera ciceri (Tylenchida: Heteroderidae)
+5

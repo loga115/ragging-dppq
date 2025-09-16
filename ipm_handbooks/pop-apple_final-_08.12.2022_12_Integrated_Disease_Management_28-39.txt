@@ -1,0 +1,261 @@
+
+--- Page 34 ---
+12. INTEGRATED DISEASE MANAGEMENT
+12.1 Apple scab - Venturia inaequalis
+Symptoms:
+Apple scab disease is regulated through domestic quarantine in India since 1979 and only
+restricted in Himachal Pradesh and Jammu Kashmir. Although, in the year of 2005 there is one
+publication related to status of apple scab in India and it was observed that scab is present only in
+traces on leaves & fruits. (Thakur et.al., 2005). The symptoms of scab are produced on all the
+aerial parts like leaves, petioles, blossoms, sepals, fruits and pedicels but less frequently on bud
+scales. The early symptoms normally appear as small dull olive-green patches mainly on the
+underside on young leaves during the early spring. Later, as the disease progress, darker spots
+develop on both the surfaces of the leaves. Young lesions are velvety brown to olive-green and
+have indistinct margins. When several lesions coalesce on young leaves, they become curled,
+dwarfed and are distorted. Small superficial corky lesions or large patches develop on the fruit
+surface. Severe early attack also results in serious cracking and formation of misshapen fruits.
+Primary Infection Secondary Infection
+Disease Development:
+The pathogen survives through perithecia in the soil debris. Secondary infections
+continue throughout the summer, until the leaves and fruit fall from the tree at the onset of
+winter. Suitable temperatures and moisture promote the release of V. inaequalis ascospores.
+Management:
+ Practice field sanitation to reduce the initial inoculum.
+ Collect and destroy the fallen leaves in winter.
+ Proper pruning of the trees to allow free air movement and rapid drying of foliage.
+ Apply urea (2 Kg/acre at pre-leaf fall stage spring and dolomitic lime (2.5 ton/acre) in
+autumn over fallen leaves to accelerate decomposition.
+ Need based chemical control may be taken as per Table No. 2.
+28
+--- Page 35 ---
+12.2 Premature Leaf Fall / Marssonina Blotch - Marssonina coronaria
+Symptoms:
+Symptoms appear both on leaves and fruits. On upper surface of mature leaves initially
+dark green spots later becoming dark brown in colour appears. Appearance of large number of
+lesions turn leaf colour to yellow, which fall of pre-maturely. Small dot like structures (3-5mm
+size acervuli) are also seen in such lesions. Dark brown, oval, depressed, spots develop on fruits
+which turn almost black in colour. Fruit tissue below these spots is often soft, but corky as in
+case of scab.
+Premature leaf fall symptoms Disease Cycle
+Disease Development:
+The pathogen survives in infected leaf litter on orchard floor in the form of conidia and
+the sexual stage of pathogen Diplocarpon mali is also intercepted in nature. This disease
+favoured by high rainfall and moderate temperature ranging from 20-22°C during the fruit
+development stages of Apple.
+Management:
+ Collect the fallen leaves and fruits from orchard floor and destroy them preferably in a
+Composting pit.
+ Follow appropriate pruning allows adequate air circulation and help to reduce disease
+development.
+ Need based chemical control may be taken as per Table No. 2
+12.3. Powdery Mildew - Podosphaera leucotricha
+Symptoms:
+The disease symptoms are observed immediately after bud-burst when all the freshly
+produced tissues are completely mildewed and resulting flowers and leaves appear as white
+rosette. Infected lateral buds may produce completely mildewed side shoots in the same manner.
+From the mildewed surfaces numerous spores are released which infect young unexpanded
+29
+--- Page 36 ---
+leaves, young buds, lateral buds on new shoots and growing points. Pollinizing cultivars are
+more susceptible.
+Mildewed leaves Disease Cycle
+Disease Development:
+The fungus survives in the form of a resting mycelium or encapsulated haustoria in the
+buds and the secondary spread occur through wind borne conidia. Powdery mildew infections
+occur when the relative humidity (RH) is greater than 70%. Infections can occur when the
+temperature lies between 10 to 25°C.
+Management:
+ Sanitation of orchard,
+ Use of resistant varieties and removal of over wintering infected terminals by pruning is
+good for reducing the inoculums.
+ A combination of special winter and spring pruning is necessary to keep disease under
+check.
+ In severely affected orchards one-year-old shoots should be removed with top few buds
+up to 2-3 inches in winter.
+ At the pink bud stage the diseased blossoms and leaves should be pruned in the wee
+hours avoiding shaking of twigs
+ Need based chemical control may be taken as per Table No. 2
+12.4. Leaf Spots and Blight - Alternaria mali, Alternaria alternata, Phyllosticta spp.
+Symptoms:
+Spots of various shapes and sizes develop on the leaves in summer and rainy season.
+Premature defoliation follows yellowing of the diseased leaves thereafter.
+30
+--- Page 37 (Table) ---
+| None | The |
+|---|---|
+| fungus can overwinter as mycelium on dead leaves on the orchard floor, in mechanical injuries in | None |
+| twigs, or in dormant buds. | None |
+
+--- Page 38 ---
+White Root Rot symptoms Disease Cycle
+Disease Development:
+The fungus survives in soil or plant debris which is the source of primary inoculum. The
+disease is favoured by cool and moist soils.
+Management:
+ The infected orchard should be avoided for planting new trees as far as possible; else,
+before planting trees in infested orchards, soil sterilization with formalin should be done.
+ Infected soil should be kept fallow with frequent cultivation of crops like maize to starve
+the pathogen.
+ Drainage in the orchard should be improved as the disease progress is faster in
+waterlogged areas. The acidic soil should be amended by applying lime for some years.
+ Application of organic amendments such as neem cake and deodar needles or green
+manures should also be practiced.
+ Need based chemical control may be taken as per Table No. 2
+12.6. Collar Rot - Phytophthora cactorum
+Symptoms:
+Collar rot symptom often appears near the graft union of the plant, but sometimes may
+originate on the lower trunk or at the pruning wounds. The bark in the diseased plant parts is
+discolored and turns into a moist rot in which necrotic tissues eventually turn dark brown and
+develop an alcoholic odour. Wood beneath the necrotic bark is stained dark brown and such
+staining may extend beyond the edge of the lesion. Bark above ground dries out and eventually
+splits away from the wood. In the subsequent years infected trees become unthrifty with pale,
+sparse leaves; fruits remain small and colour prematurely and there is little or no shoot growth.
+32
+--- Page 39 ---
+Collar Rot necrotic bark Disease Cycle
+Disease Development:
+Fungus overwinters as dormant resting spores or as mycelium within infected tissues.
+New infections occur when the pathogen releases motile spores that are carried via water to
+susceptible hosts. Soils that are saturated from rain or over-watering provide the moist conditions
+necessary for Phytophthora spp. to thrive and spread. The lack of oxygen in saturated soils may
+also increase the rootstock’s susceptibility to this disease
+Management:
+ General orchard management practices such as improved drainage around the tree base,
+removal of crop effuse and avoiding injury to the stem during field operation are helpful
+in restricting the disease spread.
+ Grafting point should be kept at least 18-20 cm above the ground level.
+ Putting sand around the stem upto one-foot area upto 10 cm depth does not allow the
+water to stand and thus avoid the infection by pathogen.
+12.7 Seedling Blight – Sclerotium rolfsii
+Symptoms:
+It can infect and kill up to 3 years old trees, the infected plants show blightening of
+leaves, which upon inspection at the base of plant near soil line normally reveals the presence of
+mustard seed size light to brown coloured sclerotia specially during August.
+33
+--- Page 40 ---
+Seedling Blight Symptoms
+Disease Development:
+The fungus survives in soil. Primary infection occurs by soil and secondary by conidia
+through rain or wind. High humidity, high soil moisture, cloudiness and low temperatures below
+24° C for few days are ideal for infection and development of disease.
+Management:
+ Nursery must be rotated every 3-4 years.
+ Removal and destruction of infected plants is mandatory to avoid further disease spread.
+ Soil solarization by spreading transparent polythene sheet for 60 days during summer
+months or sterilization of nursery beds with formalin is recommended.
+ Addition of neem and mustard cake @2t/ha.
+12.8. Cankers - Botryosphaeria obtusa
+Symptoms:
+Cankers may appear as sunken areas or swollen areas on infected branches. Most canker diseases
+are caused by fungi, but there are a few bacterial canker diseases. The fungi that cause canker
+diseases will often colonize the bark of newly planted trees under water stress. If a canker
+disease girdles the entire branch or trunk, all growth beyond the canker will die.
+34
+--- Page 41 ---
+Canker infected tree Disease Cycle
+Disease Cycle:
+The pathogen survives through ascospore in the soil debris which is the source of primary
+infection. In the spring, the black pycnidia and perithecia release their respective conidia and
+ascospore and causes secondary infection. Favorable temperature for disease development is 20-
+24°C. Winter injury in plants is favorable for the development of the diseases.
+Management:
+ Remove and destroy infected plant parts, mummified fruits, dead twigs and pruned
+branches.
+ Application of balanced fertilizers on the basis of soil analysis.
+ Properly irrigate during hot dry periods to avoid stress.
+ Proper pruning should be done to avoid mechanical injury.
+ Protect plants from high and low temperature injuries.
+ For treatment of wounds the canker portion is scarified upto healthy part with sharp
+edged knife during winters, cleaned with spirit and then paste or paint is applied during
+the dormancy in winter months.
+ Need based chemical control may be taken as per Table No. 2
+12.9. Sooty Blotch and Fly Speck - Gloeodes pomigena, Schizothyrium pomi
+Symptoms:
+Sooty blotch appears as sooty or cloudy blotches on the surface of the fruit. The blotches
+are olive green with an indefinite outline. The blotches are usually one fourth of an inch in
+diameter or larger, and may coalesce to cover much of the fruit. The “smudge” appearance
+results from the presence of hundreds of minutes, dark pycnidia that are interconnected by a
+mass of loose, interwoven dark hyphae. The sooty blotch fungus is generally restricted to the
+outer surface of the cuticle. In rare cases, the hyphae penetrate between the epidermal cell walls
+and the cuticle.
+35
+--- Page 42 ---
+Flyspeck:
+Groups of a few to 50 or more slightly raised, black and shiny round dots that resemble
+fly excreta, appear on the Apple fruit. The individual “fly specks” are more widely scattered and
+much larger than the pycnidia of the sooty blotch fungus. The flyspecks are sexual fruiting
+bodies (pseudothecia) of the fungus, and are interconnected by very fine hyphae. The blemishes
+can be removed by vigorous rubbing or bleaching.
+Sooty Blotch and Fly speck Sooty Blotch Infected fruits
+Disease Cycle:
+Flyspeck: In late spring, this fungus produces both ascospore and conidia that are wind-borne
+and survive into orchards from other plants. Sooty blotch: The pycnidia on host plants produce
+large numbers of spores (conidia) that ooze out of infections and collect in a gelatinous mass.
+Moist condition and 18 to27°C temperature are essential for infection and disease development.
+Management:
+ Conduct regular monitoring for the built up of the disease and determine the ETL.
+ Need based chemical control may be taken as per Table No. 2
+12.10. Virus/ Viroid Diseases
+a) Apple Chlorotic Leaf Spot
+Symptoms:
+The symptoms include translucent or chlorotic leaf spots with asymmetric leaf distortion,
+irregular diffused chlorotic rings and line patterns on leaves which are reduced in size and often
+drop prematurely. Symptoms on stem include stunted growth, terminal die back of some clones
+and pitting of the xylem vessels with inner bark necrosis.
+Management:
+ Use of disease free plant material for propagation.
+ Plant only healthy plants.
+36
+--- Page 43 ---
+ Destroy the infected plants.
+ Although, most of the viruses are unstable, yet use of disinfected farm implements like
+knives and secateurs for budding, grafting and pruning of each tree separately with
+rectified spirit.
+Apple Chlorotic Leaf Spot symptoms Infected fruit
+b) Apple Mosaic
+Symptoms:
+Leaves of infected Apple plants show different forms of mottling, the most common
+being the presence of a number of small irregular creamy or yellow spots that stand out
+conspicuously against the dark green colour of normal leaf tissue. These areas often become
+chrome yellow or white as the active season progresses. In a diseased plant all the leaves may not
+express symptoms. Affected leaves may be interspersed with normal leaves on individual shoots.
+Differences in virus strains and varietal sensitivity can cause variation in the severity of symptom
+expression.
+Apple Mosaic Symptoms
+Management:
+ Use of disease free plant material for propagation.
+ Plant only healthy plants.
+ Destroy the infected plants.
+ Although, most of the viruses are unstable, yet use of disinfected farm implements like
+knives and secateurs for budding, grafting and pruning of each tree separately with
+rectified spirit.
+37
+--- Page 44 ---
+c) Dapple Apple Viroid
+Symptoms:
+Symptoms first appear as small circular spots in mid-July which stand out against the
+background colour on the young fruits. The spots on fruits remain greenish as the background
+colour develops and enlarges as the fruit matures; sometimes coalescing into large discolored
+areas, especially at the calyx end of the fruit. Dappling of the fruits become more intense as the
+fruit approaches maturity.
+Dapple Apple Viroid infected fruit
+Management
+ Use of disease free plant material for propagation.
+ Plant only healthy plants.
+ Destroy the infected plants.
+ Use of disinfected farm implements like knives and secateurs for budding, grafting
+and pruning of each tree separately with rectified spirit.
+Other viruses like apple stem pitting, virus, apple stem grooving virus and viroids like
+apple skin scar viroid etc infect apple crops and may cause huge losses. Apple proliferation (AP)
+and pear decline (PD) are the most severe phytoplasma diseases in pome fruit growing areas.
+AP-infected trees show typical symptoms such as witches' broom, enlarged stipules, tasteless,
+and dwarf fruits. PD-infected pears show a progressive weakening, reduced terminal growth,
+smaller fruits, and die within weeks (quick decline) or years (slow decline). The diseases are
+caused by the cell-wall lacking bacteria Candidatus Phytoplasma mali (AP phytoplasma)
+and Candidatus Phytoplasma pyri (PD phytoplasma), respectively.
+In order to avoid the proliferation of these viruses and phytoplasma proper virus indexing
+should be done by using latest diagnostic technologies which are robust and accurate like LAMP,
+PCR, Q-PCR, DAS-ELISA, NGS etc. Temporal and spatial expression of these agents should be
+done to rule out their presence in the germplasm and use of infected plants in further propagation
+or import.
+38

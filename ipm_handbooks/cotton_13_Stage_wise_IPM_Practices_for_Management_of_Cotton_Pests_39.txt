@@ -1,0 +1,98 @@
+
+--- Page 48 (Table) ---
+| S. No. | Crop stage/pest | Stage-wise IPM Practices |
+|---|---|---|
+| 1 | Pre-sowing | Deep ploughing in summer for removal of weeds as well as towards destruction
+of insect stages
+Clean up of the fields free of weeds and alternate host plants including vegetable
+crops
+Adopt crop rotation with cereals (sorghum) or pulses (soybean) or green
+manure crops (sun hemp or dhaincha) at least once in two to three years |
+| 2 | At sowing | None |
+| None | Soil & seed borne
+diseases | Select tolerant/resistant cultivars (Annexure VII)
+Acid delinting treatment for seeds. (Heading-G.1.Cultural practices)
+Seed treatment with Thiram 75% WS @ 2.5-3.0 gm/kg seeds.
+Seed borne infection can be eliminated by soaking the seeds in 40 to 50 ppm
+solution of Streptomycin Sulphate 90% + Tetracycline Hydrochloride 10% SP for
+a period of two hours |
+| None | Sucking pests | Timely sowing of sucking pest tolerant genotypes- Immediate to receipt of
+monsoon keeping the fields ready for sowing after the receipt of first rains, and
+taking up dry sowing
+Growing refugia (for Bt cotton). Two border rows of non-Bt along with Bt
+cultivars
+Seed treatment with insecticide Imidacloprid 48% FS or Imidacloprid 70% WS
+@ 500 – 1000g per 100kg seeds |
+| None | Weeds | Use pre-emergence/post emergence herbicides (Annexure XI) |
+| 3 | *Vegetative growth stage (20-50 days) | None |
+| None | Weeds | Inter culture and hand weeding |
+| None | Sucking pests | Monitoring pest and natural enemy population on attractant/ trap & inter crops
+Inoculative release of Chrysoperla grubs @ 10,000/ha**.
+Spray of neem based insecticides as initial sprays (Azadirachtin 0.03% (300
+ppm) Neem Oil Based WSP @ 2.5-0.5 l/ha)
+Spray recommended insecticides (Annexure IX) when pest crosses ETL
+(F.1.3.ETL) |
+| None | Whitefly | Fix yellow sticky traps for monitoring population |
+| None | Spotted & spiny
+bollworm | Crushing of larvae in the shoots mechanically |
+| None | Bollworms | Set up pheromone traps @ 5 traps/ha for monitoring |
+| None | Stem weevil | Soil application of carbofuran 3%CG @ 33300 g/ha |
+| None | Root rot & wilt | Remove & destroy root rot/wilt affected plants. |
+| 4 | Early fruiting stage (50-80 days) | None |
+| None | Weeds | Inter culturing & hand weeding |
+| None | Sucking pests | Release Chrysoperla @ 10,000 /ha* |
+| None | Whitefly | Use yellow sticky traps for monitoring population
+Spray recommended insecticides (Annexure IX) |
+| None | Bollworms | Use pheromone traps and change lures
+Management of population in trap crops, release of Trichogramma @80,000/ha.
+Set up bird perches |
+
+--- Page 48 (Table) ---
+|  |
+|---|
+| 39 |
+
+--- Page 49 (Table) ---
+| S. No. | Crop stage/pest | Stage-wise IPM Practices |
+|---|---|---|
+|  | CLCuD Disease | Destroy affected plants (for Northern India) |
+| None | Parawilt | Foliar application of 10ppm cobalt chloride on infected plants |
+| 5 | Peak flowering & fruiting stage (80-120 days) | None |
+| None | Whitefly | Use yellow sticky trap for monitoring population |
+| None | None | Spray recommended insecticides (Annexure IX) |
+| None | Bollworms | Use pheromone traps @ 5 traps/ha |
+| None | None | Physical collection & destruction of grown up larvae |
+| None | None | Use of HaNPV 0.43% AS @ 2700 ml/ha |
+| None | None | Removal of terminals (topping) to be done at times of high oviposition by
+Helicoverpa |
+| None | None | IRM strategies should be followed (Heading-F.1.4. IRM Strategies) |
+| None | Spodoptera | Use pheromone traps@ 5 traps/ha |
+| None | None | Sowing castor seeds at field borders serves as an indicator cum trap crop |
+| None | None | Hand collection & destruction of egg masses & early instar gregarious larvae |
+| None | None | Spray recommended insecticides (Annexure IX) |
+| None | Black arm disease | Spray recommended chemicals (Streptomycin Sulphate 90% + Tetracyline
+Hydrocloride 10% SP). Streptocycline 25-40 ppm to be sprayed thrice - Before
+flowering, after flowering and twenty days after second spray |
+| None | Leaf reddening | Foliar application of urea (1-2 %) with 15-20 ppm chlormequat chloride and
+0.10 % citric acid, 2-3 times at weekly intervals. |
+| None | Parawilt | Foliar application of 10 ppm cobalt chloride on infected plants |
+| 6 | Boll opening stage (120-150 days) | None |
+| None | Whitefly | Use yellow sticky trap for monitoring population |
+| None | Bollworm complex | Need-based application of recommended insecticides |
+| None | None | Do not extend the crop period
+Use pheromone traps for monitoring of Helicoverpa, Spodoptera and pink
+bollworm |
+| None | None | Spray recommended insecticides keeping IRM strategies in focus (F.1.4. IRM
+Strategies) |
+| 7 | After last picking of cotton | None |
+| None | Bollworms and
+mealybugs | Allow grazing by animals (cow, buffalo, sheep, goat, etc.) immediate to final
+picking |
+| None | None | Avoid staking of the cotton stalks near the fields. Pulled out stalks should be
+burnt off in situ before ploughing the field. |
+| None | None | Shredding and incorporation of crop residues. |
+
+--- Page 49 (Table) ---
+|  |
+|---|
+| 40 |

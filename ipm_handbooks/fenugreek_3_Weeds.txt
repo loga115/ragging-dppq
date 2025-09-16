@@ -1,0 +1,22 @@
+
+--- Page 5 (Table) ---
+| 1.5. Lucerne weevil: Hypera postica | Gyllenhal | (Coleoptera: Curculionidae) |
+|---|---|---|
+
+--- Page 5 (Table) ---
+| 2.1 Cercospora leaf spot: Cercospora traversiana Sacc. |
+|---|
+| 2.2 Charcoal rot: Macrophomina phaseolina (Tassi) Goid |
+| 2.3 Powdery mildew: Erysiphe polygoni DC, Leveillula taurica (Lev.) Arm |
+| 2.4 Downy mildew: Peronospora trigonellae Gaum |
+| 2.4 Downy mildew: Peronospora trigonellae Gaum |
+| 2.5 Rust: Uromyces trigonellae Pass |
+| 2.5 Rust: Uromyces trigonellae Pass |
+| 2.6 Root rot /collar rot/ Foot rot : Rhizoctonia solani Kuhn, Sclerotium rolfsii Sacc. |
+| 2.6 Root rot /collar rot/ Foot rot : Rhizoctonia solani Kuhn, Sclerotium rolfsii Sacc. |
+| 2.7 Damping off : Pythium aphanidermatum (Edson) Fitzp |
+| 2. |
+| 2.8 Fusarium wilt: Fusarium oxysporum (Schlecht.) |
+| 2.9 Yellow mosaic disease: Bean yellow mosaic virus |
+| 2.9 Yellow mosaic disease: Bean yellow mosaic virus |
+|  |

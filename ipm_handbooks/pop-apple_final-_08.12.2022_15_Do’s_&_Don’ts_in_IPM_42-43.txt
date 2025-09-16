@@ -1,0 +1,57 @@
+
+--- Page 48 (Table) ---
+|  | S. No |  |  | Do’s |  |  | Don’ts |  |
+|---|---|---|---|---|---|---|---|---|
+|  | 1. |  |  | Deep ploughing is to be done on |  |  | Do not plant or irrigate the field after |  |
+|  | None | None | None | bright sunny days during summer. | None | None | ploughing, at least for 2-3 weeks, to allow | None |
+| None | None | None |  | None | None | None | desiccation of weeds bulbs and/or rhizomes of | None |
+| None | None | None | None | None | None | None | perennial weeds. | None |
+|  | 2. |  |  | Grow only recommended varieties |  |  | Do not grow susceptible varieties. |  |
+|  | 3. |  |  | Always treat the seedlings with |  |  | Do not use seedlings without seed treatment |  |
+|  | None | None | None | approved chemicals/bio products for | None | None | with approved chemicals/bio products. | None |
+| None | None | None | None | the control of seed borne | None |  | None | None |
+
+--- Page 49 (Table) ---
+|  | None | None |  | diseases/pests. |  |  | None | None |
+|---|---|---|---|---|---|---|---|---|
+|  | 4. |  |  | Plant in rows at optimum depths |  |  | Do not plant seedlings beyond 5-7 cm depth. |  |
+|  | None | None | None | under proper moisture conditions for | None |  | None | None |
+| None | None | None | None | better establishment. | None | None | None | None |
+|  | 5. |  |  | Apply only recommended pesticides |  |  | Pesticides should not be applied in dry soils. |  |
+|  | None | None | None | at recommended dose, proper time, | None | None | Do not apply pesticides along with irrigation | None |
+| None | None | None | None | as appropriate spray solution with | None | None | water or by mixing with soil, sand or urea. | None |
+| None | None | None | None | standard equipment along with flat | None |  | None | None |
+| None | None | None | None | fan or flat jet nozzles. | None | None | None | None |
+|  | 6. |  |  | Use NPK fertilizers as per the soil |  |  | Avoid imbalanced use of fertilizers. |  |
+|  | None | None | None | test recommendation. | None |  | None | None |
+|  | 7. |  |  | Use micronutrient mixture after |  |  | Do not apply any micronutrient mixture after |  |
+|  | None | None | None | planting based test | None | None | planting without test recommendations. | None |
+| None | None | None | None | recommendations. | None |  | None | None |
+|  | 8. |  |  | Conduct AESA weekly in the |  |  | Do not take any management decision without |  |
+|  | None | None | None | morning preferably before 9 a.m. | None | None | considering AESA and P: D ratio. | None |
+| None | None | None | None | Take decision on management | None |  | None | None |
+| None | None | None | None | practice based on AESA and P: D | None | None | None | None |
+| None | None | None | None | ratio only. | None | None | None | None |
+|  | 9. |  |  | Install pheromone traps at |  |  | Do not store the pheromone lures at normal |  |
+|  | None | None | None | appropriate period. | None | None | room temperature (keep them in refrigerator). | None |
+|  | 10 | . |  | Release parasitoids only after |  |  | Do not apply chemical pesticides within seven |  |
+|  | None | None | None | noticing adult moth catches in the | None | None | days of release of parasitoids. | None |
+| None | None | None | None | pheromone trap or as pheromone | None |  | None | None |
+| None | None | None | None | trap or as per field observation. | None | None | None | None |
+|  | 11 | . |  | In case of pests which are active |  |  | Do not spray pesticides at mid-daysince; most |  |
+|  | None | None | None | during night, spray recommended | None | None | of the insects are not active during this period. | None |
+| None | None | None | None | bio pesticides/chemicals at the time | None |  | None | None |
+| None | None | None | None | of their appearance in the evening. | None | None | None | None |
+|  | 12 | . |  | Spray pesticides thoroughly to treat |  |  | Do not spray pesticides only on the upper |  |
+|  | None | None | None | the undersurface of the leaves, | None | None | surface of leaves. | None |
+| None | None | None | None | particularly for mites, and other | None |  | None | None |
+| None | None | None | None | sucking pests harboring the lower | None | None | None | None |
+| None | None | None | None | side of leaves. | None | None | None | None |
+|  | 13 | . |  | Apply short persistent pesticides to |  |  | Do not harvest before the recommended Pre- |  |
+|  | None | None | None | avoid pesticide residue in the soil | None | None | Harvest Interval of used pesticide is completed. | None |
+| None | None | None | None | and produce. Follow Pre-Harvest | None |  | None | None |
+| None | None | None | None | Interval (waiting period) after | None | None | None | None |
+| None | None | None | None | pesticide application. | None | None | None | None |
+|  | 14 | . |  | Follow the recommended procedure |  |  | Do not apply long persistent pesticides on trap |  |
+|  | None | None | None | of trap crop technology. | None | None | crops; otherwise, it may not attract the pests | None |
+| None | None | None |  | None | None | None | and natural enemies. | None |

@@ -1,0 +1,71 @@
+
+--- Page 22 (Table) ---
+| Pest/Disease | Tolerant/resistance genotype |
+|---|---|
+| Vascular wilt | Avrodhi, BG 212, KPG 59, BGD 72, Pusa 391, Vijay, Vishal, Rajas, BG 256, Gujrat
+Gram, GNG1581, GNG 1292,Virat, GJ 3, RSG88, JG315, JG74, JG11, JG322, JG63,
+JG12, JG14, JG16, JGK1, JGK2, JGK3, KAK2, Subhra BG 1053, HK2, JAK1 9218,
+Phule G9531, RSG 931, RSG 963, CSG 8962, DCP 92-3, JSC 55, JSC56, HK 05-169 |
+| Dry root rot | JSC 37, JG 25174, CSJ 556, MPJG 89- 1155, MPJG 89- 9023, CSJ 592, Rajas, JS 2000-
+07, ICCC 32, GL769 |
+| Ascochyta blight | C235, GS43,CG558, Himachal channa1, Himachal channa 2, IPC 08-11, 23094, GNG
+1581, GPF2, PBG5, Gaurav(H75-35), BG 267, Vardhan, Samrat |
+| Botrytis grey mould | BG 276, GL90159, GL 9-1071, GL92162, HK94-
+134, IPCK 2004- 29, ICC38, ICC 202, ICC1069 |
+|  | IPC 2004-52, IPC 2000-06, NDG 10-11, Phule G
+07112 |
+
+--- Page 22 (Table) ---
+|  |
+|---|
+| 12 |
+
+--- Page 23 (Table) ---
+| State | Varieties |
+|---|---|
+| Andhra Pradesh | Bh i (ICCV 10), JG 11, Phule G 95311 (K), MNK 1 |
+| Assam | JG 74, Udai (KPG 59), KWR 108, Pusa 372 |
+| Bihar | Pusa 372, Pusa 256, Pusa Kabuli 1003, Udai, KWR 108, Gujrat
+Gram 4, RAU 52 |
+| Chhatishgarh | JG 315, JG 16, Vijay, Vaibhav, Jawahar Gram Kabuli 1 (JGK 1), BG 372, Pusa 391, BG
+072, ICCV 10 |
+| Gujarat | Pusa 372, Pusa 391, Vishwas, JG 16 (SAKI 9516), Vikas, Vijay, Dharwad Pragati (BGD
+72), Gujrat Gram 1, Gujrat Gram 2, Jawahar Gram Kabuli 1 (JGK 1), IPCK 2002-29,
+IPCK 2004-29 |
+| Haryana | DCP 92-3, Haryana chana 1, Haryana Kabuli chana 1, Pusa 372, Pusa 362, PBG 1, Udai,
+Karnal Chana 1, Samrat (CNG 469), Vardan, GPF 2, Chamatkar, RSG 888, Haryana
+Kabuli Channa 2, BGM 547, Phule G 9425-9, GNG 1581 |
+| Himachal Pradesh | PBG 1, DCP 92-3, Samrat (CNG 469), BGM 547, Phule G 9425-9 |
+| Jammu & Kashmir | DCP 92-3, Samrat (CNG 469), PBG 1, Pusa Chamatkar (BG 1053), BGM 547, Phule G
+9425-9 |
+| Jharkhand | Pusa 372, Pusa 256, Pusa Kabuli 1003, Udai, KWR 108, Gujrat Gram 4 |
+| Karnataka | JG 11, Annegeri 1, Chaffa, Bharati (ICCV 10), Phule G 9531, Sweta (ICCV 2) K, MNK 1 |
+| Maharastra | Vijay, Pusa 372, JG 16 (SAKI 9516), Pusa 391, Vishwas (Phule G 5), Dharwad Pragati,
+Vishal, Vikas, Phule G 12, Jawahr Gram Kabuli 1 (JGK 1), KAK 2, Vihar, BGD 128
+(K), IPCK 2002-29 (K), PKV Kabuli 4 (K), IPCK 2004-29, Phule G 0517(K) |
+| Madhya Pradesh | JG 74, JG 315, JG 322, Pusa 391, Vishwas (Phule G 5), Vijay, Vishal, JG 218, JG 16
+(SAKI 9516), JG 130, JGG 1, Jawahar Gram Kabuli 1 (JGK 1), BGD 128 (K), IPCK
+2002-29, PKV Kabuli 4(K), IPCK 2004-29(K) |
+| Manipur | JG 74, BG 256, Pusa 372 |
+| Meghalaya | JG 74, BG 256, Pusa 372 |
+| Odissa | Pusa 391, JG 11, Phule G 9531, ICCV 10 |
+| Punjab | Pusa 256, PBG 5, Harayana chana 1, Pusa 329, Pusa 372, DCP 92- 3, Vardan, Samrat,
+GPF 2, Pusa 362, Alok, PBG 3, Pusa Chamatkar, GNG 1581( BG1053), BGM 547,
+Phule G 9425-9, RG 931, RSG 888, Rajas |
+| Rajasthan | RSG 931, GNG 146, PBG 1, Harayna chana 1, Udai, Pusa 372, DCP 92-3, CNG 663,
+GPF 2, Samrat, Pusa 362, Alok (KGD 1168), Pusa Chamatkar ( BG 1053), RGS 888,
+BGD 28 (K), GNG 1581, RSG 963, Rajas |
+| Tamil Nadu | Bharti (ICCV 10), JG 11, Co 3, Co 4, Phule G 95311. |
+| Tripura | JG 74, BG 256, Pusa 372 |
+| Uttar Pradesh | DCP 92-3, KWR 108, Pusa 256, Pusa 372, Vardan, JG 315, Udai, Alok (KGD 1168),
+Vishwas, Pusa 391, Samrat (GNG 469), GPF 2, Vijay, Pusakabuli 1003 (BG 1003),
+Gujrat Gram 4 |
+| Uttarakhand | Pant G 186, DCP 92-3, Samrat, KWR 108, Pusa Chamatkar (B6 1053), BGM 547, Phule
+G 9425-9 |
+| West Bengal | JG 74, Pusa 256, KWR 108, Mahamaya 1, Mahamaya 2, Gujrat
+Gram 4 |
+
+--- Page 23 (Table) ---
+|  |
+|---|
+| 13 |

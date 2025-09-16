@@ -1,0 +1,13 @@
+
+--- Page 20 (Table) ---
+| Pod bugs |  Follow common cultural, mechanical and biological practices
+Biological control:
+ Aggregation pheromone traps are widely used as a monitoring tool and partial
+control measure. |
+|---|---|
+| Spotted pod borer |  Same as in vegetative stage |
+
+--- Page 20 (Table) ---
+|  Aggregation pheromone traps are widely used as a monitoring tool and partial |
+|---|
+| control measure. |

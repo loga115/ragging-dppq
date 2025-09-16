@@ -1,0 +1,418 @@
+
+--- Page 39 (Table) ---
+|  | Insect Name |  |  | Name of insecticide |  |  | Waiting Period (days) |  |
+|---|---|---|---|---|---|---|---|---|
+|  | Mealy bug |  |  | Buprofezin 25 % SC |  |  | 07 |  |
+|  | None | None |  | Spirotetramat 15.31 % OD |  |  | 60 |  |
+| None | None | None |  | Clothianidin 50 % WDG (soil drenching) |  |  | 60 |  |
+|  | Mites |  |  | Abamectin 01.90% EC |  |  | 03 |  |
+|  | None | None |  | Hexythiazox 05.45 % EC |  |  | 05 |  |
+| None | None | None |  | Bifenazate 22.60 % SC |  |  | - |  |
+| None | None | None |  | Spirotetramat 15.31 % OD |  |  | 60 |  |
+|  | Thrips |  |  | Cyantraniliprole 10.26 % OD |  |  | 05 |  |
+| None | (Scirtothrips | None |  | Emamectin benzoate 05 % SG |  |  | 05 |  |
+| None | dorsalis) | None |  | Fipronil 80 % WG |  |  | 10 |  |
+| None |  | None |  | Spinetoram 11.70 % SC |  |  | 30 |  |
+|  | None | None |  | Spinosad 45 % SC |  |  | 15 |  |
+|  | Flea beetle |  |  | Imidacloprid 17.80% SL |  |  | 32 |  |
+| None | (Scelodonta | None |  | Lambda-cyhalothrin 04.90% CS |  |  | 07 |  |
+| None | strigicollis) | None |  | None | None |  | None | None |
+
+--- Page 40 (Table) ---
+| White powdary growth on upper
+surface of leaf | Powdery mildew on grape
+leaves | White powdary growth on upper
+surface on fruit |
+|---|---|---|
+
+--- Page 41 (Table) ---
+| a light yellow lesion on
+upper side of leaf | None | b. dirty white growth on
+lower side of leaf | c. shrivelling of berries |
+|---|---|---|---|
+| Photo courtesy- ICAR-NRC for Grapes, Pune | Photo courtesy- ICAR-NRC for Grapes, Pune | None | None |
+
+--- Page 42 (Table) ---
+| a | b | c |
+|---|---|---|
+| Anthracnose Symptom On stem (a) grape leaves (b) and grape berries (c)
+Photo courtesy- ICAR-NRC for Grapes, Pune | None | None |
+
+--- Page 43 (Table) ---
+|  |  |  |
+|---|---|---|
+| Bacterial leaf spot symptoms of leaf
+Photo courtesy- ICAR-NRC for Grapes, Pune | None | None |
+
+--- Page 44 (Table) ---
+|  |
+|---|
+| Yellowish pustules on lower surface of grape leaf
+Photo courtesy- ICAR-NRC for Grapes, Pune |
+
+--- Page 45 ---
+Cane Maturity Stage (61-90 days)
+Anthracnose is extremely severe during this period as the vines receive intermittent
+showers and drizzles. Pruned material should not be dumped near the vines because if they
+are retained close to vineyard and open on soil surface, it may get wet with rain and air borne
+spores of the pathogens such as Elsinoe/Colletotrichum will again infect new shoots. Typical
+„shot hole‟ symptoms are seen on the leaves. Spores overwintering in the cordons and
+infected canes form the primary source of infection and will spread in the vineyard with the
+rain. Application of Thiophanate methyl 70WP or Carbendazim 50 WP @ 1g/L twice at
+weekly intervals gives a good control of this disease. Sprays of copper fungicides suggested
+for control of downy mildew will also control anthracnose.
+The combined effect of humidity and warm temperature predisposes the vines also to
+bacterial spot disease and minute water-soaked lesions are seen on the lower surface of the
+leaf, which enlarge and become angular. In severe cases, it causes complete defoliation of
+leaves. Mancozeb applied for downy mildew infection will simultaneously control bacterial
+spot as well. Copper oxychloride/hydroxide can also control the disease effectively. Many-a-
+times mixed infection of anthracnose and bacterial spot occurs simultaneously and in such
+cases application of Kasugamycin 5% + Copper oxychloride 45% @ 0.75 g/L yields good
+result.
+Once there is a break in the rain, but the cloud cover along with high relative humidity
+prevails, there is a probability of a powdery mildew attack. The canopy growth, being dense
+during this time, further predisposes the vines to the disease. Efforts should be made to allow
+air and sunlight to enter the vines. Application of sulphur 80WDG @ 2.5 g/L can control the
+disease effectively. However, sulphur should not be sprayed if temperatures are very high
+(35-40 oC) as in high temperature it may cause phytotoxicity.
+39
+--- Page 46 (Table) ---
+| Days after | Crop stage | Disease / Pest risk | Management strategy | Remarks |
+|---|---|---|---|---|
+| pruning |  |  |  |  |
+| Pre- pruning | 1 week | Powdery mildew |  Soil application of Bacillus @ 1 L |  To reduce pathogen inoculum, |
+| period | before |  | or kg / acre | present in thevineyard |
+| None | pruning | None |  |  For ISR & reduce inoculum in |
+|  | None | None | None | None |
+| None |  | None | None | soil |
+| None | 1-2 days | Downy and |  Downy mildew infected leaves |  To minimize carry |
+| None | before | powdery mildew, | shouldbecollected and dispose in | overinoculum |
+| None | pruning | anthracnose | compostpit |  |
+| None |  | inoculum |  | None |
+| After fruit pruning | None |  |  |  |
+| 1-2 | Dormant | Downy and |  Diseased canes and dead wood | Preventive measure This will help in |
+|  | buds | powdery mildew, | shouldberemoved | killing pathogen inoculum if present |
+| None |  | anthracnose |  Mix Mancozeb 75 WP (5 g / L) with | on canes. |
+| None | None |  | Hydrogen Cynamide (30-40 mL / L) |  |
+| None | None | None | paste for caneswabbing. | None |
+| None | None | None |  If the un-pruned block is in | None |
+| None | None | None | closevicinity of pruned block, and | None |
+| None | None | None | the pruning in that block is not likely | None |
+| None | None | None | to take place within 5- 8 days, it will | None |
+| None | None | None | be essential tospray | None |
+| None | None | None | Trichodermain un-pruned block. | None |
+| 4-5 | Dormant to | Downy mildew | Bacillus @ 1 L or kg / acre | For ISR |
+|  | swollen bud | and powdery |  |  |
+| None |  | mildew | None | None |
+| 8-10 | Initiation of | Anthracnose | Carbendazim 50 WP @ 1.0 g/L or | In the event of rains to protect |
+|  | sprouting |  | Thiophanate methyl 70 WP @ 0.75 g/L | young growing tips |
+| None |  | None |  |  |
+| None | None | Downy mildew | Spraying of mancozeb 75 WP @ 2 g | Preventive application |
+| None | None | and bacterial spot | /L or | If the conditions are wet (rains or |
+| None | None |  | Dusting of mancozeb 75 WP @ 2.5 kg | None |
+| None | None | None | None | heavy dew) |
+| None | None | None | per acre | None |
+| None | None | None | None |  |
+| 11-15 | At three | Downy mildew | Spray (Iprovalicarb 5.5 + Propineb | Preventive |
+|  | leaf stage |  | +61.25)- 66.75WP @ 2.25 g/L or |  |
+| None |  | None | Mandipropamid 23.4% SC @ 0.8 | None |
+| None | None | None | mL/L or (Ametoctradin27+ | None |
+| None | None | None | Dimethomorph 20.27)-47.27 SC @ | None |
+| None | None | None | 0.8- 1 mL/Lor(Cymoxanil 8 + | None |
+| None | None | None | Mancozeb 64)-72 WP @ 2g/L or | None |
+| None | None | None | Amisulbrom 20SC @0.375 mL/L or | None |
+| None | None | None | Cyazofamid @ 0.2 mL/L | None |
+
+--- Page 47 (Table) ---
+|  |  |  | Fosetyl-Al 80WP@ 4 g/L as a tank |  |
+|---|---|---|---|---|
+|  |  |  | mix with mancozeb 75WP @ 2 g/L or | None |
+| None | None | None | propineb 70WP @ 3 g/L can be | None |
+| None | None | None | preferred if weather conditions are wet | None |
+| None | None | None | because these are better systemic | None |
+| None | None | None | fungicides under wet conditions | None |
+| 15 to 35 | Early shoot | Downy mildew | Spray (Iprovalicarb 5.5 + Propineb | Preventive based on weather risk |
+| days after | growth – 3 |  | +61.25)- 66.75WP @ 2.25 g/L or |  |
+| pruning | leaf stage to | None | Mandipropamid 23.4% SC @ 0.8 | None |
+|  | flowering | None | mL/L or (Ametoctradin27 | None |
+| None |  | None | + Dimethomorph 20.27)-47.27 SC @ | None |
+| None | None | None | 0.8- 1ml/Lor(Cymoxanil 8 + Mancozeb | None |
+| None | None | None | 64)-72 WP @ 2 g/L or Amisulbrom | None |
+| None | None | None | 20SC @0.375 mL/L or Cyazofamid @ | None |
+| None | None | None | 0.2 mL/L | None |
+| None | None | None | Total number of sprays of should not |  |
+| None | None | None | exceed three in a season. Applications | None |
+| None | None | None | None |  |
+| None | None | None | of these fungicides should be taken up | None |
+| None | None | None | None |  |
+| None | None | None | before and after the rainy spell when the | None |
+| None | None | None | None |  |
+| None | None | None | humidity is relatively low and should be | None |
+| None | None | None | avoided in high humidity conditions |  |
+| None | None | None | during the rainy spell. |  |
+| None | None | None | Fosetyl-Al80WP@4g/Las a tank mix | None |
+| None | None | None | None | Preventive based on weather risk |
+| None | None | None | with Mancozeb 75WP @ 2 g/L or | None |
+| None | None | None | None |  |
+| None | None | None | Propineb 70WP @ 3 g/L can be | None |
+| None | None | None | preferred if weather conditions are wet | None |
+| None | None | None | because these arebetter | None |
+| None | None | None | systemic fungicides under wet | None |
+| None | None | None | conditions. | None |
+| None | None | None | If wet conditions continue for more | Wet conditions for more than three |
+| None | None | None | than three days continuously, use of | days willlead to sporulation and |
+| None | None | None | non- systemic fungicides such as | initiate secondary infection. |
+| None | None | None | Dithiocarbamates e.g. Mancozeb 75WP |  |
+| None | None | None | @ 2 g/L or Propineb 70WP @ 3 g/L, | None |
+| None | None | None | should be preferred for spray to avoid | None |
+| None | None | None | sporulation and secondary infection. | None |
+| None | None | None | It is very critical to repeat systemic | None |
+| None | None | None | fungicide applications after rainy spell | None |
+| None | None | None | stops. | None |
+| None | None | None | Fungicides may get washed off during |  |
+| None | None | None | long rainy spell, use of bioagents such |  |
+| None | None | None | as Trichodermaor Bacillus will help in | None |
+| None | None | None | reducing disease incidences. | None |
+
+--- Page 48 (Table) ---
+|  |  |  | Soil application of Trichoderma @ 2 L | For ISR & reduce inoculum in soil. |
+|---|---|---|---|---|
+| None | None | None | or kg / acre or Bacillus @ 1 L or kg / | Can be applied throughdrip |
+| None | None | None | acre | irrigation system. |
+| 15-35 |  | Anthracnose | Dithiocarbamate fungicides used for |  |
+|  |  |  | downy mildew control will be effective |  |
+| None | None | None | for anthracnose control and no separate | None |
+| None | None | None | application may be required. | None |
+| None | None | None | In case of incidence, application of | None |
+| None | None | None | difenoconazole 25EC@ 0.5 mL/L | None |
+| None | None | None | should be given which will also help in | None |
+| None | None | None | reducing shoot vigour and reduce | None |
+| None | None | None | downy mildew risk. | None |
+| 15-35 |  | Powdery mildew | Spray Hexaconazole 5EC @ 1 mL/L | Fungicide coverage to the inner |
+|  |  |  | or difenoconazole 25EC@ 0.5 mL/L or | canopy is very essential for powdery |
+| None | None | None | (Fluopyram 200+Tebuconazole 200)- | mildew management and this is the |
+| None | None | None | 400SC @ 0.5 mL/L or Myclobutanil | correct stage to ensure that inner |
+| None | None | None | 10 WP @ 0.4 g/L or Tetraconazole | canopy iscovered. |
+| None | None | None | 3.8EW @ 0.75 mL/L |  |
+| 15-35 |  | PM | Spray Bacillus subtilis2.0 ml or g /L |  |
+|  |  |  |  |  |
+| 36 to 50 | Flowering | Powdery mildew | Spray Hexaconazole 5EC @ 1 mL/L |  |
+| days after | to fruit set |  | or difenoconazole 25EC @ 0.5 mL/L |  |
+| pruning |  | None | or (Fluopyram 200+Tebuconazole | None |
+|  | None | None | 200)- 400SC @ 0.5 mL/L or | None |
+| None | None | None | Myclobutanil 10 WP @ 0.4 g/L or | None |
+| None | None | None | Tetraconazole 3.8EW @ 0.75 mL/L or | None |
+| None | None | None | (Pyraclostrobin 25+Fluxapyroxad 25)- | None |
+| None | None | None | 50SC @ 0.2 mL/L or Metrafenone | None |
+| None | None | None | 50SC @ 0.25 mL/L or Cyflufenamid | None |
+| None | None | None | 5% EW @0.5 mL/L | None |
+|  |  | Downymildew | Spray Fosetyl AL 80 WP @ 3.0 g/L |  |
+|  |  |  | Mancozeb 75WP @ 2 g/L or |  |
+| None | None | None | Propineb 70WP @ 3 g/L | None |
+|  |  |  | In the event of possibility of heavy |  |
+|  |  |  | rains and dew, application of spray oil |  |
+| None | None | None | (mineral oil) will help in reducing the | None |
+| None | None | None | retention of water in cluster at | None |
+| None | None | None | flowering stage and thereby | None |
+|  |  |  | Application of mono potassium |  |
+|  |  |  | phosphate or SOP 2-3 g/L is known to |  |
+| None | None | None | help in reducing vigour as well as | None |
+| None | None | None | development of downy and powdery | None |
+| None | None | None | mildews. Curling due to Potassium | None |
+| None | None | None | deficiency reduces coverage of | None |
+
+--- Page 49 (Table) ---
+|  |  |  | fungicides and provides favourable |  |
+|---|---|---|---|---|
+| None | None | None | micro-climate for powdery mildew | None |
+| None | None | None | development. | None |
+|  |  | DM/ PM/ AN | Spray Bacillus subtilis2.0 ml or g /L |  |
+| 50-60 | Berry | Powdery mildew | SprayBacillussubtilis2.0 ml or g /L |  |
+| days after | growth and |  | If minimum temperature is above 10 0C |  |
+| pruning | development | None | and RH is more than 60 per cent. | None |
+| 60 to 90 | Berry | Powdery mildew | Spray sulphur 80 WG @ 2.0 g/L or | Use the fungicides based on PHI |
+| days after | growth to |  | difenoconazole 25EC@ 0.5 mL/L (PHI | mentioned in Annexure V of RMP |
+| pruning | veraison | None | 45 days) or (Fluopyram |  |
+|  |  | None | 200+Tebuconazole 200)-400SC @ 0.5 | None |
+| None | None | None | mL/L or Myclobutanil 10 WP @ 0.4 | None |
+| None | None | None | g/L or Tetraconazole 3.8EW @ 0.75 | None |
+| None | None | None | mL/L or Pyraclostrobin | None |
+| None | None | None | 25+Fluxapyroxad 25-50SC@ 0.2 mL/L | None |
+| None | None | None | or Metrafenone 50SC @ 0.25 mL/L or | None |
+| None | None | None | Cyflufenamid 5% EW @0.5 mL/L. | None |
+| None | None | None | Use of Bacillus alternatively with | None |
+| None | None | None | fungicides should be done (gap between | None |
+| None | None | None | two sprays of 48 to 72 hrs). | None |
+|  | Berry |  | Soil application of Trichoderma @ 2 L | For ISR & reduce inoculum in soil |
+|  | growth to |  | or kg / acre or Bacillus @ 1 L or kg / |  |
+| None | veraison | None | acre | None |
+| After 90 | Post | Postharvest disease | Spray Trichodermasp. 5 ml or g /L. | To control powdery mildew and may |
+| days after | veraison |  |  | help to enhance degradation of |
+| pruning | up to | None | None | pesticide residues |
+|  | harvesting | None | None |  |
+|  |  | Powdery mildew | Sulphur 80 WG @ 2.0 g/Lwater; | Bacillus will also help in |
+|  |  |  | or Spray Bacillus subtilis2.0 ml or g /L | biodegradation of surface residues of |
+| None | None | None |  | pesticides |
+|  |  |  | Low residue risk options such as silver | Kindly note that it will kill the |
+|  |  |  | complex of Hydrogen peroxide or | biocontrol agents also. |
+| None | None | None | chlorine dioxide may be used if the |  |
+| None | None | None | active growth of powdery mildew is | None |
+| None | None | None | noticed. | None |
+|  | 20 days | Postharvest disease | Spray Trichodermasp. 5 ml or g /L. | To control powdery mildew, post- |
+|  | before |  |  | harvest decay, and may help to |
+| None | harvest | None | None | enhance degradation of pesticide |
+| None |  | None | None | residues |
+|  | 10 days | PM / Postharvest | Spray Bacillus subtilis2.0 ml or g /L or | To control powdery mildew, post- |
+|  | before | decay/pesticide | Trichodermasp. 5 ml or g /L. | harvest decay, and may help to |
+| None | harvest | residues |  | enhance degradation of pesticide |
+| None |  |  | None | residues |
+
+--- Page 50 (Table) ---
+|  | Name of disease |  |  | Fungicides |  |  | Waiting period from last |  |
+|---|---|---|---|---|---|---|---|---|
+|  | None | None |  | None | None | None | application to harvest (in | None |
+| None | None | None | None | None | None | None | days) | None |
+|  | Powdery mildew |  |  | Azoxystrobin 23% SC |  |  | 7 |  |
+|  | None | None |  | Carbendazim 46.27% SC |  |  | 30 |  |
+| None | None | None |  | Cyflufenamid 5% EW |  |  | 25 |  |
+| None | None | None |  | Difenoconazole25% EC |  |  | 10 |  |
+| None | None | None |  | Hexaconazole2%SC |  |  | 14 |  |
+| None | None | None |  | Hexaconazole 5% EC |  |  | 14 |  |
+| None | None | None |  | Hexaconazole 5% SC |  |  | 14 |  |
+| None | None | None |  | Kresoxim-methyl 44.3% SC |  |  | 7 |  |
+| None | None | None |  | Lime Sulphur 22% SC |  |  |  |  |
+| None | None | None |  | Myclobutanil 10% WP |  |  | 15 |  |
+| None | None | None |  | Metrafenone 500 g/l SC |  |  | 22 |  |
+| None | None | None |  | MeptylDinocap 35.7% EC |  |  | 30 |  |
+| None | None | None |  | Penconazole 10% EC |  |  | 30 |  |
+| None | None | None |  | Picoxystrobin 22.52% w/w SC |  |  | 7 |  |
+| None | None | None |  | Sulphur 55.16% SC |  |  | 10 |  |
+| None | None | None |  | Sulphur 80% WP |  |  | - |  |
+| None | None | None |  | Sulphur85%DP |  |  | - |  |
+| None | None | None |  | Sulphur80%WDG |  |  | - |  |
+| None | None | None |  | ThiophanateMethyl70%WP |  |  | 7 |  |
+| None | None | None |  | Tetraconazole 3.8% w/w EW |  |  | 30 |  |
+| None | None | None |  | Triadimefon 25% WP |  |  | 25 |  |
+|  | Downy mildew |  |  | Amisulbrom 20% SC |  |  | 59 |  |
+|  | None | None |  | Azoxystrobin 23% SC |  |  | 07 |  |
+| None | None | None |  | Aureofungin 46.15% w/v SP |  |  | 15 |  |
+| None | None | None |  | Azoxystrobin 23% SC |  |  | 7 |  |
+| None | None | None |  | Captan 50% WP |  |  | - |  |
+| None | None | None |  | Captan 75% WP |  |  | 8 |  |
+| None | None | None |  | Copper Oxychloride 50% WG |  |  | 30 |  |
+| None | None | None |  | Copper oxychloride 50% WP |  |  | - |  |
+
+--- Page 51 (Table) ---
+|  | None | None |  | Copper Hydroxide 53.8% DF |  |  | 12 |  |
+|---|---|---|---|---|---|---|---|---|
+|  | None | None |  | Copper Sulphate 2.62% SC |  |  | 03 |  |
+|  | None | None |  | Chlorothalonil 75% WP |  |  | 60 |  |
+|  | None | None |  | Cymoxanil50%WP |  |  | 15 |  |
+|  | None | None |  | Cyazofamid 34.5% SC |  |  | 7 |  |
+|  | None | None |  | Dimethomorph50%WP |  |  | 25 |  |
+|  | None | None |  | Kresoxim-methyl 44.3% SC |  |  | 7 |  |
+|  | None | None |  | Fosetyl-AL 80% WP |  |  | 30 |  |
+|  | None | None |  | Mancozeb75%WP |  |  | - |  |
+|  | None | None |  | Metiram70%WG |  |  | 07 |  |
+|  | None | None |  | Mandipropamid23.4% SC |  |  | 5 |  |
+|  | None | None |  | Oxathiapiprolin 10.1% OD |  |  | 5 days |  |
+|  | None | None |  | Picoxystrobin 22.52% w/w SC |  |  | 7 |  |
+|  | None | None |  | Propineb70%WP |  |  | 40 |  |
+|  | None | None |  | Zineb75%WP |  |  |  |  |
+|  | None | None |  | Ziram80%WP |  |  | -- |  |
+|  | Anthracnose |  |  | Aureofungin 46.15% w/v SP |  |  | 15 |  |
+|  | None | None |  | Carbendazim 50%WP |  |  | - |  |
+| None | None | None |  | Difenoconazole25% EC |  |  | 10 |  |
+| None | None | None |  | Mancozeb75%WP |  |  | - |  |
+| None | None | None |  | Iprodione 50% WP |  |  | 20 |  |
+| None | None | None |  | Kitazin 48% EC |  |  | 15 |  |
+| None | None | None |  | ThiophanateMethyl70%WP |  |  | 7 |  |
+| None | None | None |  | Ziram80%WP |  |  | -- |  |
+| None | None | None |  | Chlorothalonil 75% WP |  |  | 60 |  |
+|  | Angular leafspot |  |  | Mancozeb75%WP |  |  | - |  |
+|  | Rust |  |  | Thiophanate Methyl 70%WP |  |  | 7 |  |
+
+--- Page 51 (Table) ---
+|  | Name of disease |  |  | Fungicides |  |  | Waiting period (in |  |
+|---|---|---|---|---|---|---|---|---|
+| None | None | None | None | None | None | None | days) | None |
+|  | None | None |  | None | None | None | None | None |
+|  | Downey mildew |  |  | Ametoctradin 27%+ Dimethomorph 20.27% w/w SC |  |  | 34 |  |
+|  | None | None |  | Azoxystrobin 8.3% + Mancozeb 66.7% WG |  |  | 21 |  |
+| None | None | None |  | Azoxystrobin 11% + Tebuconazole 18.3% w/w SC |  |  | 10 |  |
+| None | None | None |  | Carbendazim12%+ Mancozeb63%WP |  |  | 7 |  |
+| None | None | None |  | Copper Sulphate 47.15% + Mancozeb 30% WDG |  |  | 10 |  |
+
+--- Page 52 (Table) ---
+|  | None | None |  | Cymoxanil8%+ Mancozeb64%WP |  |  | 10days |  |
+|---|---|---|---|---|---|---|---|---|
+|  | None | None |  | Boscalid25.2%+Pyraclostrobin12.8%WG |  |  | 34 |  |
+|  | None | None |  | Benalaxyl-M 4% + Mancozeb 65% WP |  |  | 48 |  |
+|  | None | None |  | Dimethomorph 12% + Pyraclostrobin 6.7% WG |  |  | 34 |  |
+|  | None | None |  | Famoxadone16.6%+Cymoxanil22.1%SC |  |  | 27 |  |
+|  | None | None |  | Fenamidone4.44%+Fosetyl-AL 66.7%WDG |  |  | 90days |  |
+|  | None | None |  | Fenamidone10%+ Mancozeb50%WG |  |  | 85 |  |
+|  | None | None |  | Fluopicolide 4.44% + Fosetyl aluminium 66.67%WG |  |  | 32 |  |
+|  | None | None |  | Kresoxim-methyl 18% + Mancozeb 54% WP |  |  | 5 |  |
+|  | None | None |  | MetalaxylM4%+ Mancozeb64%WP |  |  | 8 |  |
+|  | None | None |  | Metiram 55% + Pyraclostrobin 5% WG |  |  | 34 |  |
+|  | None | None |  | Metiram 44% + Dimethomorph 9% WG |  |  | 10 |  |
+|  | None | None |  | Metalaxyl8%+ Mancozeb64%WP |  |  | Not less than 7 |  |
+| None | None | None | None | None | None | None | weeks | None |
+| None | None | None |  | None | None | None | None | None |
+|  | Powdery mildew |  |  | Azoxystrobin 8.3% + Mancozeb 66.7% WG |  |  | 21 |  |
+|  | None | None |  | Boscalid25.2%+Pyraclostrobin12.8%WG |  |  | 34 |  |
+| None | None | None |  | Azoxystrobin 11% + Tebuconazole 18.3% w/w SC |  |  | 10 |  |
+| None | None | None |  | Copper Sulphate 47.15% + Mancozeb 30% WDG |  |  | 10 |  |
+| None | None | None |  | Kresoxim-methyl 18% + Mancozeb 54% WP |  |  | 5 |  |
+| None | None | None |  | Carbendazim12%+ Mancozeb63%WP |  |  | 7 |  |
+| None | None | None |  | Fluopyram17.7% w/w+Tebuconazole 17.7%w/w SC |  |  | 10 |  |
+| None | None | None |  | Fluxapyroxad 75g/l + Difenoconazole 50 g/l SC |  |  | 32 |  |
+| None | None | None |  | Fluxapyroxad 250g/l + Pyraclostrobin 250g/l SC |  |  | 10 |  |
+| None | None | None |  | Tebuconazole 50% + Trifloxystrobin 25% WG |  |  | 34 |  |
+|  | Disease- |  |  | Azoxystrobin 8.3% + Mancozeb 66.7% WG |  |  | 21 |  |
+| None | Anthracnose | None |  | Copper Sulphate 47.15% + Mancozeb 30% WDG |  |  | 10 |  |
+|  | None | None |  | Carbendazim 12%+ Mancozeb 63% WP |  |  | 07 |  |
+| None | None | None |  | Kasugamycin5% + copper oxychloride 45% WP |  |  | 37 days |  |
+| None | None | None |  | Kresoxim-methyl 18% + Mancozeb 54% WP |  |  | 5 |  |
+| None | None | None |  | Fluopyram17.7% w/w+Tebuconazole 17.7%w/w SC |  |  | 10 |  |
+|  | Disease- |  |  | Kasugamycin5% + copper oxychloride 45% WP |  |  | 37 days |  |
+| None | Bacterial leaf | None |  | None | None |  | None | None |
+| None | spot | None | None | None | None | None | None | None |
+
+--- Page 53 ---
+14.INTEGRATED WEED MANAGEMENT IN GRAPE VINEYARD
+The grapes are grown on different training systems depending upon the varieties and
+the purpose for which they are grown. These different systems allow the growth of various
+types of weeds. In Bower system, soon after pruning of grapes, there is lot of sunshine
+underneath which allows the growth of Cyperus rotundus and Oxalis corniculata. After
+sometime, the vegetative growth of grape increases and shades the underneath space with
+result Polygon plebejum, Euphorbia geniculata, Amaranthus viridis, Portiula caoleracea,
+Oxalis sp. and Mullugopentaphylla among dicots and Digitaria marginata, Eleusine indica,
+and Setariaglauca among monocots come up.
+Weed Infestation in Grape Vineyard W eed Management in Grape Vineyard
+Weed Management
+Weed menace has been considered one of the major constraints in grape production.
+Hand weeding, though an efficient method, it is laborious, costly, time consuming and
+unsuitable for large grape vineyards. This necessitates the use of herbicides for weed
+management in developing countries like India.
+In the past, majority of workers have tried either pre-emergent or post-emergent
+application of weedicides for the control of weeds in the grape vineyard. No single weedicide
+either as pre-emergence or post-emergence can offer a long lasting control of weeds in
+vineyards since grape vines are irrigated and the soil moisture is maintained throughout the
+year, which helps the weeds to grow almost throughout the year.
+ Hand weeding: Euphorbia geniculate and Euphorbia hirta, which appear as major
+weeds, carry fungal and insect pests and act as alternative hosts. The usual method
+of weed control is manual by employing women labour.
+ Mulching: Mulching with inorganic materials like black polythene film and organic
+materials like wheat and rice straw, sugar cane trash, dried leaves and saw dust have
+been advocated for conserving soil moisture and fostering rapid growth of plants.
+47
+--- Page 54 (Table) ---
+| Pigweed: AmaranthusviridisL.(Amaranthacea) | Common purselane: Portulacaoleracea |
+|---|---|
+| Goat weed: Ageratum conyzoides L. (Asteraceae) | Carrot grass: Partheniumhysterophorus L.
+(Asteraceae) |
+| Spanish needles: Bidenspilosa L. (Asteraceae) | Bermuda grass: Cynodondactylon (L.) Pers. (Poaceae) |
+| Flat sedge: Cyperusiria L. (Cypraceae) | Barnyard grass: Echinochloacrusgalli (L.) Beauv.
+(Poaceae) |

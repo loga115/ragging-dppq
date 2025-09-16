@@ -1,0 +1,891 @@
+
+--- Page 27 (Table) ---
+| Insecticides | Insect | Dose per hectare |
+|---|---|---|
+| Azadirachtin 0.03% (3000 ppm) | Pod borer | 2500-5000 ml |
+| Chlorpyriphos 20EC | Pod borer, Cut worm | 2,500 ml |
+| Chlorpyriphos 20 EC | Termite (seed treatment) | 15- 30 ml/kg of seed |
+| Quinalphos 25EC | Pod borer | 1000 ml |
+| Deltamethrin 2.8% EC | Pod borer | 400 – 500 ml |
+| Carbaryl 10% DP | Pod borer | 25000 ml |
+| Monocrotophos 36% SL | Pod borer | 625ml |
+| Ethion 50 EC | Pod borer | 1000 – 1500 ml |
+| Emamectin benzoate 5% SG | Pod borer | 220 ml |
+| Novaluron10% EC | Pod borer | 700 ml |
+| Chlorantraniliprole18.5%SC | Pod borer | 125 ml |
+
+--- Page 27 (Table) ---
+| Fungicides | Diseases | Dose g/kg seed |
+|---|---|---|
+| Trichoderma viride | Wilt/Root rot | 5 g/kg seed. |
+
+--- Page 27 (Table) ---
+|  |
+|---|
+| 17 |
+
+--- Page 28 (Table) ---
+| S.
+No. | Crop
+stage | Pest | IPM
+component | IPM practices |
+|---|---|---|---|---|
+| 1 | Pre-
+sowing | Pod borer/ Cut
+worm/ Termite | Cultural
+practices | 1. Deep summer ploughing after harvest.
+2. Apply well decomposed FYM or neem cake
+3. Synchronised sowing single recommended
+varieties in village/area.
+4. Marigold plantation should be adopted as trap/
+indicator crop/ antagonistic crop for nematode.
+5. Inter cropping with Linseed/Coriander/Mustard/
+Wheat/Sorghum (rabi) or ‘sprinkle’ crop of Sorghum/
+Sunflower as described under cultural practices.
+6. Early planting i.e., mid-October to escape the peak
+activity of H. armigera.
+7. Use tolerant/ resistance varieties |
+| None |  | Wilt/
+root rots |  | 1. Destruction of disease crop debris/ un-decomposed
+organic matter by deep tillage/ burn.
+2. Timely sowing to avoid drought. |
+| None |  | Ascochyta
+Blight | Cultural
+practices | 1. Destruction and burial of diseased crop debris by
+deep tillage.
+2. Timely sowing to avoid drought.
+3. Cultivation of resistant varieties (C235, GS43,CG558,
+Himachal channa1, Himachal channa 2, IPC 08-11,
+23094, GNG 1581, GPF2, PBG5, |
+| None |  |  |  | Gaurav (H75-35), BG 267, Vardhan, Samrat) |
+| None |  | Botrytis grey
+Mould | Cultural
+practices | 1. Avoid late sowing and adopt wider spacing.
+2. Cultivation of resistant variety (BG 276, GL90159, GL
+9- 1071, GL92162, HK94-134, IPCK 2004- 29, ICC38,
+ICC 202, ICC1069)
+3. Use disease free certified seed. |
+| None |  | Dry root rot
+Collar root rot | Cultural
+practices | 1. Timely sowing to avoid drought
+2. Mild irrigation at the time of disease incidence
+under stress condition to minimize the soil temp.
+3. Cultivation of resistant variety (JSC 37, JG 25174,
+CSJ 556, MPJG 89- 1155, MPJG 89-9023, CSJ
+592, Rajas, JS 2000-07, ICCC 32, GL769) |
+
+--- Page 28 (Table) ---
+|  |
+|---|
+| 18 |
+
+--- Page 29 (Table) ---
+| S.
+No. | Crop
+stage | Pest | IPM
+component | IPM practices |
+|---|---|---|---|---|
+|  |  | Nematode
+(Root
+knot,
+Reniform,
+Root lesion) | Cultural
+practices | Use of organic amendments including neem and castor
+cake @ 1 ton/ha 10 days before sowing in infested
+field and their combination with seed treatment with
+carbosulfan (25 DS) @ 3% a.i (w/w). |
+| None | None | None | Biological
+control | Seed treatment with Trichoderma
+viride each @ 10g/kg seed |
+| 2 | Seed &
+Seedling | Cut worm/
+Termite/
+Collar rot/
+Dry root
+rot/ Botrytis
+Grey mould
+Ascochyta | Mechanical
+cultural
+practices | 1. Use Rhizobium culture @ 1pkt (200g) per ha for
+effective nodulation.
+2. Thinning should be done a month after in case of
+dense plant population |
+| None | None | Nematode | Biological
+control | Seed treatment with Trichoderma viride (effective
+strain) @ 10g/kg of seed. |
+| None | None | Weed | Cultural
+practices | Follow recommended agronomic practices for land
+preparation, proper seed rate and balanced fertilizer for
+good crop stand. |
+| 3 | Vegetative
+stage | Weed | Cultural
+practices | 1. Inter-culture and hand weeding for keeping the crop
+weed free for 6 to 8 weeks.
+2. Detopping or nibbing wherever possible at 30 days
+after sowing to reduce pest occurrence and induce
+branch initiations. |
+| None | None | Pod borer | Mechanical | Regular monitoring of gram pod borer during entire
+crop season. |
+| None | None | None | Biological
+control | Conservation of predatory wasp, spider, insect
+parasitoidetby growing coriander as intercrop. |
+| None | None | None | Chemical
+control | If the pest crosses ETL level (C6) use pesticide
+having label claim only. |
+| 4 | Flowering
+and
+podding
+stage | Gram Pod
+borer | Biological
+control | HaNPV 250 LE (POB 5x1011/ml)/ha or Bt. var kurstaki
+1kg/ha or NSKE 5% or neem oil 0.03% (3000 ppm).
+Beauveria bassiana @ 3 kg/ha. |
+| None | None | None | Chemical
+control | Spray Chlorantraniliprole 18.5% SC @ 0.15ml/l or
+Emamectin benzoate 5 SG @ 0.2g/l, or Novaluron 10 EC
+@ 1.5ml/l or Ethion 50 EC 2ml/l or Monocrotophos 36
+SL @ 0.04% (1ml per litre of water or Chlorpyriphos 20
+EC @ 0.05% ( 3.5ml per litre of water) or Deltamethrin
+@ 0.5 ml/litre of water 500 to 600 litre of water/ha
+or dust Quinalphos 1.5 D, or Chrlorpyriphos 1.5 D @
+25kg /ha. |
+| None | None | Semilooper | Biological
+control | 1. Conservation of predators like spiders, Chrysopa
+and other natural enemies by avoiding indiscriminate
+use of pesticides.
+2. Installation of bird perchers for predatory birds. |
+| None | None | Rodents | Chemical
+control | Apply Bromadiolone (0.005%) baits
+inside rodent’s burrows. |
+
+--- Page 29 (Table) ---
+|  |
+|---|
+| 19 |
+
+--- Page 30 (Table) ---
+| S.
+No. | Crop
+stage | Pest | IPM
+component | IPM practices |
+|---|---|---|---|---|
+| 5 | After
+harvest |  | Mechanical | 1. Destroy crop residue infested with disease and
+nematodes.
+2. Remove and burn Nematode infested crop to destroy
+the inoculums and to check further multiplication and
+spread. |
+
+--- Page 30 (Table) ---
+| Category A: Stationary, crawling pest/ disease | None | None |
+|---|---|---|
+| Vegetative stage | None | None |
+| 1. For crawling and soil
+borne pests | Insecticides and fungicides | • Lever operated knapsack sprayer
+• (Droplets of big size)
+• Hollow cone nozzle @ 35 to 40 psi
+• Lever operating speed = 15 to 20 strokes/min
+or
+• Motorized knapsack
+sprayer or
+• mist blower (Droplets of
+small size)
+• Air blast nozzle
+rd
+• Operating speed: 2/3 throttle |
+| 2. For small sucking leaf
+borne pests |  |  |
+
+--- Page 30 (Table) ---
+|  |
+|---|
+| 20 |
+
+--- Page 31 (Table) ---
+| Category A: Stationary, crawling pest/ disease | None | None |
+|---|---|---|
+| Reproductive stage | Insecticides and fungicides | • Lev er operated knapsack sprayer (Droplets of
+big size)
+• Hollow cone nozzle @ 35 to 40 psi
+• Lever operating speed = 15 to 20 strokes/min |
+| Category B: Field Flying pest/airborne pest | None | None |
+| Vegetative stage | Insecticides and fungicides | • Motorized knapsack sprayer or mist blower
+• (Droplets of small size)
+• Air blast nozzle
+rd
+• Operating speed: 2/3 throttle
+or
+• Battery operated low volume sprayer (Droplets
+of small size) spinning disc nozzle |
+| Reproductive stage
+(Field Pests) | None | None |
+| Category C: Weeds | None | None |
+| Post-emergence application | Weedicide | • Lever operated knapsack sprayer (Droplets of
+big size)
+• Flat fan or flood jet nozzle @ 15 to 20 psi
+• Lever operating speed = 7 to 10 strokes/min |
+| Pre-emergence |  | • Trolley mounted low volume sprayer (Droplets
+of small size)
+• Battery operated low volume sprayer (Droplets
+of small size) |
+
+--- Page 31 (Table) ---
+| S. No. | Do’s | Don’ts |
+|---|---|---|
+| 1. | Deep ploughing is to be done on bright sunny days during
+the months of May and June. The field should be kept
+exposed to sun light at least for 2-3 weeks | Do not plant or irrigate the field after
+ploughing, at least for 2-3 weeks, to allow
+desiccation of weed’s bulbs and/or rhizomes
+of erennial weeds |
+| 2. | Adopt crop rotation | Avoid growing monocrop. |
+| 3. | Grow only recommended varieties. | Do not grow varieties not suitable for the
+season or the region |
+| 4. | Sow early in the season | Avoid late sowing as this may lead to
+reduced yields and incidence of white grubs
+and diseases. |
+| 5. | Always treat the seeds with approved chemicals/bio
+products for the control of seed borne diseases/pests. | Do not use seeds without seed treatment
+with biocides/chemicals. |
+| 6. | Sow in rows at optimum depths under proper moisture
+conditions for better establishment. | Do not sow seeds beyond 5-7 cm depth. |
+| 7. | Apply only recommended herbicides at recommended
+dose, proper time as appropriate spray solution with
+standard equipment along with flat fan or flat jet nozzles. | Pre-emergent as well as soil incorporated
+herbicide y herbicides along with irrigation
+water or by mixing with soil, sand or urea. |
+| 8. | Maintain optimum and healthy crop stand which would be
+capable of competing with weeds at a critical stage of crop
+weed competition | Crops should not be exposed to moisture
+deficit stress at their critical growth stages. |
+| 9 | Use the NPK fertilizers as per the soil test | Avoid imbalanced use of fertilizers. |
+
+--- Page 31 (Table) ---
+|  |
+|---|
+| 21 |
+
+--- Page 32 (Table) ---
+| S. No. | Do’s | Don’ts |
+|---|---|---|
+| 10 | Use micronutrient mixture after sowing based test
+recommendations. | Do not apply any micronutrient mixture after
+sowing without test |
+| 11 | Conduct AESA weekly in the morning preferably before 9
+a.m. Take decision on management practice based on AESA
+and P: D ratio only. | Do not take any management decision
+without considering AESA and P: D ratio |
+| 12 | Install pheromone traps at appropriate period. | Do not store the pheromone lures at
+normal room temperature (keep them in
+refrigerator). |
+| 13 | Release egg parasitoids only after noticing adult moth
+catches in the pheromone trap or as pheromone trap or as
+per field observation | Do not apply chemical pesticides within
+seven days of release of parasitoids. |
+| 14 | Spray pesticides thoroughly to treat the undersurface of the
+leaves, particularly for mites, whiteflies, Spodoptera etc. | Do not spray pesticides only on the upper
+surface of leaves. |
+| 15 | Apply short persistent pesticides to avoid pesticide residue
+in the soil and produce. | Do not apply pesticides during preceding
+7 days before harvest. |
+| 16 | Follow the recommended procedure of trap crop
+technology. | Do not apply long persistent on trap crop,
+otherwise it may not attract the pests and
+natural enemies. |
+
+--- Page 32 (Table) ---
+| S. No. | Do’s | Don’ts |
+|---|---|---|
+| 1. | For application rate and dosage see the label and leaflet of
+the particular pesticide. |  |
+| 2. | It is advisable to check the output of the sprayer
+(calibration) before commencement of spraying under
+guidance of trained person. |  |
+| 3. | Clean and wash the machines and nozzles and store in dry
+place after use. |  |
+| 4. | It is advisable to use protective clothing, face mask and
+gloves while preparing and applying pesticides.
+Do not apply pesticides without protective clothing and
+wash clothes immediately after spray application. |  |
+
+--- Page 32 (Table) ---
+|  |
+|---|
+| 22 |
+
+--- Page 33 (Table) ---
+| S. No. | Do’s | Don’ts |
+|---|---|---|
+| 5. | Do not apply in hot or windy conditions. |  |
+| 6. | Operator should maintain normal walking speed while
+undertaking application. |  |
+| 7. | Do not smoke, chew or eat while undertaking the
+spraying operation |  |
+| 8. | Operator should take proper bath with soap after
+completing spraying |  |
+| 9 | Do not blow the nozzle with mouth for any blockages.
+Clean with water and a soft brush. |  |
+
+--- Page 33 (Table) ---
+|  |
+|---|
+| 23 |
+
+--- Page 34 (Table) ---
+|  |
+|---|
+| 24 |
+
+--- Page 35 (Table) ---
+|  |
+|---|
+| 25 |
+
+--- Page 36 (Table) ---
+|  |
+|---|
+| 26 |
+
+--- Page 37 (Table) ---
+| Insecticides |
+|---|
+| Azadirachtin 0.03% (3000 ppm) |
+| Bacillus thuringiensis var. kurstaki 0.5%WP |
+| Bacillus thuringiensis var. kurstaki 2.5%AS |
+| Bromadiolone 0.005% RB |
+| Carbaryl 10% DP |
+| Chlorantraniliprole18.5%SC |
+| Chlorpyriphos 20 %EC |
+| Chlorpyriphos 1.5 %DP |
+| Deltamethrin 2.8% EC |
+| Emamectin benzoate 5% SG |
+| Endosulfan 35% EC |
+| Endosulfan 4% DP |
+| Ethion 50 EC |
+| Lambda-cyhalothrin 5% EC |
+| Monocrotophos 36% SL |
+| NPV of Helicoverpa armigera 2.0%AS |
+| Quinalphos 25EC |
+| Novaluron10% EC |
+| Fungicides |
+| Trichoderma viride 1% WP |
+
+--- Page 37 (Table) ---
+|  |
+|---|
+| 27 |
+
+--- Page 38 (Table) ---
+| Class | Type | Abbreviation | Description |
+|---|---|---|---|
+| Dry | Dust | D | • Ready to use, off shelf available
+• Low percentage of active ingredients,
+• Very fine dry inert carrier made from tale, chalk, clay, or ash
+• Prone to high level of pesticide drift
+• Granule particles are larger and heavier |
+|  | Granule | G | • Granule particles are larger and heavier
+• Used for soil treatment and broadcasting to manage
+nematodes, weeds and insect pests |
+|  | Wettable | WP | • Finely grounded power |
+|  | Powder | W | • Mixed with water for spray application |
+|  | Micro
+encapsulated | M | • Particles of active ingredients (liquid or dry) surrounded by
+a plastic coating |
+| Liquid | Emulsifiable
+concentrate | EC | • Liquid active ingredients, dissolved in petroleum based
+solvents
+• Easily absorbed through skin |
+|  | Concentrate
+solution | C
+LC | • Diluted with a liquid solvent before being applied |
+|  |  | ULV | • Very high percentage of active ingredient
+• Used before dilution or diluted with small quantities of
+solvent |
+|  |  | F
+L | • Finely grounded solid active ingredients suspended in the
+liquid with inert materials |
+| Fumigants | Pellets liquids |  | • Solid or liquid that releases/vaporized into toxic gasses |
+
+--- Page 38 (Table) ---
+|  |
+|---|
+| 28 |
+
+--- Page 39 (Table) ---
+| Type of pesticide | Mode of action | How it works |
+|---|---|---|
+| Insecticides and nematicides | Contact | Act through cuticle |
+|  | Ingestion | Act upon digestive track |
+|  | Systemic | Absorbed and translocated to affected
+portions |
+|  | Fumigants | Penetrates as a into cryptic parts |
+| Herbicide | Contact | Act through cuticle and translocation |
+|  | Systemic | Absorbed through soil and translocated
+to different parts |
+| Fungicide | Superficial protectants | Contact pathogen reproductive
+propagules |
+|  | Systemic | Absorbed through roots from soil, leaf
+and translocated to different parts |
+
+--- Page 39 (Table) ---
+|  |
+|---|
+| 29 |
+
+--- Page 40 (Table) ---
+| Type of pesticide | Target tissue or organ | Mechanism |
+|---|---|---|
+| Insecticide | Central nervous | Interfere with electron system of nervous system
+Inhibit acetyl cholinesterase the enzyme responsible for the
+regulating biological activity |
+|  | Cuticle | Inhibit growth and prevent cuticle formulations |
+|  | Endocrine system | Disrupts hormonal metabolic system |
+| Herbicide | Seed | Disrupts protein synthesis and inhibits germination |
+|  | Leaf, stem, | Prevent photosynthesis |
+|  | Leaf, stem, root | Interferes with the mitosis process |
+|  | Leaf, stem, root | Affects cell respiration and ATP synthesis |
+| Fungicide | Seed, leaf, stem | Inhibits liquid synthesis affecting cell wall and membrane |
+|  | Root | Inhibits synthesis of essential ribosomal proteins
+Inhibits mitosis, osmoregulation and mitochondrial respiration |
+
+--- Page 40 (Table) ---
+|  |
+|---|
+| 30 |
+
+--- Page 41 (Table) ---
+|  |
+|---|
+| 31 |
+
+--- Page 42 (Table) ---
+| A. | Pesticides Banned for manufacture, import and use. | None |
+|---|---|---|
+|  | 1. | Aldicarb |
+|  | 2. | Aldrin |
+|  | 3. | Benzene Hexachloride |
+|  | 4. | Calcium Cyanide |
+|  | 5. | Chlorbenzilate |
+|  | 6. | Chlordane |
+|  | 7. | Chlorofenvinphos |
+|  | 8. | Copper Acetoarsenite |
+|  | 9. | Dibromochloropropane |
+|  | 10. | Dieldrin |
+|  | 11. | Endrin |
+|  | 12. | Ethyl Mercury Chloride |
+|  | 13. | Ethyl Parathion |
+|  | 14. | Ethylene Dibromide |
+|  | 15. | Heptachlor |
+|  | 16. | Lindane (Gamma-HCH) (Banned vide Gazette Notification No S.O. 637(E) Dated 25/03/2011)-
+Banned for Manufecture,Import or Formulate w.e.f. 25th March,2011 and banned for use w.e.f.
+25th March,2013. |
+|  | 17. | Maleic Hydrazide |
+|  | 18. | Menazon |
+|  | 19. | Metoxuron |
+|  | 20. | Nitrofen |
+|  | 21. | Paraquat Dimethyl Sulphate |
+|  | 22. | Pentachloro Nitrobenzene |
+|  | 23. | Pentachlorophenol |
+|  | 24. | Phenyl Mercury Acetate |
+|  | 25. | Sodium Methane Arsonate |
+|  | 26. | TCA (Trichloro acetic acid) |
+|  | 27. | Tetradifon |
+|  | 28. | Toxaphene(Camphechlor) |
+| B. | Pesticide formulations banned for import, manufacture and use | None |
+|  | 1. | Carbofuron 50% SP |
+|  | 2. | Methomyl 12.5% L |
+|  | 3. | Methomyl 24% formulation |
+|  | 4. | Phosphamidon 85% SL |
+| C. | Pesticide / Pesticide formulations banned for use but continued to manufacture for export | None |
+|  | 1. | Captafol 80% Powder |
+|  | 2. | Nicotin Sulfate |
+
+--- Page 42 (Table) ---
+|  |
+|---|
+| 32 |
+
+--- Page 43 (Table) ---
+| D. | Pesticides Withdrawn
+(Withdrawal may become inoperative as soon as required complete data as per the guidelines is generated and submitted
+by the Pesticides Industry to the Government and accepted by the Registration Committee.
+(S.O 915(E) dated 15th Jun,2006) | None |
+|---|---|---|
+|  | 1. | Dalapon |
+|  | 2. | Ferbam |
+|  | 3. | Formothion |
+|  | 4. | Nickel Chloride |
+|  | 5. | Paradichlorobenzene (PDCB) |
+|  | 6. | Simazine |
+|  | 7. | Warfarin |
+
+--- Page 43 (Table) ---
+|  |
+|---|
+| 33 |
+
+--- Page 44 (Table) ---
+| S.No. | Name of Pesticides | Details of Restrictions |
+|---|---|---|
+| 1. | Aluminium Phosphide | The Pest Control Operations with Aluminium Phosphide may be
+undertaken only by Govt./Govt. undertakings / Govt. Organizations /
+pest control operators under the strict supervision of Govt. Experts or
+experts whose expertise is approved by the Plant Protection Advisor to
+Govt. of India except 1. Aluminium Phosphide 15 % 12 g tablet and 2.
+Aluminum Phosphide 6 % tablet. |
+| 2. | Captafol | The use of Captafol as foliar spray is banned. Captafol shall be used
+only as seed dresser.
+(S.O.569 (E) dated 25thJuly, 1989)
+The manufacture of Captafol 80 % powder for dry seed treatment (DS)
+is banned for use in the country except manufacture for export.
+(S.O.679 (E) dated 17thJuly, 2001) |
+| 3. | Cypermethrin | Cypermethrin 3 % Smoke Generator, is to be used only through Pest
+Control Operators and not allowed to be used by the General Public. |
+| 4. | Dazomet | The use of Dazomet is not permitted on Tea.
+(S.O.3006 (E) dated 31st Dec, 2008) |
+| 5. | Diazinon | Diazinon is banned for use in agriculture except for household use.
+(S.O.45 (E) dated 08th Jan, 2008) |
+| 6. | Dichloro Diphenyl
+Trichloroethane (DDT) | The use of DDT for the domestic Public Health Programme is
+restricted up to 10,000 Metric Tonnes per annum, except in case of any
+major outbreak of epidemic. M/s Hindustan Insecticides Ltd., the sole
+manufacturer of DDT in the country may manufacture DDT for export
+to other countries for use in vector control for public health purpose.
+The export of DDT to Parties and State non-Parties shall be strictly
+in accordance with the paragraph 2(b) article 3 of the Stockholm
+Convention on Persistent Organic Pollutants (POPs). |
+| 7. | Fenitrothion | The use of Fenitrothion is banned in Agriculture except for locust
+control in scheduled desert area and public health.
+(S.O.706 (E) dated 03rdMay, 2007) |
+| 8. | Fenthion | The use of Fenthion is banned in Agriculture except for locust control,
+household and public health.
+(S.O.46 (E) dated 08th Jan, 2008) |
+| 9. | Methoxy Ethyl
+Mercuric Chloride
+(MEMC) | The use of MEMC is banned completely except for seed treatment of
+potato and sugarcane. (S.O.681 (E) dated 17thJuly, 2001) |
+| 10. | Methyl Bromide | Methyl Bromide may be used only by Govt./Govt. undertakings/Govt.
+Organizations / Pest control operators under the strict supervision of
+Govt. Experts or Experts whose expertise is approved by the Plant
+Protection Advisor to Govt. of India.
+[G.S.R.371 (E) dated 20thMay, 1999 and earlier RC decision] |
+
+--- Page 44 (Table) ---
+|  |
+|---|
+| 34 |
+
+--- Page 45 (Table) ---
+| 11. | Methyl Parathion | Methyl Parathion 50 % EC and 2% DP formulations are banned for use
+on fruits and vegetables.
+(S.O.680 (E) dated 17thJuly, 2001)
+The use of Methyl Parathion is permitted only on those crops approved
+by the Registration Committee where honeybees are not acting as a
+pollinators. (S.O.658 (E) dated 04th Sep., 1992.) |
+|---|---|---|
+| 12. | Monocrotophos | Monocrotophos is banned for use on vegetables.
+(S.O.1482 (E) dated 10thOct, 2005) |
+| 13. | Sodium Cyanide | The use of Sodium Cyanide shall be restricted for Fumigation of Cotton
+bales under expert supervision approved by the Plant Protection Advisor
+to Govt. of India.
+(S.O.569(E) dated 25thJuly, 1989) |
+
+--- Page 45 (Table) ---
+|  |
+|---|
+| 35 |
+
+--- Page 46 (Table) ---
+|  |
+|---|
+| 36 |
+
+--- Page 47 (Table) ---
+|  |
+|---|
+| 37 |
+
+--- Page 48 ---
+INTEGRATED PEST MANAGEMENT PACKAGE FOR CHICKPEA
+38
+--- Page 49 (Table) ---
+| gninosiop
+fo
+tnemtaerT | SEDICITCESNI | SEDICITCESNI
+ETAHPSOHPONAGRO | segasod ssensseltser fi evig 01 ruof
+pat .L 4-2 htiw egaval cirtsaG - )zo 01( mg 03 htiw sisrahtaC .retaw retaw fo puc eht ni etahplus muidos etairporppa ni setarutibraB - rof yrassecen sa detaeper .snoisluvnoc ro etaripsa ,ylesolc gnihtaerb hctaW - ,noitaripser laicfiitra ro/dna negyxo .dedeen dna sevitaxal lio ,slio diovA ton od – )nilanerdA( enirhpenipe .stnalumits ni %91( etanoculg muiclac eviG - yreve ylsuonevartni )selupmA lm .sruoh P.O fo smotpmys emertxe roF eniporta fo noitcejni ,gninosiop rof gm 0.1-5/0 ,stluda rof ,gm 4-2( detaeper ,dednemmocer si )nerdlihc sngis litnu slavretni etunim 01-5 ta si deepS .rucco noitaziniporta fo evitarepmi .gm 4 ot 1 – noitcejni eniportA - smotpmys cixot nehw ,gm 2 taepeR etunim 61-51( rucer ot nigeb noitavilas evissecxE ,)slavretni .dedeen eniporta erom ,ngis doog esu ,etaripsA ,nepo syawria peeK - .ebut laehcartodne tresni ,negyxo laicfiitra evig dna ymotoehcart oD .dedeen sa noitaripser hcamots egaval noitsegni roF - ton fi etanobracib muidos %5 htiw hsaw ,tcatnoc niks roF .gnitimov htiw hsaw eye( retaw dna paos htiw sevolg rebbur raeW .)enilas cinotosi .saera tcatnoc gnihsaw elihw | None | None | None | None | None |
+|---|---|---|---|---|---|---|---|---|
+| fo
+smotpmyS gninosiop | None | None | dna ,noitamircal dna
+,gnitimov ,romert ,amoc eruliaf ,aixerona ,ssenizzid ,yteixna eugnot ,sisoim lausiv ,aesuan ,pmarc ,gnitaews ralucsum .sisoim ,aehrraid -non ,slipup ,ytlucfifid ,amede fo ,lortnoc amoc
+,noisneherppa fo ssol
+,aesuaN ,ssensseltser ,snoisluvnoc yrotaripser – ,ehcadaeh ,ssenkaew fo sromert ,sdileye tnemriapmi .ytiuca -etaredoM ,noitavilas lanimodba ,gnitimov ,eslup ,sromert – ereveS dna tniopnip evitcaer yrotaripser yranomlup ,sisonayc retcnihps ,snoisluvnoc .kcolb
+htaed dliM wols traeh
+dna | None | None | None | None | None |
+| serusaem
+dia
+tsriF | None | None | evomeR retaw noitanimatnoc dna looc eht yrraC eht nesool dna ,tsehc ylluf si gnilkcit retsinimda nI .secnatsbus ekam raelc tpek daeh s’mitciV dluohs ecaf nwod gniyl ,ytlucfifid eson ot ot ertneC lanigiro
+eht morf tnemnorivne tcatnoc dna sgnihtolc fo tol fo ytnelp – noitalahnI ,ria dna mitciv yb gnitimov ton suoicsnocnu si egassap dna eht gnihtaerb htuom tneitap htlaeH eht lebal
+nosre p eht evomeR detanimatnoc nikS )a( fo esac detanimatnoc htiw hsaw yletaidemmi eyE )b( .paos htiw seye eht )c( ;retaw hserf nepo eht ot nosrep kcen dnuora sgnihtolc eht fI – noitsegidnI ecudni ,suoicsnoc oD .taorht eht fo yttaf dna lohocla si nosrep eht gnihtaerb eht .noitcurtsbo yna tuohtiw derewol elttil eb dluohs ni edis eno ot denrut fo esac nI .noitisop ro htuom ot htuom .gnihtaerb eht ekaT :dia lacideM yramirP/rotcod htiw gnola yletaidemmi dna teflael ,reniatnoc
+nI lla dna hsaW naelc )d( kcab ,klim esac erus eb evig eht | None | None | None | None | None |
+| noitacfiissalc
+drazah
+yb
+OHW | None | None | yletaredoM
+suodrazaH
+II
+ssalC | ylhgiH
+suodrazah
+b
+I
+ssalC | ylthgilS
+suodrazaH
+III
+ssalC | yletaredoM
+suodrazaH
+II
+ssalC | ylhgiH-
+suodrazah
+b
+I
+ssalC | ylemertxE
+-aI suodrazah
+ssalC |
+| yticixoT
+elgnairT
+fo
+ruoloC | None | None | wolleY | der
+thgirB | eulB | wolleY | wolleY | deR |
+| sa sedicitcesnI
+noitacfiissalC 1791
+.seluR
+rep | None | None | cixot
+ylhgiH | cixot
+ylemertxE | cixot
+yletaredoM | cixot
+ylhgiH | cixot
+ylhgiH | cixot
+ylemertxE |
+| edicitsep
+emaN
+fo | None | None | sohplaniuQ | sohpotorconoM | etahpecA | sohpiryprolhC | sohpnehpidE | etarohP |
+| oN
+.S | None | None | .1 | .2 | .3 | .4 | .5 | .6 |
+
+--- Page 49 (Table) ---
+|  |
+|---|
+| 39 |
+
+--- Page 50 (Table) ---
+| gninosiop
+fo
+tnemtaerT | SETAMABRAC | taepeR ,gm 4 ot 1 noitcejni nigeb smotpmys .)slavretni etunim erom ,ngis doog noitavilas esu etaripsA .nepo .ebut laehcartodne laicfiitra evig dna .dedeen hcamots eavral ton fi ,etanobracib hsaw tcatnoc htiw hsaw seye( retaw sevolg rebbur raew .saera tcatnoc .dedeen nillyhponima dna rehto dna MAP-2 tcaf ni dna lufmrah .egasu enituor rof citonayc a ot eniporta tsrfi noitaripser laicfiitra .eniporta
+niks nillyhpoeht
+eniportA cixot nehw 06-51( evissecxE .dedeen yawria tresni ymotoehcart sa noitaripser ,noitsegni muidos roF .gnitimov dna paos ,)enilas gnihsaw negyxO fi ,enihproM .setarautibrab ton era detacidni evig eviG retsinimda
+- gm 2 rucco ot eniporta peeK - ,negyxo OD roF - %5 htiw htiw cinotosi elihw - - diovA ro semixo artnoc ton oD .tneitap neht | None | None | SEDICIGNUF | si
+tnemtaerT
+.citamotpmys
+,etoditna
+cfiiceps yllaitnesse
+oN | None | None | None | None | None |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| fo
+smotpmyS gninosiop | None | ,slipup ,noitanidroocni .tsehc
+esuforp ,edutissal ,gnitimov cirtsagipe ni
+fo ssenthgit
+noitcirtsnoC
+,noitavilas ,gnitaews ,aehrraid
+elcsum ,aesuan
+,niap | None | None | None | dna
+,noitatiplap noitatirri
+seye
+,gnitimov
+,taorht
+,ecaf
+,ehcadaeH
+,aesuan dehsufl ,eson .cte
+niks
+fo | None | None | None | None | None |
+| serusaem
+dia
+tsriF | None |  | None | None | None |  | None | None | None | None | None |
+| noitacfiissalc
+drazah
+yb
+OHW | None | ylhgiH
+suodrazah
+b
+I
+ssalC | yletaredoM
+suodrazaH
+II
+ssalC | yletaredoM suodrazaH
+II
+ssalC
+suodrazaH yletaredoM
+II
+ssalC | None | ni
+ot drazah
+ylekilnU
+etuca
+esu
+–
+5 tneserp lamron
+elbaT | -od | ylthgilS
+suodrazaH
+III
+ssalC | ni
+ot drazah
+ylekilnU
+etuca
+esu
+–
+5 tneserp lamron
+elbaT | yletaredoM
+suodrazaH
+II
+ssalC | ylthgilS
+suodrazaH
+III
+ssalC |
+| yticixoT
+elgnairT
+fo
+ruoloC | None | deR | wolleY | wolleY | None | neerG | neerG | eulB | neerG | wolleY | eulB |
+| sa sedicitcesnI
+noitacfiissalC 1791
+.seluR
+rep | None | cixot
+ylemertxE | cixot
+ylhgiH | cixot
+ylhgiH | None | cixot
+ylthgilS | cixot
+ylthgilS | cixot
+yletaredoM | cixot
+ylthgilS | cixot
+ylhgiH | cixot
+yletaredoM |
+| edicitsep
+emaN
+fo | None | narufobraC | lyrabraC | patraC | None | bezocnaM | elozanocaxeH | elozanociporP | nicymadilaV | elozalcycirT | sohpneborpI |
+| oN
+.S | None | .7 | .8 | .9 | None | .01 | .11 | .21 | 31 | .41 | .51 |
+
+--- Page 50 (Table) ---
+|  |
+|---|
+| 40 |
+
+--- Page 51 (Table) ---
+| gninosiop
+fo
+tnemtaerT |  | None | None | SEDICIBREH | si
+tnemtaerT
+.citamotpmys
+,etoditna
+cfiiceps yllaitnesse
+oN | None | None | None | REHTO | si
+tnemtaerT
+.citamotpmys
+,etoditna
+cfiiceps yllaitnesse
+oN | None |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| fo
+smotpmyS gninosiop |  | None | None | None | dna
+,noitatiplap noitatirri
+seye
+,gnitimov
+,taorht
+,ecaf
+,ehcadaeH
+,aesuan dehsufl ,eson .cte
+niks
+fo | None | None | None | None | dna
+,noitatiplap noitatirri
+seye
+,gnitimov
+,taorht
+,ecaf
+,ehcadaeH
+,aesuan dehsufl ,eson .cte
+niks
+fo | None |
+| serusaem
+dia
+tsriF |  | None | None | None |  | None | None | None | None |  | None |
+| noitacfiissalc
+drazah
+yb
+OHW | ni
+ot drazah
+ylekilnU
+etuca
+esu
+–
+5 tneserp lamron
+elbaT | -od | -od | None | ni
+ot drazah
+ylekilnU
+etuca
+esu
+–
+5 tneserp lamron
+elbaT | -od- | ni
+ot drazah
+ylekilnU
+etuca
+esu
+–
+5 elbaT tneserp l amron | -od- | None | yletaredoM
+suodrazaH
+II
+ssalC | -od- |
+| yticixoT
+elgnairT
+fo
+ruoloC | neerG | -od | -od | None | neerG | eulB | neerG | eulB | None | wolleY | -od |
+| sa sedicitcesnI
+noitacfiissalC 1791
+.seluR
+rep | cixot
+ylthgilS | -od | -od | None | cixot
+ylthgilS | cixot
+yletaredoM | cixot
+ylthgilS | cixot
+yletaredoM | None | cixot
+ylhgiH | -od- |
+| edicitsep
+emaN
+fo | lyhtem
+etanahpoihT | mizadnebraC | nicymagusaK | None | lytubpofolahyC | rolhcatuB | rolhcaliterP | lyhtemarumyrolhC
+lyhtemarum
+-yrolhC | None | linorpiF | dirpolcadimI |
+| oN
+.S | .61 | .71 | .81 | None | .91 | .02 | .12 | .22 | None | .32 | .42 |
+
+--- Page 51 (Table) ---
+|  |
+|---|
+| 41 |
+
+--- Page 52 (Table) ---
+|  |
+|---|
+| 42 |
+
+--- Page 53 (Table) ---
+|  |
+|---|
+| 43 |
+
+--- Page 56 (Table) ---
+|  |
+|---|
+|  |
+
+--- Page 56 (Table) ---
+|  |
+|---|
+|  |

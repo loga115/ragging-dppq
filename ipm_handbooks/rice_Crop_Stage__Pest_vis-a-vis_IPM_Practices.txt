@@ -1,0 +1,83 @@
+
+--- Page 26 (Table) ---
+| PESTS | PESTICIDES |
+|---|---|
+| I. INSECTS | None |
+| Nursery | None |
+| Gall midge | Carbofuran 3% CG @ 25000-66600 g/ha or carbosulfan 6% G @ 16700 g/ha or carbosulfan
+25% EC @ 800-1000 ml/ha. |
+| Stem borer | Cartap hydrochloride 4% granules @ 18750 g/ha or cartap hydrochloride 50% SP @ 1000 g/
+ha. |
+| Vegetative stage | None |
+| Stem borer | Carbofuran 3% CG @ 25000-66600 g/ha or cartap hydrochloride 4% granules @ 18750 g/ha
+or cartap hydrochloride 50% SP @ 1000 g/ha or monocrotophos 36 % SL @ 625-1250 ml/ha. |
+| Leaf folder | Spray cartap hydrochloride 4% granules @ 18750-25000 g/ha or cartap hydrochloride 50%
+SP @ 1000 g/ha or monocrotophos 36 % SL @ 625-1250 ml/ha or chlorpyrifos 1.5% DP @
+25000 g/ha. |
+| Brown plant
+hopper and WBPH | Spray of imidacloprid 70% WG @ 30-35 g/ha or imidacloprid 30.5% m/m SC @ 60-75 ml/ha
+or ethofenoprox 10% EC @ 500-750 ml/ha or acephate 75% SP @ 666-1000 g/ha or buprofezin
+25% SC @800 ml/ha. |
+| Gall midge | Application of carbofuran 3% CG @ 25000-66600 g/ha or fipronil 0.3% GR @16670-25000 g/
+ha at 20 days after transplanting. |
+| Hispa | Spray quinalphos 25% gel @ 1000 ml/ha or chlorpyrifos 20% EC @ 1250 ml/ha. |
+| Caseworm | Spray carbaryl 10% DP @ 25000 g/ha. |
+| Panicle initiation to booting | None |
+| Stem borer | Carbofuran 3% CG @ 25000-66600 g/ha or cartap hydrochloride 4% granules @ 18750-25000
+g/ha or cartap hydrochloride 50% SP @ 1000g/ha or monocrotophos 36 % SL @ 625-1250 ml/
+ha. |
+| Leaf folder | Spray cartap hydrochloride 4% granules @ 18750-25000 g/ha or cartap hydrochloride 50%
+SP @ 1000 g/ha or monocrotophos 36 % SL @ 625-1250 ml/ha or chlorpyrifos 1.5% DP @
+25000 g/ha. |
+
+--- Page 26 (Table) ---
+|  |
+|---|
+| 17 |
+
+--- Page 27 (Table) ---
+| PESTS | PESTICIDES |
+|---|---|
+| Brown plant
+hopper/White
+backed plant
+hopper | Spray of imidacloprid 70% WG @ 30-35 ml/ha or imidacloprid 30.5% m/m SC @ 60-75 ml/ha
+or ethofenoprox 10% EC @ 500-750 ml/ha or acephate 75% SP @ 666-1000 g/ha or buprofezin
+25% SC @ 800 ml/ha. |
+| Flowering | None |
+| Brown plant
+hopper/White
+backed plant
+hopper | Spray of imidacloprid 70% WG @ 30-35 ml/ha or imidacloprid 30.5% m/m SC @ 60-75 ml/ha
+or ethofenoprox 10% EC @ 500-750 ml/ha or acephate 75% SP @ 300-500 g/ha or buprofezin
+25% SC @ 800 ml/ha. |
+| II. DISEASES | None |
+| Nursery | None |
+| Blast | Spray carbendazim 50% WP @ 250-500 g/ha or isoprothiolan 40% EC @ 750 ml/ha or
+tricyclozole 75% WP @ 300-400 g/ha or tricyclazole 70% WG @ 300 g/ha. |
+| BLB | Spray of streptomycin sulphate 9% + tetracycline hydrochloride 1% SP @ 100-150 ppm. |
+| Vegetative | None |
+| Blast | Spray carbendazim 50% WP @ 250-500 g/ha or isoprothiolan 40% EC @ 750 ml/ha or
+tricyclozole 75% WP @ 300-400 g/ha or tricyclazole 70% WG @ 300 g/ha. |
+| Bacterial leaf blight | Spray streptocycline 100 to 150 ppm solution at early root stage. Second spray, if necessary
+before grain set. Reduce nitrogen application and apply if needed only small dose of N in more
+split doses. Chemicals as recommended earlier. |
+| Sheath blight | Apply validamycin 3% L @ 2000 g/ha or hexaconazole 5% EC @ 1000 ml/ha or propiconazole
+25% EC @750 ml/ha or propiconazole 10.7% + tricyclazole 34.2% SE @ 500 ml/ha. |
+| Panicle initiation to booting | None |
+| Blast | Spray carbendazim 50% WP @ 250-500 g/ha or isoprothiolan 40% EC @ 750 ml/ha or
+tricyclazole 75% WP @ 300-400 g/ha or tricyclazole 70% WG @ 300 gm/ha. |
+| Bacterial leaf blight | Reduce nitrogen application and apply if needed only small dose of N in more split doses,
+chemicals as recommended earlier. |
+| Sheath blight | Apply validamycin 3% L @ 2000 ml/ha or hexaconazole 5% EC @ 1000 ml/ha or propiconazole
+25% EC @ 750 ml/ha or propiconazole 10.7% + tricyclazole 34.2% SE @ 500 ml/ha. |
+| Flowering | None |
+| Blast | Spray ediphenphos 50% EC @ 500-600 ml/ha or isoprothiolan 40% EC @ 750 ml/ha or
+tricyclazole 75% WP @ 300-400 g/ha. Apply nitrogen in small dose, if needed. |
+| Sheath blight | Apply validamycin 3% L @ 200 g/ha or hexaconazole 5% EC @ 1000 ml/ha or propiconazole
+25% EC @750 ml/ha or propiconazole 10.7% + tricyclazole 34.2% SE @ 500 ml/ha. |
+
+--- Page 27 (Table) ---
+|  |
+|---|
+| 18 |

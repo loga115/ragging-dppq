@@ -1,0 +1,24 @@
+
+--- Page 23 (Table) ---
+| Disease | Resistant/tolerant varieties |
+|---|---|
+| Rust | PK 1024, PK 1029, JS 80-21, Indira soybean 9 and MAUS 61-2 |
+| Sclerotium blight | NRC 37 |
+| Charcoal rot | NRC 2, NRC 37, JS 71 05, LSb 1, MACS 13 and JS 97-52 |
+| Rhizoctonia aerial blight | PK 472, PK 1042, PK 564 and SL 295 |
+| Anthracnose & pod blight | Bragg, Himso 1563, PK 472, JS 80-21, Pusa 37, VLS 21 and NRC 12 |
+| Bacterial pustule | PK 1029, PK 1042, JS 71-05, JS 90-41, Bragg, Himso 1563, Indira soya 9,
+KHSb 2, MAUS 32, NRC 7, NRC 37 and VLS 2 |
+| Yellow mosaic | PK 416, PK 472, PS 564, PK 1024, PK 1029, PK 1042, Pusa 37, SL 295,
+SL 525, SL 688 and JS 97 52 |
+| Soybean mosaic | JS 71-05, KHSb 2, LSb 1, MACS 58, MACS 124, Punjab 1 and VLS 2 |
+| Myrothecium leaf spot | JS 71-05, JS 335, MACS 13, MACS 124, MAUS 47 and NRC 7 |
+| Purple seed stain | JS 80-21 and Bragg |
+| Frog eye leaf spot | Bragg, JS 80-21, KHSb 2 and VLS 21 |
+| Alternaria leaf spot | KHSb 2, NRC 2, PK 327, PK 1042, Himso 1563, JS 80-21, Pusa 37 and
+VLS 21 |
+
+--- Page 23 (Table) ---
+|  |
+|---|
+| 13 |

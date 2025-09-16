@@ -1,0 +1,173 @@
+
+--- Page 53 (Table) ---
+| S.
+No. | Pesticide | Classifica
+tion as
+per
+insecticid
+e rules | Colour of
+toxicity
+triangle | WHO
+classificati
+on of
+hazard | First Aid
+measures | Symptoms
+poisoning | Treatment of
+poisoning | Waiting
+period
+from last
+application
+to harvest
+(days) |
+|---|---|---|---|---|---|---|---|---|
+| Insecticides | None | None | None | None | None | None | None | None |
+| 1. | Melathion | Moderatel
+y toxic |  | Class III
+slightly
+hazardous |  | Headache,
+palpitation,
+nausea,
+vomiting,
+flushed face,
+irritation of
+nose,throat,
+eyes and skin
+etc. | No specific
+antidote.
+Treatment is
+essentially
+symptomatic | 6 |
+| 2. | Carbofuran | Extremely
+toxic |  | Class I b
+highly
+hazardous |  | Constriction of
+pupils, salivation,
+profuse
+sweating, muscle
+incordination,
+nausea,
+vomiting,diarrhea
+, epigastric pain,
+tightness in chest | Atropine injection-
+1-4 mg. repeat 2
+mg when
+symptoms begin
+to recur (15-16
+min interval)
+excessive
+salivation- good
+sign, more
+atropine needed | -- |
+| 3. | Monocrotoph
+os | Extremely
+toxic |  | Class I b
+highly
+hazardous |  | Constriction of
+pupils,
+salivation,
+profuse
+sweating,
+muscle
+incordination,
+nausea, | Atropine injection-
+1-4 mg. repeat 2
+mg when
+symptoms begin
+to recur (15-16
+min interval)
+excessive
+salivation- good | -- |
+
+--- Page 54 (Table) ---
+|  |  |  |  |  |  | vomiting,diarrhe
+a, epigastric
+pain, tightness
+in chest | sign, more
+atropine needed |  |
+|---|---|---|---|---|---|---|---|---|
+| Fungicides | None | None | None | None | None | None | None | None |
+| 1. | Benomyl | Slightly
+toxic |  | Unlikely
+produce
+acute
+hazard |  | Headache,
+palpitation,
+nausea,
+vomiting,
+flushed face,
+irritation of
+nose,throat,
+eyes and skin
+etc. | No specific
+antidote.
+Treatment is
+essentially
+symptomatic | 10 |
+| 2. | Carbendazim | Slightly
+toxic |  | Unlikely
+produce
+acute
+hazard |  | Headache,
+palpitation,
+nausea,
+vomiting,
+flushed face,
+irritation of
+nose,throat,
+eyes and skin
+etc. | No specific
+antidote.
+Treatment is
+essentially
+symptomatic | 10 |
+| 3. | Dinocap | Moderatel
+y toxic |  | Class III
+slightly
+hazardous |  | Headache,
+palpitation,
+nausea,
+vomiting,
+flushed face,
+irritation of
+nose,throat,
+eyes and skin
+etc. | No specific
+antidote.
+Treatment is
+essentially
+symptomatic | 6 |
+| 4. | Fenarimol |  |  |  |  |  |  |  |
+| 5. | Sulphur | Slightly
+toxic |  | Unlikely
+produce
+acute |  | Headache,
+palpitation,
+nausea, | No specific
+antidote.
+Treatment is | 10 |
+
+--- Page 55 (Table) ---
+|  |  |  |  | hazard |  | vomiting,
+flushed face,
+irritation of
+nose,throat,
+eyes and skin
+etc. | essentially
+symptomatic |  |
+|---|---|---|---|---|---|---|---|---|
+| 6. | Triadimefon | Moderatel
+y toxic |  | Class III
+slightly
+hazardous |  | Headache,
+palpitation,
+nausea,
+vomiting,
+flushed face,
+irritation of
+nose,throat,
+eyes and skin
+etc. | No specific
+antidote.
+Treatment is
+essentially
+symptomatic | 6 |

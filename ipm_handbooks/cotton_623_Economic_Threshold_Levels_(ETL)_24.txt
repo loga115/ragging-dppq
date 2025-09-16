@@ -1,0 +1,44 @@
+
+--- Page 33 (Table) ---
+| Pheromone trap | Number | Remark |
+|---|---|---|
+| Pink bollworm | 1 trap/ha | North and Central zone |
+| None | 1 trap/ha | Central zone |
+| None | 5 traps/ha | South zone |
+| Spodoptera | 5 traps/ha | All zones |
+| Helicoverpa | 5 traps/ha | All zones |
+| Earias spp. | 2 traps/ha | North zone |
+
+--- Page 33 (Table) ---
+|  |
+|---|
+| 24 |
+
+--- Page 34 (Table) ---
+| S. No. | Insect | ETL |
+|---|---|---|
+| 1. | Leaf hoppers/ Jassids | More than 2 leaf hopper per leaf and appearance of crinkling and
+curling of few leaves in the lower portion of plant + marginal
+yellowing of leaves |
+| 2. | Whiteflies | More than 10 whiteflies found in middle region of the plant in >50%
+(two out of four) of plants. Flight of adults producing a smoky
+appearance when plants are shaken mildly |
+| 3. | Thrips | More than 10 thrips / leaf or silvery patches on underside of leaves
+above mid canopy in a sample of 10 plants/ acre |
+| 4. | Aphids | More than 10 % affected plants counted randomly showing symptoms
+cupping/ crumpling of few leaves on the upper portion of plant. |
+| 5. | Mealybug | More than 40 plants per acre exceeds grade-2 (at least one stem
+completely colonized by mealybugs) |
+| 6. | Spodoptera | More than 1 egg mass or skeletonized leaf / 10 plants or more than 5
+solitary larvae/plant |
+| 7. | Helicoverpa & Spotted bollworm | More than 5 % damaged fruiting bodies or 1 larva per plant or 3
+damaged squares / plant taken from 20 plants selected at random for
+counting. |
+| 8. | Pink bollworm | More than 8 moths / trap per nights for 3 consecutive nights or more
+than 10 % infested flowers or bolls with live larvae. |
+| 9. | Nematode | 1-2 larvae per gm of soil |
+
+--- Page 34 (Table) ---
+|  |
+|---|
+| 25 |

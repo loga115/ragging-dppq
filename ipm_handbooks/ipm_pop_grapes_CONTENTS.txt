@@ -1,0 +1,32 @@
+
+--- Page 12 (Table) ---
+|  | Growth stages |  |  | Expected duration (days |  |  | Nutrient application (kg/ha) | None | None | None | None | None | None | None | None | None |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | None | None | None | after pruning) | None |  |  | N |  |  | PO
+2 5 |  |  | KO
+2 |  |  |  |
+| None | None | None |  | None | None | None | None | None | None | None | None | None | None | None | None | None | None |
+|  | Foundation pruning season (April – October) | None | None | None | None | None | None | None | None | None | None | None | None | None | None | None |  |
+|  | Shoot growth |  |  | 1-30 |  |  | 60 | None |  |  | - |  |  | - | None | None |  |
+|  | Shoot growth |  |  | 31-40 |  |  | 20 | None |  |  | 35.5 |  |  | - | None | None |  |
+|  | Fruit bud differentiation |  |  | 41-60 |  |  | - | None |  |  | 71 |  |  | - | None | None |  |
+|  | Cane maturity and Fruit bud development |  |  | 61-120 |  |  | - | None |  |  | - |  |  | 80 | None | None |  |
+|  | 121 days - fruit pruning |  |  | 121 - |  |  | - | None |  |  | - |  |  | - | None | None |  |
+|  | Fruit pruning season (October – March) | None | None | None | None | None | None | None | None | None | None | None | None | None | None | None |  |
+|  | Shoot growth |  |  | 1-40 |  |  | 80 | None |  |  | - |  |  | - | None | None |  |
+|  | Bloom to Shatter |  |  | 41-55 |  |  | - | None |  |  | 26.5 |  |  | - | None | None |  |
+|  | Berry growth and development |  |  | 56-70 |  |  | - | None |  |  | 26.5 |  |  | - | None | None |  |
+|  | Berry growth and development |  |  | 71-105 |  |  | 80 | None |  |  | - |  |  | 80 | None | None |  |
+|  | Ripening to Harvest |  |  | 106- harvest |  |  | - | None |  |  | - |  |  | 80 | None | None |  |
+|  | Rest period |  |  | Harvest to Foundation pruning |  |  | 26 | None |  |  | 18 |  |  | 26 | None | None |  |
+|  | None | None | None | (20 days) | None |  | None | None | None |  | None | None |  | None | None | None | None |
+
+--- Page 12 (Table) ---
+|  | Nutrient |  |  | Bud differentiation stage |  |  | Full bloom stage |  |
+|---|---|---|---|---|---|---|---|---|
+|  | Macronutrients | None | None | None | None | None | None |  |
+|  | N (%) |  |  | 1.20 – 1.53 |  |  | 1.44 – 1.80 |  |
+|  | P (%) |  |  | 0.387 – 0.472 |  |  | 0.283 – 0.356 |  |
+|  | K (%) |  |  | 0.590 – 0.680 |  |  | 1.61 – 2.95 |  |
+|  | Ca (%) |  |  | 0.727 – 1.03 |  |  | 0.508 – 0.81 |  |
+|  | Mg (%) |  |  | 0.877 – 1.28 |  |  | 0.579 – 0.870 |  |

@@ -1,0 +1,38 @@
+--- Page 7 ---
+CONTENTS
+Pea plant description
+I. Pests
+A. Pests of National Significance
+1. Insect and mite pests
+2. Diseases
+3. Nematodes
+4. Weeds
+5. Rodents
+B. Pests of Regional Significance
+1. Insect pests
+2. Diseases
+II. Agro-ecosystem analysis (AESA) based integrated pest management (IPM)
+A. AESA
+B. Field scouting
+C. Yellow pan water trap/sticky traps
+D. Light traps
+E. Nematode extraction
+III. Ecological engineering for pest management
+A. Resistant/tolerant varieties
+IV. Crop stage-wise IPM
+V. Rodent pest management
+VI. Insecticide resistance and its management
+VII. Nutritional deficiencies/disorders
+VIII. Description of common weeds
+IX. Description of insect pests and mite pests
+X. Description of diseases
+XI. Description of rodent pests
+XII. Safety measures
+A. At the time of harvest
+B. Post-harvest storage
+XIII. Do’s and Don’ts in IPM
+XIV. Safety parameters in pesticide usage
+XV. Basic precautions in pesticides usage
+XVI. Pesticide application techniques
+XVII. Operational, calibration and maintenance guidelines in brief
+XVIII. References

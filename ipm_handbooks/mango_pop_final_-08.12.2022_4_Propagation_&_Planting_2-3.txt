@@ -1,0 +1,20 @@
+
+--- Page 8 (Table) ---
+|  | Gujarat |  |  | Alphonso, Kesar, Rajapuri, Vanraj, Jamadar, Totapuri, Neelum, Dashehari, |  |
+|---|---|---|---|---|---|
+|  | None | None | None | Langra | None |
+|  | Haryana |  |  | Dashehari, Langra, Sarauli, Chausa, Fazli |  |
+|  | Himachal Pradesh |  |  | Chausa, Dashehari, Langra |  |
+|  | Jharkhand |  |  | Jardalu, Amrapali, Mallika, Bombai, Langra, Himsagar, Chausa, Gulabkhas |  |
+|  | Karnataka |  |  | Alphonso, Bangalora, Mulgoa, Neelum, Pairi, Baganapalli, Totapuri |  |
+|  | Kerala |  |  | Mundappa, Olour, Pairi |  |
+|  | Madhya Pradesh |  |  | Alphonso, Bombay Green, Langra, Sunderja, Dashehari, Fazli, Neelum, |  |
+|  | None | None | None | Amrapali, Mallika | None |
+|  | Maharashtra |  |  | Alphonso, Mankurad, Mulgoa, Pairi, Rajapuri, Kesar, Gulabi, Vanraj |  |
+|  | Orissa |  |  | Baneshan, Langra, Neelum, Suvarnarekha, Amrapalli, Mallika |  |
+|  | Punjab |  |  | Dashehari, Langra, Chausa, Malda |  |
+|  | Rajasthan |  |  | Bombay Green, Chausa, Dashehari, Langra |  |
+|  | Tamil Nadu |  |  | Banganapalli, Bangalora, Neelum, Rumani, Mulgoa, Alphonso, Totapuri |  |
+|  | Uttar Pradesh |  |  | Bombay Green, Dashehari, Langra, Amrapalli, Safeda, Chausa, Fazli |  |
+|  | West Bengal |  |  | Bombai, Himsagar, KishenBhog, Langra, Fazli, Gulabkhas, Amrapali, |  |
+|  | None | None | None | Mallika | None |

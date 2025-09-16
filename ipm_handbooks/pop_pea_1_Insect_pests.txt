@@ -1,0 +1,42 @@
+
+--- Page 9 ---
+I. PESTS
+A. Pests of National Significance
+1. Insect and mite pests
+1.1 Pea pod borer:
+1.1.1 Etiella zinckenella Treitschke (Lepidoptera: Pyralidae)
+1.1.2 Helicoverpa armigera Hübner (Lepidoptera: Noctuidae)
+1.2 Stem fly: Ophiomyia phaseoli Tyron.(Diptera: Agromyzidae)
+1.3 Pea Weevil: Bruchus pisorum Linnaeus (Coleoptera: Bruchidae)
+2. Diseases
+2.1 Powdery mildew: Erysiphe pisi DC. syn. E. polygoni DC.
+2.2 Rust: Uromyces fabae (Pers.) Schrot. & Uromyces fabae DB. f. sp.
+pisisativae Hiratsuka
+3. Nematodes
+3.1 Root-knot nematode: Meloidogyne incognita (Kofoid & White) Chit. & M. javanica
+(Treub) Chitwood
+4. Rodents:
+4.1 Smaller Bandicoot: Bandicota bengalensis Gray.
+5. Major weeds
+Broad leaf weeds
+5.1 Lambs quarter: Chenopodium album L. (Chenopodiaceae)
+5.2 Sweet Clover: Melilotus albaL. (Fabaceae)
+5.3 Common vetch: Vicia sativa L. (Fabaceae)
+5.4 Yellow vetchling: Lathyrus aphacaL. (Fabaceae)
+5.5 Scarlet pimpernel: Anagallis arvensis L. (Primulaceae)
+5.6 Wild fenugreek: Trigonella polycerata auct. non Linn. (Fabaceae)
+5.7 Fineleaf fumitory: Fumaria parviflora Lam. (Fumariaceae)
+5.8 Asthma herb: Euphorbia hirta L. (Euphorbiaceae)
+5.9 Congress grass: Parthenium hysterophorus L. (Asteraceae)
+5.10 Field bindweed: Convolvulus arvensis L. (Convolvulaceae)
+Grasses
+5.11 Chinese love grass: Eragrostis unioloides (Retz.) Nees. Ex Steud (Poaceae)
+5.12 Canary grass: Phalaris minor Retz. (Poaceae)
+5.13 Goosegrass: Eleusine indica (L.) Gaertner. (Poaceae)
+5.14 Wild oat: Avena fatua L. (Poaceae)
+5.15 Bluegrass: Poa annua L. (Poaceae)
+Sedges
+5.16 Purple nut sedge: Cyperus rotundus L. (Cyperaceae)
+B. Pest of Regional Significance
+1. Insect pests
+1.1 Pea aphid: Acyrthosiphon pisum Harris. (Hemiptera: Aphididae)

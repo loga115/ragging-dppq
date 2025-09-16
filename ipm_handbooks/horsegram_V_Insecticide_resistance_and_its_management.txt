@@ -1,0 +1,75 @@
+
+--- Page 20 (Table) ---
+|  | None | None | None | hoeing and weeding.
+ Inter-culture operation/hoeing should be done twice at 20 and 35 days after
+sowing-using hand hoe to remove all weeds in between the row. |
+|---|---|---|---|---|
+| Leafhopper | None | None | None | Biological control:
+ Spray neem seed kernel extract (NSKE) 5%.
+ Spray neem oil @ 1% |
+| Little bean bug | None | None | None | Biological control:
+ Spray neem seed kernel extract (NSKE) 5%.
+ Spray neem oil @ 1% |
+| Anthracnose,
+Bacterial leaf
+blight,Cercospor
+aleaf spot(cid:13) | None | None | None | Cultural control:
+ Early planting i.e. immediately after onset of monsoon.
+ Grow crop on bower system to avoid soil contact.
+ Maintain proper drainage in the field. |
+| Powdery mildew | None | None | None | Cultural control:
+ Bower system (maintain gapping) of cropping reduces the disease incidence. |
+| Root rot | None | None | None | Cultural control:
+ Plant in well-draining soils.
+ Prepare seed beds to enhance rapid germination
+ Proper irrigation is provided to prevent flooding and saturated soil conditions.
+ Soil amendment with farm yard manure @ 5 tonnes/acre |
+| Mosaic complex | None | None | None |  See the common cultural practices |
+| Flowering | None | None | None | None |
+| Pod borer | None | None | None | Cultural control:
+ Follow the intercropping systems like horsegram +maize, horsegram+
+finger millet
+Biological control:
+ Conserve and augment common predators and parasitoids |
+| Reproductive (pod development) | None | None | None | None |
+| Pod borer | None | None | None | Cultural control:
+ Follow the intercropping systems like horsegram +maize, horsegram+
+finger millet
+Biological control:
+ Conserve and augment common predators and parasitoids |
+|  | Nutrients | None |  | Incorporate crop residues in soil immediately after harvest. |
+|  | Weeds |  | None | Remove left over weeds to prevent weed seed spread in field. |
+
+--- Page 21 ---
+host range of the insects, the insecticide's persistence and specificity, and the rate, timing and num
+Redgram of applications of insecticide made. For instance, insect pests that survive in large
+populations and breed quickly are at greater advantage of evolving insecticide, especially when
+insecticides are misused or over-used.
+General strategy for insecticide resistance management: The best strategy to avoid insecticide
+resistance is prevention and including insecticide resistance management tactics as part of a larger
+integrated pest management (IPM) approach.
+1) Monitor pests: Monitor insect population development in fields to determine if and when control
+measures are warranted. Monitor and consider natural enemies when making control decisions.
+After treatment, continue monitoring to assess pest populations and their control.
+2) Focus on AESA. Insecticides should be used only as a last resort when all other non-chemical
+management options are exhausted and P: D ratio is above 2: 1. Apply biopesticides/chemical
+insecticides judiciously after observing unfavourable P: D ratio and when the pests are in most
+vulnerable life stage. Use application rates and intervals as per label claim.
+3) Ecological engineering for pest management: Flowering plants that attract natural enemies as
+well as plants that repel pests can be grown as border/intercrop.
+4) Take an integrated approach to managing pests. Use as many different control measures as
+possible viz., cultural, mechanical, physical, biological etc. Select insecticides with care and
+consider the impact on future pest populations and the environment. Avoid broad-spectrum
+insecticides when a narrow-spectrum or more specific insecticide will work. More preference
+should be given to green labeled insecticides.
+5) Mix and apply carefully. While applying insecticides care should be taken for proper application
+of insecticides in terms of dose, volume, timing, coverage, application techniques as per label claim.
+6) Alternate different insecticide classes. Avoid the repeated use of the same insecticide,
+insecticides in the same chemical class, or insecticides in different classes with same mode of
+action and rotate/alternate insecticide classes and modes of action.
+7) Preserve susceptible genes. Preserve susceptible individuals within the target population by
+providing unsprayed areas within treated fields, adjacent "refuge" fields, or habitat attractions within
+a treated field that facilitate immigration. These susceptible individuals may outcompete and
+interbreed with resistant individuals, diluting the resistant genes and therefore the impact of
+resistance.
+21

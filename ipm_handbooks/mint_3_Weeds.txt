@@ -1,0 +1,43 @@
+
+--- Page 5 ---
+I. PESTS
+A. Pests of National Significance
+1. Insect and Mite pests
+1.1. Cutworms: Agrotis spp., Spodoptera exigua (Hübner) (Lepidoptera: Noctuidae)
+1.2. Tobacco caterpillar: Spodoptera litura (Fabricius) (Lepidoptera: Noctuidae)
+1.3. Aphids (Peach aphid): Myzus persicae Sulzer (Hemiptera: Aphididae)
+1.4. Mealy bug: Planococcus citri Risso (Hemiptera: Pseudococcidae)
+1.5. Flea beetle: Longitarsus ferrugineus Foudras (Coleoptera: Chrysomelidae)
+1.6. Hairy Caterpillar: Spilosoma obliqua Walker (Lepidoptera: Arctiidae)
+1.7. Red Pumpkin Beetle: Aulocophora foevicollis Lucas (Coleoptera:
+Chrysomelidae)
+1.8. Leaf webber: Syngamia abruptalis Walker (Lepidoptera: Pyralidae)
+1.9. Semilooper: Thysanoplusia orichalcea (Lepidoptera: Nocuidae)
+2.0. Spider mites (Two-spotted spider mite): Tetranychus urticae C. L. Koch.
+Peanonychus spp. (Acari: Tetranychidae)
+2. Diseases
+2.1 Mint rust: Puccinia menthae Pers.
+2.2 Verticillium wilt: Verticillium dahliae Kleb
+2.3 Stem and stolon canker: Rhizoctonia solani Kühn
+2.4 Powdery Mildew: Erysiphe cichoracearum DC.
+2.5 Black Stem Rot: Phoma strasseri Moesz
+2.6 Anthracnose: Sphaceloma menthae Jenk.
+2.7 Septoria leaf spot: Septoria menthae Oudem.
+2.9 Ramularia leaf spot: Ramularia menthicola Sacc.
+2.10 Stolon decay: Fusarium solani (Mart.) Sacc
+2.11 Leaf blight: Cephalosporium sp.
+3. Weeds
+Broad leaf
+1. Pigweed: Amaranthus viridis Hook. F. Amaranthaceae
+2. Swine cress: Coronopus didymus (L.) Sm. Brassicaceae
+3. Black nightshade: Solanum nigrum L. Solanaceae
+4. False amaranth: Digera arvensis Forssk. Amaranthaceae
+5. Common purselane: Portulaca oleracea L. Portualacaceae
+6. Carrot grass: Parthenium hysterophorus L. Asteraceae
+Grasses
+7. Rabbit/crow foot grass: Dactyloctenium aegyptium (L.) Willd Poaceae
+8. Crab grass: Digiteria sanguinalis (L.) Scop. Poaceae
+9. Goose grass: Eleusine indica (L.) Gaertner. Poaceae
+10. Burmuda grass: Cynodon dactylon (L.) Pers. Poaceae
+Sedges
+11. Nutsedge: Cyperus rotundus/ Cyperus iria/Cyperus difformis L. Cyperaceae

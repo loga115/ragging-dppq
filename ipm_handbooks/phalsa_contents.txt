@@ -1,0 +1,34 @@
+--- Page 6 ---
+Contents
+Phalsa - Plant description
+I. Pests
+A. Pests of National Significance
+1. Insect and mite pests
+2. Diseases
+3. Weeds
+4. Nematodes
+5. Rodents
+II. Agro-ecosystem analysis (AESA) based integrated pest management (IPM)
+A. AESA
+B. Field scouting
+C. Surveillance through pheromone trap catches
+D. Yellow pan water trap/sticky traps
+E. Light traps
+F. Nematode extraction
+III. Ecological engineering for pest management
+IV. Crop stage-wise IPM
+V. Rodent pest management
+VI. Insecticide resistance and its management
+VII. Common weeds
+VIII. Description of insect pests
+IX. Description of diseases
+X. Description of rodents
+XI. Safety measures
+A. At the time of harvest
+B. Safety measures for post-harvest storage
+XII. Do’s and Don’ts in IPM
+XIII. Basic precautions in pesticides usage
+XIV. Pesticide application techniques
+XV. Operational, calibration and maintenance guidelines in brief
+XVI. References
+6

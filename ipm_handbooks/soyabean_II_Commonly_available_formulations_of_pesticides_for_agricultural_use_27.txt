@@ -1,0 +1,35 @@
+
+--- Page 37 (Table) ---
+| Class | Type | Abbre-
+viation | Description |
+|---|---|---|---|
+| Dry | Dust | D | • Ready to use, off shelf available
+• Low percentage of active ingredients,
+• Very fine dry inert carrier made from tale, chalk, clay, or ash
+• Prone to high level of pesticide drift
+• Granule particles are larger and heavier |
+| None | Granule | G | • Granule particles are larger and heavier
+• Used for soil treatment and broadcasting to manage nematodes, weeds and insect
+pests |
+| None | Wettable | WP | • Finely grounded power |
+| None | Powder | W | • Finely grounded power |
+| None | Micro
+encapsulated | M | • Mixed with water for spray application |
+| Liquid | Emulsifiable
+concentrate | EC | • Particles of active ingredients (liquid or dry) surrounded by a plastic coating |
+| None | Concentrate
+solution | C
+LC | • Liquid active ingredients, dissolved in petroleum based solvents
+• Easily absorbed through skin |
+| None | None | ULV | • Diluted with a liquid solvent before being applied |
+| None | None | F
+L | • Very high percentage of active ingredient
+• Used before dilution or diluted with small quantities of solvent |
+| Fumigants | Pellets |  | • Finely grounded solid active ingredients suspended in the liquid with inert
+materials |
+| liquids | None | None | • Solid or liquid that releases/vaporized into toxic gasses |
+
+--- Page 37 (Table) ---
+|  |
+|---|
+| 27 |

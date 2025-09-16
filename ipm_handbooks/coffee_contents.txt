@@ -1,0 +1,30 @@
+--- Page 3 ---
+CONTENTS
+Coffee-Plant description
+I. Major Pests
+A. Pests of National Significance
+1. Insect pests
+2. Diseases
+3. Weeds
+4. Nematode
+5. Non-insect pests
+II . Agro-ecosystem analysis based Integrated Pest Management
+A. AESA
+B. Field scouting
+C. Light traps
+III. Ecological engineering for pest management
+IV. Crop Stage-wise IPM
+V. Insecticide resistance and its management
+VI. Nutritional deficiencies/ disorders
+VII. Common weeds
+VIII. Description of insect pests
+IX. Description of diseases
+X. Safety measures
+A. At the time of harvest
+B. During post-harvest:
+XI. Do’s and Don’ts in IPM
+XII. Safety parameters in pesticide usage
+XIII. Basic precautions in pesticides usage
+XIV. Pesticide application techniques
+XV. Operational, calibration and maintenance guidelines in brief
+XVI. References
